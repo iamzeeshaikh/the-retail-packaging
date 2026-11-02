@@ -599,7 +599,7 @@ export const infoPages: InfoPage[] = [
     ],
     faqs: [
       { q: 'What is the minimum order quantity?', a: 'A flat 100 units on any format. Print method changes the unit price rather than the minimum — digital suits shorter runs, and offset or flexo take over on cost once volumes climb.' },
-      { q: 'How much does custom packaging cost?', a: 'Every product can be ordered online at $30.00 for 100 units on our standard build, with free shipping to the US, UK, Canada and Australia. Special sizes, materials, finishes and large runs are quoted, and their price depends on size, material, printing, finishes and quantity.' },
+      { q: 'How much does custom packaging cost?', a: 'Every product can be ordered online starting from $0.30 per unit on our standard build, with free shipping to the US, UK, Canada and Australia. Special sizes, materials, finishes and large runs are quoted, and their price depends on size, material, printing, finishes and quantity.' },
       { q: 'How long does production take?', a: 'Most orders complete in 3 to 5 business days after artwork approval, plus transit. Hand-assembled rigid boxes and specialty finishes take longer. Every quote carries a confirmed date.' },
       { q: 'Can I order a custom size?', a: 'Yes. Everything is cut to order, so the formats listed are starting points rather than fixed sizes. We build a dieline around your product.' },
       { q: 'What materials can I choose?', a: 'Paperboard, kraft, corrugated, rigid grayboard, laminated barrier films, recycled grades and certified compostable stocks. The right one depends on product weight and how it ships.' },

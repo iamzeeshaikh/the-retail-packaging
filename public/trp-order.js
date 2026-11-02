@@ -1,10 +1,10 @@
-// Order box on product pages: quantity in runs of 100, live total, "Add to order" -> /checkout/.
+// Order box on product pages: quantity in runs of 100 (no pack total shown, owner 2026-11-02), "Add to order" -> /checkout/.
 (function () {
   var KEY = 'trp-cart';
   document.querySelectorAll('[data-trp-order]').forEach(function (f) {
     var sel = f.querySelector('select'), out = f.querySelector('[data-total]');
     var pack = Number(f.dataset.pack);
-    sel.addEventListener('change', function () { out.textContent = '$' + (Number(sel.value) * pack).toFixed(2); });
+    if (out) sel.addEventListener('change', function () { out.textContent = '$' + (Number(sel.value) * pack).toFixed(2); });
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var cart = [];

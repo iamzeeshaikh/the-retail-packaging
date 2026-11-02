@@ -20,7 +20,8 @@ import {
 } from '../lib/product-headings'
 import { specLine, minQty, leadTime, fmtQty } from '../lib/commerce'
 import { SITE } from '../lib/site'
-import { PACK_LINE } from '../lib/order.mjs'
+import { PACK_QTY, PACK_PRICE, money } from '../lib/order.mjs'
+import { unitWord } from '../lib/unit'
 import * as S from '../lib/schema'
 
 export interface Props { product: Product }
@@ -67,7 +68,7 @@ const specs: [string, string][] = [
     ['Finishes', f.finishes.slice(0, 5).join(', ')],
     ['Minimum order', f.moq.replace(/^[^.]*?from /i, 'From ').split('.')[0] + '.'],
     ['Lead time', '3 to 5 business days after artwork approval'],
-    ['Price', `${PACK_LINE} on the standard build`],
+    ['Price', `Starting from ${money(PACK_PRICE / PACK_QTY)} per ${unitWord(p.name)} on the standard build`],
     ['Shipping', 'Free to the US, UK, Canada and Australia'],
   ]),
 ]
