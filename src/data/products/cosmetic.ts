@@ -87,6 +87,52 @@ export const cosmeticFacts: ProductFactsMap = {
     spec: '16pt SBS with a simple board insert to locate a round compact.',
     press: 'Shade swatches printed on the carton help customers choose, and they must be printed accurately or they mislead.',
     pairs: ['eyeshadow-boxes', 'foundation-boxes', 'makeup-boxes'],
+    skipFaqs: ['How do I measure a bottle for its carton'],
+    asks: [
+      { q: 'How do I measure a blush compact for its box?', a: 'Measure the compact closed, across its widest point, which on most round compacts is the hinge rather than the lid. Then measure the depth with the clasp shut. Send us those two numbers, or better still a sample compact, and we size the carton and the insert cut-out around it with only a millimeter or two of play.' },
+      { q: 'Does a round blush compact need an insert inside a square box?', a: 'Almost always. Without one the compact turns every time the carton is handled, and the corners of the box rub the lid until it looks used. A single board insert with a round cut-out holds it in place and adds very little to the unit cost, because it is die-cut on the same press run as the carton.' },
+      { q: 'Can you print the blush shade accurately on the box?', a: 'Yes, but it has to be planned. A shade printed in CMYK can drift from one run to the next, so for a shade swatch we usually recommend a spot ink matched to your color reference. Check the swatch on a printed prototype under shop lighting, not on a screen proof, before you approve the run.' },
+      { q: 'Can a blush box have a window so the shade shows through?', a: 'It can. We die-cut the window over the pan and back it with clear film so dust stays out. Keep the window clear of the box edges and the tuck flap, because board near a window is weaker, and if the compact has an opaque lid the window only works when the pan is visible through a clear lid.' },
+      { q: 'Which board weight suits a blush compact with a mirror?', a: '16pt SBS handles most plastic compacts with a small mirror. A heavier metal or glass-lidded compact is better in 18pt board, or in a rigid two-piece box if it is a gift or prestige item. The mirror is the fragile part, so the insert matters more than the outer board weight.' },
+      { q: 'Can one blush box design cover a whole shade range?', a: 'Yes. Most brands keep one structure and one layout and change only the shade name, number and swatch panel. That keeps a single dieline and a single insert for the whole range, and digital printing makes the per-shade artwork changes affordable on short runs.' },
+      { q: 'Can you make boxes for cream blush, blush sticks or liquid blush?', a: 'Yes. The same carton style works for cream blush pots, twist-up blush sticks and liquid blush bottles. Only the internal size and the insert change, so tell us which format each shade comes in when you ask for a quote and we size each one to its container.' },
+    ],
+    guide: [
+      {
+        h: 'Choosing a style for custom blush boxes',
+        body: [
+          'Most blush compacts are shallow and round, so the box style decides how much the product moves and how the brand reads at the counter. The four routes below cover nearly every blush launch we quote, from a drugstore single to a boxed gift set.',
+          'If you are unsure, start with the tuck-end carton and an insert. It is the lowest unit cost, it ships flat, and it still gives you a full front panel for the shade name and swatch.',
+        ],
+        table: {
+          head: ['Style', 'Best for', 'What to watch'],
+          rows: [
+            ['Tuck-end carton with board insert', 'Single compacts on a retail shelf or a beauty counter', 'Size the insert cut-out to the compact hinge, not the lid'],
+            ['Window carton', 'Showing the actual shade through a clear compact lid', 'Keep the window away from the tuck flap and the box edges'],
+            ['Sleeve over a tray', 'Premium singles and influencer kits', 'Allow for the sleeve thickness when sizing the tray'],
+            ['Two-piece rigid box', 'Gift sets and heavier metal or mirrored compacts', 'Higher unit cost and more freight volume, since it does not ship flat'],
+          ],
+        },
+        link: { before: 'For the insert itself, our ', text: 'guide to packaging inserts', href: '/resources/packaging-insert-guide/', after: ' explains how cut-out depth and board grade change the way a compact sits.' },
+      },
+      {
+        h: 'Printing blush boxes for a full shade range',
+        body: [
+          'Blush is bought on color, so the swatch on the box is a promise. A customer who picks a coral from the carton and opens a pink compact returns it. That is why we treat the swatch panel as its own print decision, separate from the rest of the artwork.',
+          'For a range of six shades or more, keep the structure, the insert and the main layout identical and change only the shade panel. You approve one dieline, one insert and one master design, and each shade becomes a small artwork change rather than a new job.',
+          'Short runs per shade usually print digitally, which avoids paying for new plates on every color. Longer runs on best-selling shades can move to offset, with a spot ink for the swatch so it holds from one reorder to the next.',
+        ],
+        link: { before: 'The trade-offs between the two press routes are set out in ', text: 'digital versus offset printing for packaging', href: '/blog/digital-printing-vs-offset-printing-for-packaging/', after: ', including where the cost lines cross.' },
+      },
+      {
+        h: 'Matching blush boxes to the rest of a makeup line',
+        body: [
+          'Blush rarely launches alone. It usually sits next to a bronzer, a highlighter and an eyeshadow palette, and buyers notice quickly when the cartons look like they came from four suppliers. Using the same board, the same finish and the same type layout across the line makes the brand read as one family on the shelf.',
+          'If the compacts are sold together as a set, a single outer box with a multi-cavity insert usually costs less than four printed singles inside a plain shipper, and it gives you one more panel to brand.',
+        ],
+        link: { before: 'When you plan the set, look at our ', text: 'custom makeup boxes for gift sets', href: '/makeup-boxes/', after: ' to see how a multi-product outer is specified.' },
+      },
+    ],
   },
   'foundation-boxes': {
     holds: 'a glass or plastic bottle, often with a pump, and usually part of a long shade range',

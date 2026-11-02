@@ -1,5 +1,6 @@
 ---
-import { withOverride } from '../lib/meta-overrides'
+import { withOverride, h1For } from '../lib/meta-overrides'
+import { factsFor } from '../data/products'
 import Base from '../layouts/Base.astro'
 import Breadcrumbs from '../components/Breadcrumbs.astro'
 import Gallery from '../components/Gallery.astro'
@@ -40,6 +41,7 @@ const blocks = sectionKeys
   .map((k) => ({ key: k, block: buildSection(k, p, traits) }))
   .filter((x) => x.block) as { key: string; block: NonNullable<ReturnType<typeof buildSection>> }[]
 const faqs = productFaqsFor(p, traits)
+const guide = factsFor(p.slug)?.guide ?? []
 const benefits = productBenefits(p)
 const related = relatedProducts(p, 4)
 /* Headings for the fixed bands. Derived from the same traits that chose the
@@ -111,7 +113,7 @@ const schema = S.graph([
     <div class="wrap p-grid">
       <div class="p-media">
         <p class="p-eyebrow">{cat.name}</p>
-        <h1>{p.name}</h1>
+        <h1>{h1For(path, p.name)}</h1>
         <p class="p-summary">{productSummary(p)}</p>
 
         <dl class="p-facts">
@@ -169,6 +171,31 @@ const schema = S.graph([
     </section>
   ))}
 
+  <!-- ============ product-specific buying guide (only where written) ============ -->
+  {guide.map((g, i) => (
+    <section class={`section ${(blocks.length + i) % 2 === 1 ? 'section-sunken' : ''} pb-guide`}>
+      <div class="wrap">
+        <div class={g.table ? 'pb-wide' : 'pb-prose'}>
+          <h2>{g.h}</h2>
+          {g.body.map((t) => <p>{t}</p>)}
+          {g.link && <p>{g.link.before}<a href={g.link.href}>{g.link.text}</a>{g.link.after}</p>}
+          {g.table && (
+            <div class="table-scroll">
+              <table class="data">
+                <thead><tr>{g.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+                <tbody>
+                  {g.table.rows.map((r) => (
+                    <tr><th scope="row">{r[0]}</th>{r.slice(1).map((cell) => <td>{cell}</td>)}</tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  ))}
+
   <!-- ============ specifications ============ -->
   {sectionKeys.includes('specTable') && (
     <section class="section section-sunken">
@@ -194,7 +221,8 @@ const schema = S.graph([
     categorySlug={p.categorySlug}
     productName={p.name}
     variant="band"
-    title={`Specify ${p.name} in under a minute`}
+    title={`Design Your Custom ${p.name.replace(/^Custom\s+/i, '')}`}
+    photos={p.images.slice(0, 3).map((im, i) => ({ base: im.base, width: im.width, height: im.height, alt: `${p.name} photo ${i + 1} for your custom design` }))}
   />
 
   <!-- ============ benefits ============ -->

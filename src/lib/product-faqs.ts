@@ -270,15 +270,18 @@ function scope(q: string, p: Product): string {
 export function productFaqsFor(p: Product, traits: Set<Trait>): Faq[] {
   const out: Faq[] = []
   const seen = new Set<string>()
+  const own = factsFor(p.slug)
+  const skip = (own?.skipFaqs ?? []).map((x) => x.toLowerCase())
   const push = (f: Faq, scoped = true) => {
+    if (skip.some((x) => f.q.toLowerCase().startsWith(x))) return
     if (scoped) f = { ...f, q: scope(f.q, p) }
     const k = f.q.toLowerCase()
     if (!seen.has(k)) { seen.add(k); out.push(f) }
   }
 
   // The product's own question leads, where one has been written for it.
-  const own = factsFor(p.slug)
   if (own?.ask) push(own.ask, false)
+  for (const a of own?.asks ?? []) push(a, false)
 
   // Then trait questions, ordered deterministically per product
   // so two products sharing traits still present them in a different sequence.
@@ -294,5 +297,6 @@ export function productFaqsFor(p: Product, traits: Set<Trait>): Faq[] {
   const start = Math.floor(hash(p.slug + 'u') * uni.length)
   for (let i = 0; i < uni.length; i++) push(uni[(start + i) % uni.length])
 
-  return out.slice(0, 12)
+  // Products with their own written questions keep the core buying answers too.
+  return out.slice(0, own?.asks?.length ? 15 : 12)
 }

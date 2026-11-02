@@ -9,9 +9,9 @@ import { SITE } from '../lib/site'
 import * as S from '../lib/schema'
 
 const path = '/custom-packaging-tool/'
-const title = 'Custom Packaging Design Tool | Build a Specification'
+const title = 'Design Your Custom Packaging | Build a Specification'
 const description = 'Configure box style, dimensions, material, printing, colors, finish and add-ons, then send the full specification with your quote request.'
-const trail = [{ name: 'Home', url: '/' }, { name: 'Packaging design tool', url: path }]
+const trail = [{ name: 'Home', url: '/' }, { name: 'Design your custom packaging', url: path }]
 
 const catOptions = categories
   .map((c) => ({ ...c, count: productsIn(c.slug).length }))
@@ -43,13 +43,13 @@ const swatches = [
 ]
 
 const faqs = [
-  { q: 'Does this tool give me a price?', a: 'No. It builds a specification and sends it with your quote request. We do not display an instant price because a verified pricing formula that accounts for size, board, print, finishing and quantity does not reduce to a calculator without misleading you.' },
+  { q: 'Does this order form give me a price?', a: 'No. It builds a specification and sends it with your quote request. We do not display an instant price because a verified pricing formula that accounts for size, board, print, finishing and quantity does not reduce to a calculator without misleading you.' },
   { q: 'Do I have to complete every step?', a: 'No. Anything you are unsure about can be left as "advise me" and we will recommend an option. The dimensions and quantity are the two that matter most.' },
   { q: 'Is the 3D preview an accurate render of my box?', a: 'It is a visual approximation showing proportions, color and finish character. It is not a color-accurate proof. For that, ask for a printed prototype on the actual substrate.' },
   { q: 'Will my configuration be saved?', a: 'Yes, in your own browser using local storage. Nothing is sent to us until you submit the form, and clearing your browser data removes it.' },
-  { q: 'Can I upload artwork through the tool?', a: 'Yes. Up to five files of 10 MB each in PDF, AI, EPS, SVG, PNG, JPG, WEBP or ZIP.' },
-  { q: 'Can I use the tool on a phone?', a: 'Yes. The layout stacks into a single column, the option chips stay tappable rather than shrinking into a dropdown, and every control is reachable by keyboard. The preview responds to a drag, and to the arrow keys once it has focus.' },
-  { q: 'What happens after I submit?', a: 'Your full configuration arrives with our team alongside your contact details and any artwork. We reply with a specification, a lead time and a written price, usually within one business day.' },
+  { q: 'Can I upload artwork with my specification?', a: 'Yes. Up to five files of 10 MB each in PDF, AI, EPS, SVG, PNG, JPG, WEBP or ZIP.' },
+  { q: 'Can I design my packaging on a phone?', a: 'Yes. The layout stacks into a single column, the option chips stay tappable rather than shrinking into a dropdown, and every control is reachable by keyboard. The preview responds to a drag, and to the arrow keys once it has focus.' },
+  { q: 'What happens after I submit?', a: 'Your full configuration arrives with our team alongside your contact details and any artwork. We reply with a specification, a lead time and a custom quote, usually within one business day.' },
   { q: 'What if my requirement is not in the options?', a: 'Describe it in the additional instructions field. The option lists cover common cases, not every possible structure.' },
   { q: 'Can I change the specification after submitting?', a: 'Yes. Nothing is committed until you approve a quote, and changes before production cost nothing beyond a reissued price.' },
   { q: 'How accurate do my dimensions need to be?', a: 'As accurate as you can manage — measure the product at its widest point in the state it will be packed. If you only have an approximation, say so and we will confirm before tooling.' },
@@ -69,7 +69,7 @@ const schema = S.graph([
   <section class="tool-hero">
     <div class="wrap">
       <p class="eyebrow">Specification builder</p>
-      <h1>Build Your Packaging Specification</h1>
+      <h1>Design Your Custom Packaging</h1>
       <p class="lede">
         Every choice on one screen — no steps to click through. Set what you know, leave the rest,
         and send it over. Anything you skip comes back as a recommendation.
@@ -83,7 +83,7 @@ const schema = S.graph([
     intro="Chips below cover the decisions that change a quote. Nothing here calculates a price — your configuration goes to our team and comes back priced."
   />
 
-  <Faqs faqs={faqs} title="Packaging Tool Questions" />
+  <Faqs faqs={faqs} title="Questions About Designing Your Packaging" />
   <CtaBand title="Prefer to Describe It in Your Own Words?" text="Skip the builder and send us a plain description of what you are packing. We will come back with a specification." />
 </Base>
 

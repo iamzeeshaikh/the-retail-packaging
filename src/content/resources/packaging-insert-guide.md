@@ -50,7 +50,7 @@ Board handles most products up to moderate weight. Foam is for anything genuinel
 
 A cavity cut to exact product dimensions will not accept the product. Manufacturing variance in both means an exact fit binds.
 
-Allow 1 mm to 2 mm clearance around the product for board inserts, slightly less for foam, which compresses. Softer products tolerate tighter cavities than rigid ones.
+Allow 1 mm to 2 mm clearance around the product for board inserts, slightly less for foam, which compresses. Softer products tolerate tighter cavities than rigid ones. Round items need the most care, because their widest point is not always obvious. On [blush boxes with compact inserts](/blush-boxes/) the cut-out is sized to the hinge of the compact, not the lid.
 
 Always include a finger relief cut. A cavity that grips well enough to protect in transit is one the customer cannot get the product out of.
 

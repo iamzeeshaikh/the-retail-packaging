@@ -94,7 +94,7 @@ export const infoPages: InfoPage[] = [
       { q: 'How quickly do you respond to a quote request?', a: 'Usually within one business day. If a requirement needs a structural mock-up before we can price it accurately, we tell you that rather than guessing at a number.' },
       { q: 'Which countries do you serve?', a: 'The United States, the United Kingdom, Canada and Australia. An order runs to the same timeline in all four — 3 to 5 business days of production after approval, 5 to 7 in transit. What changes is the freight cost, which we work out per consignment from weight, volume and destination.' },
       { q: 'Can I visit a facility?', a: 'We do not run public facility tours. For large programs we can arrange a production review with the relevant partner facility.' },
-      { q: 'How do I get started?', a: 'Send a quote request with your product dimensions, quantity and deadline. We reply with a specification, a lead time and a written price.' },
+      { q: 'How do I get started?', a: 'Send a quote request with your product dimensions, quantity and deadline. We reply with a specification, a lead time and a custom quote.' },
     ],
   }),
 
@@ -114,7 +114,7 @@ export const infoPages: InfoPage[] = [
         body: ['Every order follows the same route. The only variable is how long each stage takes, and that depends almost entirely on how complete the information is at the start.'],
         steps: [
           { h: 'Requirement', d: 'You send product dimensions, weight, quantity, deadline and destination. If you have a material or finish in mind, say so. If not, say that too — a guess is less useful than an honest blank.' },
-          { h: 'Specification and quote', d: 'We return a board grade, structure, print method, finishing list, lead time and written price. Where a cheaper route exists, it appears in the same document.' },
+          { h: 'Specification and quote', d: 'We return a board grade, structure, print method, finishing list, lead time and custom quote. Where a cheaper route exists, it appears in the same document.' },
           { h: 'Dieline', d: 'Once the quote is approved we send a dieline template sized to your product. Artwork is built on this template, not on a guessed rectangle.' },
           { h: 'Prepress and proof', d: 'Our team checks bleed, resolution, fonts, color build and cut lines, then issues a digital proof. Physical samples are available where fit or color is critical.' },
           { h: 'Production', d: 'Printing, die-cutting, finishing and assembly. Most formats complete in 3 to 5 business days after proof approval.' },
@@ -609,7 +609,7 @@ export const infoPages: InfoPage[] = [
       { q: 'Can you produce recyclable or compostable packaging?', a: 'Yes. Recycled board, recyclable mono-material films and certified compostable stocks are all available. Those are three different claims, so tell us which one you intend to print on the pack.' },
       { q: 'Do you print inside boxes?', a: 'Yes, on mailers, folding cartons and rigid boxes. It matters most when the product does not fill the pack, since that is when the interior is visible at opening.' },
       { q: 'What happens if I need to reorder?', a: 'We hold your dieline, board specification, color targets and approved artwork on file. Reorders skip most of prepress and reuse existing tooling at no further cost.' },
-      { q: 'How do I start?', a: 'Send a quote request with your product dimensions, quantity and deadline. We reply with a specification, a lead time and a written price, usually within one business day.' },
+      { q: 'How do I start?', a: 'Send a quote request with your product dimensions, quantity and deadline. We reply with a specification, a lead time and a custom quote, usually within one business day.' },
     ],
   }),
 ]
@@ -634,7 +634,7 @@ export const INFO_BANDS: Record<string, InfoBands> = {
   'about-us': {
     eyebrow: 'Start here',
     h2: 'Tell us what you are packing',
-    lede: 'Send the product and the quantity. You get back a board grade, a structure, a print method and a written price — the same specification described above.',
+    lede: 'Send the product and the quantity. You get back a board grade, a structure, a print method and a custom quote — the same specification described above.',
     faqTitle: 'Questions buyers ask before working with us',
   },
   'how-it-works': {

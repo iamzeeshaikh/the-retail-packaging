@@ -296,7 +296,7 @@ export const statesB: Place[] = [
     ],
     cta: {
       h: 'Quote a Georgia delivery',
-      body: 'Send the quantity and, for promotional work, the date it has to land. We will work backwards and give you a written price.',
+      body: 'Send the quantity and, for promotional work, the date it has to land. We will work backwards and give you a custom quote.',
     },
   }),
 
@@ -501,7 +501,7 @@ export const statesB: Place[] = [
     ],
     cta: {
       h: 'Specify a Michigan run',
-      body: 'Tell us where in your chain the packaging sees unheated space. We will specify the adhesive and liner around it and send a written price.',
+      body: 'Tell us where in your chain the packaging sees unheated space. We will specify the adhesive and liner around it and send a custom quote.',
     },
   }),
 ]

@@ -146,6 +146,7 @@ const schema = S.graph([
           <div class="wrap"><div class="cc-prose">
             <h2>{b.h}</h2>
             {b.body.map((t) => <p>{t}</p>)}
+            {b.link && <p>{b.link.before}<a href={b.link.href}>{b.link.text}</a>{b.link.after}</p>}
           </div></div>
         </section>
       )
@@ -312,7 +313,7 @@ const schema = S.graph([
   <QuickSpec
     categorySlug={category.slug}
     variant="band"
-    title={`Specify your ${short.toLowerCase()} in under a minute`}
+    title={`Design Your Custom ${short}`}
   />
 
   <!-- ============ GALLERY ============ -->
@@ -354,6 +355,7 @@ const schema = S.graph([
       return (
         <section class={cls}><div class="wrap"><div class="cc-prose">
           <h2>{b.h}</h2>{b.body.map((t) => <p>{t}</p>)}
+          {b.link && <p>{b.link.before}<a href={b.link.href}>{b.link.text}</a>{b.link.after}</p>}
         </div></div></section>
       )
     }
@@ -406,7 +408,7 @@ const schema = S.graph([
         <h2>Quote a {short} Run</h2>
         <p class="lede">
           Send the product details and the quantity you have in mind. We reply with a specification
-          and a written price, usually within one business day.
+          and a custom quote, usually within one business day.
         </p>
         <p class="muted small" style="margin-top:var(--s-5)">{SITE.priceLine}</p>
       </div>

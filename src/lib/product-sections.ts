@@ -242,7 +242,14 @@ function finishes(c: Ctx): Block {
     return {
       h: `Finishing ${p.name.toLowerCase()}`,
       body: [
-        k.press,
+        // k.press already leads the printing section; repeating it here put the
+        // same paragraph on the page twice.
+        has(c, 'luxury')
+          ? 'Each applied finish is a separate production step, which is why a short high-finish run can take longer than a long plain one.'
+          : pick([
+              'Finishing is applied in the same production run, so stock is not shipped between vendors.',
+              'Finishes change how a pack reads more than they change how it performs. Pick the one or two that carry the product and leave the rest.',
+            ], p.slug + 'fl'),
         pick([
           'Each finish below is a separate pass on the press or the finishing line, which is why they are quoted individually rather than bundled.',
           'Every finish listed here is its own pass through the line, so each one is priced on its own rather than folded into a single figure.',
@@ -475,7 +482,7 @@ function ordering(c: Ctx): Block {
     `What we need from you`,
   ]
   const first = [
-    `Send the product dimensions, the quantity and your deadline. What comes back is a board grade, a structure, a print method, a lead time and a written price — not a number on its own.`,
+    `Send the product dimensions, the quantity and your deadline. What comes back is a board grade, a structure, a print method, a lead time and a custom quote — not a number on its own.`,
     `The useful starting point is the product, not the pack. Give us its measurements and the quantity, and we work the ${f.singular} outward from there.`,
     `Tell us what goes inside, how many you need and when. Those three answers are enough for us to specify and price the job properly.`,
     `Start with dimensions and quantity. If you already run something similar, a physical sample tells us more in a minute than a specification does in a page.`,

@@ -31,6 +31,17 @@ export interface ProductFacts {
   press?: string
   /** One product-specific question worth answering. */
   ask?: { q: string; a: string }
+  /** Further product-specific questions, asked ahead of the trait and universal ones. */
+  asks?: { q: string; a: string }[]
+  /** Trait or form questions that are wrong for this product (matched on the start of the question). */
+  skipFaqs?: string[]
+  /** Extra buying-guide sections written for this product alone. One internal link at most per section. */
+  guide?: {
+    h: string
+    body: string[]
+    link?: { before: string; text: string; href: string; after: string }
+    table?: { head: string[]; rows: string[][] }
+  }[]
 }
 
 export type ProductFactsMap = Record<string, ProductFacts>

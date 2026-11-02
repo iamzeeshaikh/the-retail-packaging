@@ -21,6 +21,8 @@ export interface Props {
   variant?: 'band' | 'panel'
   title?: string
   intro?: string
+  /** Product photos shown beside the preview, so a product page opens on its own pack. */
+  photos?: { base: string; width: number; height: number; alt: string }[]
 }
 const {
   categorySlug,
@@ -28,6 +30,7 @@ const {
   variant = 'band',
   title = 'Build your specification in under a minute',
   intro = 'Set what you know, leave the rest. Everything here travels with your request, so nothing gets retyped.',
+  photos = [],
 } = Astro.props
 
 const catList = categories
@@ -64,6 +67,18 @@ const uid = `qs-${Math.random().toString(36).slice(2, 8)}`
       </ul>
 
       <BoxPreview brandLine={productName} />
+
+      {photos.length > 0 && (
+        <figure class="qs-photos">
+          <div class="qs-photo-row">
+            {photos.slice(0, 3).map((ph) => (
+              <img src={`${ph.base}-400.webp`} width={ph.width} height={ph.height}
+                alt={ph.alt} loading="lazy" decoding="async" />
+            ))}
+          </div>
+          <figcaption>Start from these {productName.toLowerCase()} and change anything in the form.</figcaption>
+        </figure>
+      )}
     </header>
 
     <form class="qs-form" data-qs method="POST" action="/api/quote/" enctype="multipart/form-data" novalidate>
@@ -219,6 +234,10 @@ const uid = `qs-${Math.random().toString(36).slice(2, 8)}`
   .qs-head h2 { font-size: var(--fs-2xl); margin-bottom: var(--s-4); }
   .qs-band .qs-head h2 { color: #fff; }
   .qs-intro { font-size: var(--fs-md); max-width: 46ch; }
+  .qs-photos { margin: var(--s-6) 0 0; }
+  .qs-photo-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); }
+  .qs-photo-row img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-sm, 2px); background: #fff; }
+  .qs-photos figcaption { margin-top: var(--s-2); font-size: var(--fs-xs); opacity: 0.75; }
   .qs-band .qs-intro { color: rgba(244, 244, 245, 0.78); }
   .qs-panel .qs-intro { color: var(--text-muted); }
   .qs-assure { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); margin-top: var(--s-6);

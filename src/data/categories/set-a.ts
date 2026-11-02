@@ -362,7 +362,9 @@ export const categoriesA: CategoryMap = {
       body: [
         'Cosmetic cartons wrap around bottles, jars and tubes, and the measurement that matters is the widest point — which is frequently not the base. Cap height, pump height and any applied label thickness all count.',
         'Send the actual container if you can. A measurement taken from a drawing misses flex in a squeezable tube and the thickness of a label already applied, and both decide whether the carton closes cleanly.',
+        'Powder compacts are the exception to the bottle rule. A round compact is widest at its hinge, it sits flat rather than upright, and in a square carton it turns unless an insert holds it.',
       ],
+      link: { before: 'That is why our ', text: 'custom blush boxes for pressed compacts', href: '/blush-boxes/', after: ' are quoted with a board insert cut to the compact as standard.' },
     },
     chooseTable: {
       h: 'Carton, sleeve or label',

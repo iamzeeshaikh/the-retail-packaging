@@ -69,7 +69,7 @@ export const statesA: Place[] = [
     ordering: {
       h: 'Working with us from California',
       body: [
-        'Send the product dimensions, the quantity and the disclosures that apply. We come back with a board grade, a structure, a print method and a written price, usually within one business day.',
+        'Send the product dimensions, the quantity and the disclosures that apply. We come back with a board grade, a structure, a print method and a custom quote, usually within one business day.',
         'Because so many California briefs involve a compliance panel, we will normally send a dieline template with the panel area blocked out before you commit design time to the artwork.',
       ],
     },
@@ -108,7 +108,7 @@ export const statesA: Place[] = [
     ],
     cta: {
       h: 'Quote a California run',
-      body: 'Send the dimensions, the quantity and any compliance panel you need to carry. We reply with a full specification and a written price.',
+      body: 'Send the dimensions, the quantity and any compliance panel you need to carry. We reply with a full specification and a custom quote.',
     },
   }),
 
@@ -210,7 +210,7 @@ export const statesA: Place[] = [
     ],
     cta: {
       h: 'Price a Texas run',
-      body: 'Send the quantity, the drop locations and where the stock will be stored. We will come back with a specification, a coating recommendation and a written price.',
+      body: 'Send the quantity, the drop locations and where the stock will be stored. We will come back with a specification, a coating recommendation and a custom quote.',
     },
   }),
 
@@ -322,7 +322,7 @@ export const statesA: Place[] = [
     ],
     cta: {
       h: 'Get a Florida specification',
-      body: 'Tell us the quantity, the deadline and how the stock will be stored. We will recommend a coating and send a written price.',
+      body: 'Tell us the quantity, the deadline and how the stock will be stored. We will recommend a coating and send a custom quote.',
     },
   }),
 

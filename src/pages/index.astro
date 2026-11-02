@@ -59,7 +59,7 @@ const faqs = [
   { q: 'Which countries do you ship to?', a: 'The United States, the United Kingdom, Canada and Australia, on the same timeline in all four: 3 to 5 business days of production after artwork approval, then 5 to 7 business days in transit. Freight is quoted per consignment with your price.' },
   { q: 'Can you produce recyclable or compostable packaging?', a: 'Most of our formats can be produced on recycled board or with recyclable materials, and several can be made certified compostable. Recycled content, curbside recyclability and compostability are three different claims, so tell us which one you need to support and we will specify a material that genuinely backs it.' },
   { q: 'Do you print on the inside of boxes?', a: 'Yes, interior printing is available on mailer boxes, folding cartons and rigid boxes. It is most worth the cost when the product does not fill the box, because that is when the customer actually sees the inside face at opening.' },
-  { q: 'How do I start an order?', a: 'Send a quote request with your product dimensions, the quantity you need and your deadline. We reply with a specification, a lead time and a written price, usually within one business day.' },
+  { q: 'How do I start an order?', a: 'Send a quote request with your product dimensions, the quantity you need and your deadline. We reply with a specification, a lead time and a custom quote, usually within one business day.' },
 ]
 
 const title = 'Custom Retail Packaging Manufacturer | The Retail Packaging'
@@ -95,7 +95,7 @@ const schema = S.graph([
         <div class="hero-aside">
           <p class="hero-sub">
             No stock sizes. Send the product dimensions and the quantity you need, and we return
-            a specification, a lead time and a written price.
+            a specification, a lead time and a custom quote.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="/request-a-quote/">Request a quote</a>
@@ -175,8 +175,8 @@ const schema = S.graph([
           Production takes 3 to 5 business days after you approve the proof, and transit takes a
           further 5 to 7 business days to addresses in the United States, the United Kingdom, Canada
           and Australia. We supply the dieline, prepress checks every file, and nothing prints until
-          you sign off. If you are not sure which structure fits, the
-          <a href="/custom-packaging-tool/">packaging specification tool</a> narrows it down in a
+          you sign off. If you are not sure which structure fits, the step-by-step order form to
+          <a href="/custom-packaging-tool/">design your custom packaging</a> narrows it down in a
           minute.
         </p>
       </div>
@@ -279,7 +279,7 @@ const schema = S.graph([
     </div>
   </section>
 
-  <QuickSpec variant="band" />
+  <QuickSpec variant="band" title="Design Your Custom Retail Packaging" />
 
   <!-- ============ PROCESS ============ -->
   <section class="section">
@@ -296,7 +296,7 @@ const schema = S.graph([
       <div class="steps">
         {[
           { h: 'Requirement', d: 'Dimensions, weight, quantity, deadline, destination.' },
-          { h: 'Specification and quote', d: 'Board grade, structure, print method, lead time, written price.' },
+          { h: 'Specification and quote', d: 'Board grade, structure, print method, lead time, custom quote.' },
           { h: 'Dieline', d: 'A template cut to your product, not a stock rectangle.' },
           { h: 'Prepress and proof', d: 'Bleed, resolution, fonts and cut lines checked before plate.' },
           { h: 'Production', d: 'Print, die-cut, finish and assemble. 3 to 5 business days.' },

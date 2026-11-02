@@ -32,6 +32,8 @@ export type CSection =
 export interface CProse {
   h: string
   body: string[]
+  /** One contextual internal link for the section, rendered as its own paragraph. */
+  link?: { before: string; text: string; href: string; after: string }
 }
 
 export interface CCategory {

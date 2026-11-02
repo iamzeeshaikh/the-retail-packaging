@@ -48,7 +48,7 @@ Die-cut corrugated or chipboard is the most common insert material and handles t
 
 Corrugated inserts are cut from the same E-flute or B-flute board as shipping packaging and folded or slotted into dividers, platforms and cavity trays. They are inexpensive, ship flat, and recycle with the outer box in a single stream.
 
-Chipboard is thinner and denser, better suited to shallow trays and pads inside smaller retail packs where corrugated would be too bulky.
+Chipboard is thinner and denser, better suited to shallow trays and pads inside smaller retail packs where corrugated would be too bulky. A round makeup compact is the classic case. Our [custom blush boxes](/blush-boxes/) use a thin board insert with a round cut-out, so the compact cannot turn and scuff its lid on the way to the shelf.
 
 Board handles most products up to moderate weight. Where it struggles is with anything genuinely fragile — glass, ceramics, unprotected screens — because board resists movement well but absorbs impact poorly.
 

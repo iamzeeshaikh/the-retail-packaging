@@ -23,7 +23,7 @@ ${cats}
 
 ## Key pages
 - [Request a quote](${SITE.origin}/request-a-quote/)
-- [Packaging design tool](${SITE.origin}/custom-packaging-tool/)
+- [Design your custom packaging](${SITE.origin}/custom-packaging-tool/)
 - [Resource hub](${SITE.origin}/resources/)
 - [Packaging blog](${SITE.origin}/blog/)
 - [US locations](${SITE.origin}/locations/)

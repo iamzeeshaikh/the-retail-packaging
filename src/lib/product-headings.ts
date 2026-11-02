@@ -65,7 +65,7 @@ export function quoteIntro({ p, t }: HeadCtx): string {
         : has(t, 'foodContact')
           ? 'what you are packing and the volumes you run'
           : 'what you are packing'
-  return `Name, email, phone and ${what}. Attach artwork if you have it. We reply with a specification and a written price, usually within one business day.`
+  return `Name, email, phone and ${what}. Attach artwork if you have it. We reply with a specification and a custom quote, usually within one business day.`
 }
 
 /* ---------- benefits band ---------- */
@@ -197,5 +197,5 @@ export function ctaText({ p, t }: HeadCtx): string {
         : has(t, 'luxury', 'gifting', 'cosmetic')
           ? 'Send the dimensions, the quantity and the finish you want'
           : 'Send the dimensions and quantity you need'
-  return `${ask}. We reply with a full specification and a written price, usually within one business day.`
+  return `${ask}. We reply with a full specification and a custom quote, usually within one business day.`
 }
