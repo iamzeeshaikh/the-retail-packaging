@@ -2,9 +2,9 @@
 
 | Metric | Value |
 |---|---|
-| pages | 489 |
+| pages | 491 |
 | indexable | 486 |
-| noindex | 3 |
+| noindex | 5 |
 | categories | 26 |
 | products | 371 |
 | critical | 0 |

@@ -6,7 +6,7 @@
  * withheld until verified review data exists — see `RATINGS_ENABLED`.
  */
 import { SITE, abs, canonical } from './site'
-import { PACK_QTY, PACK_PRICE_TEXT, SHIP_COUNTRIES, HANDLING_DAYS, TRANSIT_DAYS } from './order.mjs'
+import { PACK_QTY, UNIT_PRICE_TEXT, SHIP_COUNTRIES, HANDLING_DAYS, TRANSIT_DAYS } from './order.mjs'
 
 /**
  * Offer validity: one year from the build date, computed rather than pinned to
@@ -195,10 +195,10 @@ export function product(input: ProductSchemaInput): Json {
     brand: { '@type': 'Brand', name: SITE.name },
     manufacturer: { '@id': `${SITE.origin}/#organization` },
     image: input.images.map((i) => abs(i)),
-    /* A single Offer, not an AggregateOffer. The price is the online pack price from
-       src/lib/order.mjs (100 units for $30.00, owner 2026-10-26): the same constant the
-       order box, the checkout, api/order.js and the Merchant feed read, so the page, the
-       listing and the order cannot drift. eligibleQuantity says the price is for 100.
+    /* A single Offer, not an AggregateOffer. The price is the PER-UNIT price from
+       src/lib/order.mjs ($0.30, owner 2026-11-05) — the same "Starting from $0.30 per box"
+       number the order box prints and the Merchant feed carries, so the page, the listing
+       and the order cannot drift. eligibleQuantity says the minimum run is 100 units.
        Shipping is free to all four markets: 3-5 business days production after proof
        approval, then 5-7 in transit. */
     offers: {
@@ -206,8 +206,8 @@ export function product(input: ProductSchemaInput): Json {
       '@id': `${url}#offer`,
       url,
       priceCurrency: 'USD',
-      price: PACK_PRICE_TEXT,
-      eligibleQuantity: { '@type': 'QuantitativeValue', value: PACK_QTY, unitCode: 'C62' },
+      price: UNIT_PRICE_TEXT,
+      eligibleQuantity: { '@type': 'QuantitativeValue', minValue: PACK_QTY, unitCode: 'C62' },
       priceValidUntil: priceValidUntil(),
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',

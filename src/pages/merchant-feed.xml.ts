@@ -1,11 +1,12 @@
 // Google Merchant feed, built from the same catalog and the same src/lib/order.mjs
 // constants as the product pages, their JSON-LD, the checkout and api/order.js:
-// one item per product, 100 units for $30.00, free shipping to US/GB/CA/AU.
+// one item per product at the PER-UNIT price ($0.30, the "Starting from" number the page
+// shows — owner 2026-11-05, never the pack total), minimum run 100, free shipping to US/GB/CA/AU.
 import type { APIRoute } from 'astro'
 import { products, categoryBySlug } from '../lib/catalog'
 import { productSummary } from '../lib/copy'
 import { SITE } from '../lib/site'
-import { PACK_QTY, PACK_PRICE_TEXT, SHIP_COUNTRIES, HANDLING_DAYS, TRANSIT_DAYS } from '../lib/order.mjs'
+import { PACK_QTY, UNIT_PRICE_TEXT, SHIP_COUNTRIES, HANDLING_DAYS, TRANSIT_DAYS } from '../lib/order.mjs'
 
 const x = (s: unknown) => String(s ?? '').replace(/[<>&'"]/g, (c) => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', "'": '&apos;', '"': '&quot;' })[c]!)
 
@@ -22,14 +23,13 @@ export const GET: APIRoute = () => {
       const cat = categoryBySlug.get(p.categorySlug)
       return `  <item>
     <g:id>TRP-${x(p.slug)}</g:id>
-    <title>${x(`${p.name} - ${PACK_QTY} Custom Printed Units`)}</title>
-    <description>${x(`${productSummary(p)} Sold in runs of ${PACK_QTY} units on our standard build, printed with your artwork after a free digital proof.`)}</description>
+    <title>${x(`${p.name} - Custom Printed, Minimum ${PACK_QTY} Units`)}</title>
+    <description>${x(`${productSummary(p)} Priced per unit on our standard build, minimum run ${PACK_QTY} units, printed with your artwork after a free digital proof.`)}</description>
     <link>${SITE.origin}${p.url}</link>
     <g:image_link>${x(imgs[0])}</g:image_link>${imgs.slice(1).map((u) => `\n    <g:additional_image_link>${x(u)}</g:additional_image_link>`).join('')}
     <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
-    <g:price>${PACK_PRICE_TEXT} USD</g:price>
-    <g:multipack>${PACK_QTY}</g:multipack>
+    <g:price>${UNIT_PRICE_TEXT} USD</g:price>
     <g:brand>${x(SITE.name)}</g:brand>
     <g:identifier_exists>no</g:identifier_exists>
     <g:mpn>${x(`TRP-${p.slug.toUpperCase()}`)}</g:mpn>

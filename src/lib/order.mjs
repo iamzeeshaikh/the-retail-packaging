@@ -14,6 +14,11 @@ export const MAX_PACKS = 50
 export const CURRENCY = 'USD'
 export const money = (n) => `$${Number(n).toFixed(2)}`
 export const PACK_PRICE_TEXT = PACK_PRICE.toFixed(2)
+/** Price of ONE unit on the standard build: the "Starting from $0.30 per box" number every
+ *  product page shows. Owner 2026-11-05: the Offer JSON-LD and the Merchant feed carry this
+ *  per-unit price, never the pack total, so the listing price equals the visible price. */
+export const UNIT_PRICE = PACK_PRICE / PACK_QTY
+export const UNIT_PRICE_TEXT = UNIT_PRICE.toFixed(2)
 export const PACK_LINE = `${PACK_QTY} units for ${money(PACK_PRICE)}`
 
 /** Production after proof approval, then transit, in business days. Same figures the site already states. */
