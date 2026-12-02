@@ -516,6 +516,19 @@ table.data tbody tr:last-child td { border-bottom: 0; }
 table.data th[scope='row'] { font-weight: 600; color: var(--ink); }
 table.data td.num { font-variant-numeric: tabular-nums; text-align: right; }
 
+/* Markdown tables in article prose carry no class, so they get the table.data
+   look here. display:block lets a wide table scroll inside itself on a phone. */
+.prose table:not(.data) {
+  display: block; width: fit-content; max-width: 100%; overflow-x: auto;
+  border-collapse: collapse; border: 1px solid var(--border); background: var(--paper); font-size: var(--fs-sm);
+}
+.prose table:not(.data) th, .prose table:not(.data) td {
+  padding: 0.85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top;
+}
+.prose table:not(.data) thead th { background: var(--bone-deep); font-weight: 600; color: var(--ink); }
+.prose table:not(.data) tbody tr:last-child td { border-bottom: 0; }
+.prose table:not(.data) td:first-child { font-weight: 600; color: var(--ink); }
+
 /* quantity price-break table */
 .price-table td.save { color: var(--ok); font-weight: 600; }
 .price-table tbody tr:hover { background: var(--ox-tint); }
