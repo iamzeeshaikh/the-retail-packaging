@@ -19,8 +19,10 @@ import { depthR } from './batch-r'
 import { depthS } from './batch-s'
 import { depthT } from './batch-t'
 import { depthU } from './batch-u'
+import { depthL } from './batch-l'
+import { depthM } from './batch-m'
 
 /** Per-product depth content: own questions and buying-guide sections. */
 export type DepthMap = Record<string, Pick<ProductFacts, 'asks' | 'guide' | 'skipFaqs'>>
 
-export const DEPTH: DepthMap[] = [depthA, depthB, depthC, depthD, depthE, depthG, depthH, depthJ, depthK, depthZz, depthI, depthF, depthN, depthO, depthP, depthQ, depthR, depthS, depthT, depthU]
+export const DEPTH: DepthMap[] = [depthA, depthB, depthC, depthD, depthE, depthG, depthH, depthJ, depthK, depthZz, depthI, depthF, depthN, depthO, depthP, depthQ, depthR, depthS, depthT, depthU, depthL, depthM]
