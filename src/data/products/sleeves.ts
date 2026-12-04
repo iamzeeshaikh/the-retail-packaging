@@ -220,7 +220,7 @@ export const sleeveFacts: ProductFactsMap = {
     sizeNote: 'Sized to the folded garment, which varies with fold method more than with garment size.',
     failure: 'The sleeve is sized to a folded medium, and a folded XL in the same fold is noticeably thicker.',
     buyerNote: 'One sleeve size is ordered for a full size range, when garment thickness changes with size.',
-    context: 'apparel retail and direct despatch where the fold and band are the presentation',
+    context: 'apparel retail and direct shipping where the fold and band are the presentation',
     detail: 'Standardize the fold method first, then measure the largest size folded that way.',
     spec: 'A light board or heavy paper. It is a presentation band, not a protective element.',
     press: 'Size identification on the sleeve saves staff unfolding garments to check, which is a real operational benefit.',

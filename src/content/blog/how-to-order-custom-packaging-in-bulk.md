@@ -6,7 +6,7 @@ publishDate: 2026-08-08
 updatedDate: 2026-08-11
 keyword: order custom packaging in bulk
 heroProduct: corrugated-shipping-boxes
-heroAlt: Corrugated shipping boxes stacked flat on a pallet ready for bulk despatch
+heroAlt: Corrugated shipping boxes stacked flat on a pallet ready for bulk shipping
 faqs:
   - q: How do I decide how much to order?
     a: From demand you can evidence, not from where the price breaks fall. Calculate consumption per month, decide how many months of cover you are comfortable holding, and order that. A better unit price on stock you never use is not a saving.

@@ -150,8 +150,8 @@ export const categoriesB: CategoryMap = {
       head: ['Channel', 'Format', 'Why'],
       rows: [
         ['Retail shelf or rail', 'Folding carton or garment box', 'Presentation and stacking'],
-        ['Direct despatch, non-fragile', 'Flat poly or paper mailer', 'Lowest dimensional weight'],
-        ['Direct despatch, premium', 'Rigid or corrugated mailer box', 'Unboxing carries the brand'],
+        ['Direct shipping, non-fragile', 'Flat poly or paper mailer', 'Lowest dimensional weight'],
+        ['Direct shipping, premium', 'Rigid or corrugated mailer box', 'Unboxing carries the brand'],
         ['Wholesale to stockists', 'Plain corrugated with polybags', 'Protection only, no print needed'],
       ],
     },
@@ -165,7 +165,7 @@ export const categoriesB: CategoryMap = {
     applications: {
       h: 'What we package here',
       intro: 'The apparel work we quote most.',
-      items: ['T-shirts and knitwear for direct despatch', 'Suits and formalwear in garment boxes', 'Socks, underwear and accessories in retail cartons', 'Footwear in shoe boxes with a shipping outer', 'Wholesale bulk to stockists in plain corrugated'],
+      items: ['T-shirts and knitwear for direct shipping', 'Suits and formalwear in garment boxes', 'Socks, underwear and accessories in retail cartons', 'Footwear in shoe boxes with a shipping outer', 'Wholesale bulk to stockists in plain corrugated'],
     },
     resources: [
       { href: '/resources/custom-packaging-size-guide/', anchor: 'sizing to a folded garment', note: 'Where the shipping saving comes from.' },

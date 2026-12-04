@@ -132,7 +132,7 @@ export const categoriesA: CategoryMap = {
       { q: 'Are poly mailers recyclable?', a: 'Through store drop-off in many areas rather than curbside. Mono-material polyethylene is the more recyclable option; mixed-material films generally are not. If recyclability is a stated claim, we will keep to mono-material.' },
       { q: 'Can you match a mailer we already use?', a: 'Yes — send the dimensions or a sample. But it is worth asking whether the existing box is right before we reproduce it, because most are inherited rather than chosen.' },
       { q: 'What is the minimum order for mailers?', a: 'A flat 100 units on any format, which is enough to trial a smaller size against real shipments before switching a line over.' },
-      { q: 'Do you supply plain unprinted mailers?', a: 'Yes, and for third-party fulfillment or wholesale despatch it is usually the sensible choice — one plain stock serves every client.' },
+      { q: 'Do you supply plain unprinted mailers?', a: 'Yes, and for third-party fulfillment or wholesale shipping it is usually the sensible choice — one plain stock serves every client.' },
       { q: 'How much do custom mailers cost?', a: 'From $0.30 per piece at large volumes. For a shipper the more useful figure is total cost per parcel including freight and damage, which we are happy to work through with you.' },
     ],
     cta: {

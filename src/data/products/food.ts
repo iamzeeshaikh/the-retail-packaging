@@ -98,7 +98,7 @@ export const foodFacts: ProductFactsMap = {
     sizeNote: 'Sized around a 250 g or 1 kg bag, commonly 4 × 3 × 8 in and 7 × 5 × 11 in respectively.',
     failure: 'The carton is specified as if it needs a barrier, adding cost for protection the inner bag is already providing.',
     buyerNote: 'Roasters ask for a barrier board and a valve on the carton. The valve belongs on the bag; the carton only needs to present and stack.',
-    context: 'specialty retail shelves and subscription despatch, where the carton is the visible brand',
+    context: 'specialty retail shelves and subscription shipping, where the carton is the visible brand',
     detail: 'Separating the two jobs is the saving here: barrier on the inner bag, print quality and rigidity on the outer carton.',
     pairs: ['tea-boxes', 'cereal-boxes', 'chocolate-boxes'],
   },

@@ -17,7 +17,7 @@ faqs:
   - q: When should I use a rigid box instead of a folding carton?
     a: When the feel of the pack is part of what the customer is paying for. Rigid is hand-assembled from wrapped grayboard and ships assembled, so both unit cost and freight are considerably higher. A folding carton with a good finish reads as premium for much less if the box is posted rather than handed over.
   - q: What is a roll-end tuck front and why is it the standard e-commerce box?
-    a: It is a one-piece corrugated box with a hinged lid that tucks into the front. It needs no tape, assembles in one movement, protects well and opens cleanly — which is why it became the default for direct-to-consumer despatch where the unboxing matters.
+    a: It is a one-piece corrugated box with a hinged lid that tucks into the front. It needs no tape, assembles in one movement, protects well and opens cleanly — which is why it became the default for direct-to-consumer shipping where the unboxing matters.
   - q: Can one structure work for both retail shelf and shipping?
     a: Rarely without compromise. Shelf wants face area and finish; shipping wants tight dimensions and crush resistance. A retail carton inside a plain shipper usually costs less overall than one box attempting both, and performs better in each role.
   - q: How do I know if I need a locking corner on a tray?

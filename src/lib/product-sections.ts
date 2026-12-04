@@ -107,7 +107,7 @@ function useCases(c: Ctx): Block {
   }
   const items = f.applications.slice()
   if (has(c, 'foodContact')) items.unshift('Counter service and takeaway')
-  if (has(c, 'shipping')) items.unshift('Direct-to-consumer despatch')
+  if (has(c, 'shipping')) items.unshift('Direct-to-consumer shipping')
   if (has(c, 'gifting')) items.unshift('Gifting and seasonal editions')
   if (has(c, 'display')) items.unshift('Point-of-purchase display')
 

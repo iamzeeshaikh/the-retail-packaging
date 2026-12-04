@@ -183,7 +183,7 @@ export const bagFacts: ProductFactsMap = {
     pairs: ['mini-gift-bags', 'velvet-bags', 'luxury-gift-bags'],
   },
   'mini-gift-bags': {
-    holds: 'a very small item — a ring, an earring pair, a favor — where the bag is almost jewellery-scale',
+    holds: 'a very small item — a ring, an earring pair, a favor — where the bag is almost jewelry-scale',
     sizeNote: 'Smaller again, around 3 × 2 × 4 in, where handle and gusset construction get genuinely fiddly.',
     failure: 'Handles are out of proportion at this scale, either too thick to look right or too thin to hold.',
     buyerNote: 'A standard handle is applied to a miniature bag, and the proportion looks wrong even when the bag is well made.',

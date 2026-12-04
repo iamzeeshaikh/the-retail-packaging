@@ -8,7 +8,7 @@ keyword: wholesale packaging orders
 kind: guide
 order: 140
 heroProduct: corrugated-shipping-boxes
-heroAlt: Palletized corrugated boxes prepared for bulk despatch
+heroAlt: Palletized corrugated boxes prepared for bulk shipping
 faqs:
   - q: How much should I order on a first run?
     a: Against demand you can evidence, not against a price break. A better unit price on stock that becomes obsolete is not a saving, and first runs are exactly where forecasts are least reliable. Our minimum is 100 units, which exists so a structure can be validated before a large commitment.
