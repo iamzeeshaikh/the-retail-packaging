@@ -59,6 +59,10 @@ export interface FormFactor {
   applications: string[]
   /** Structural detail worth calling out on a spec table. */
   specNotes: Record<string, string>
+  /** Set by fitForm() (src/lib/form-fit.ts) for products patched from their own data. */
+  fitted?: boolean
+  /** Primary material on a fitted form; null when the facts do not name one. */
+  material?: string | null
 }
 
 export const FORM_FACTORS: Record<FormFactorId, FormFactor> = {

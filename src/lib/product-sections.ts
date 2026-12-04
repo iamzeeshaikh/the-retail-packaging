@@ -102,7 +102,9 @@ function useCases(c: Ctx): Block {
     return {
       h: `Where ${p.name.toLowerCase()} are actually used`,
       body: [`${p.name} are specified for ${k.context}. ${k.detail}`],
-      list: { items },
+      // A fitted form has no form-level applications; one bullet repeating the
+      // sentence above is not worth a list.
+      ...(items.length > 1 ? { list: { items } } : {}),
     }
   }
   const items = f.applications.slice()
@@ -151,9 +153,16 @@ function structure(c: Ctx): Block {
 function materials(c: Ctx): Block {
   const { p, f, k } = c
   if (k?.spec) {
+    if (!f.materials.length)
+      return {
+        h: `The substrate for ${p.name.toLowerCase()}`,
+        body: [k.spec, `The exact material is confirmed at quote. ${k.detail}`],
+      }
     return {
       h: `The substrate for ${p.name.toLowerCase()}`,
-      body: [k.spec, `The options we would consider for this format are below; ${k.detail.charAt(0).toLowerCase()}${k.detail.slice(1)}`],
+      body: [k.spec, f.fitted
+        ? `This is what we would specify. ${k.detail}`
+        : `The options we would consider for this format are below; ${k.detail.charAt(0).toLowerCase()}${k.detail.slice(1)}`],
       list: { items: f.materials },
     }
   }
@@ -178,7 +187,10 @@ function materials(c: Ctx): Block {
   return { h: 'Materials that suit this format', body: [lead, second], list: { items: f.materials } }
 }
 
-function materialTable(c: Ctx): Block {
+function materialTable(c: Ctx): Block | null {
+  // The comparison rows are generic board grades; they do not describe a
+  // product whose form had to be fitted from its own data.
+  if (c.f.fitted) return null
   const rows: string[][] = has(c, 'barrier')
     ? [
         ['Uncoated kraft', 'None', 'Dry goods, short shelf life'],
@@ -217,6 +229,14 @@ function materialTable(c: Ctx): Block {
 
 function printing(c: Ctx): Block {
   const { p, f, k } = c
+  if (k?.press && f.fitted) {
+    return {
+      h: `Printing ${p.name.toLowerCase()}`,
+      body: [k.press, f.printing.length
+        ? `For ${p.name.toLowerCase()} the route is: ${f.printing[0].charAt(0).toLowerCase()}${f.printing[0].slice(1)}.`
+        : 'The print route is confirmed at quote, once we know the run length and the artwork.'],
+    }
+  }
   if (k?.press) {
     return {
       h: `Printing ${p.name.toLowerCase()}`,
@@ -256,8 +276,8 @@ function finishes(c: Ctx): Block {
           'Finishes are costed one at a time because each is a separate operation — that way you can see which one is carrying the price.',
           'The finishes below are quoted line by line. Each is an additional pass, so dropping one is a real saving rather than a rounding difference.',
         ], p.slug + 'fin'),
-      ],
-      list: { items: f.finishes },
+      ].map((s, i) => (i === 1 && !f.finishes.length ? 'Finishes are confirmed at quote.' : s)),
+      ...(f.finishes.length ? { list: { items: f.finishes } } : {}),
     }
   }
   const lead = has(c, 'luxury')
@@ -272,8 +292,12 @@ function finishes(c: Ctx): Block {
 
 /* ------------------------------------------------------------------- inserts */
 
-function inserts(c: Ctx): Block {
+function inserts(c: Ctx): Block | null {
   const { p, f } = c
+  // Generic fitted-insert advice; a form fitted from the product's own data
+  // (honeycomb wrap, stitched folder, divided carrier) gets nothing rather than
+  // advice written for drop-in cavity inserts.
+  if (f.fitted) return null
   return {
     h: 'Holding the contents in place',
     body: [
@@ -281,7 +305,7 @@ function inserts(c: Ctx): Block {
         ? 'Device packaging is an insert problem before it is a box problem. The cavity is cut to the geometry of the item, and once the contents cannot move, the outer rarely needs to be heavier than a standard grade.'
         : 'Where a product needs to be held still, a fitted insert cut to its profile does more for damage rates than a heavier outer board. It usually costs less too, because you can drop a grade on the outer.',
     ],
-    list: { items: f.addons },
+    ...(f.addons.length ? { list: { items: f.addons } } : {}),
   }
 }
 
@@ -562,7 +586,7 @@ function mistakes(c: Ctx): Block {
 
 /* ------------------------------------------------------------------ dispatch */
 
-const BUILDERS: Record<PSection, ((c: Ctx) => Block) | null> = {
+const BUILDERS: Record<PSection, ((c: Ctx) => Block | null) | null> = {
   overview, useCases, structure, materials, materialTable, printing, finishes,
   inserts, sizing, protection, shelf, shipping, storage, sustainability,
   artwork, sampling, ordering, cost, mistakes, compliance,

@@ -3,6 +3,7 @@ import imagesRaw from '../data/images.json'
 import catImagesRaw from '../data/category-images.json'
 import { classify, FORM_FACTORS, NAV_FORM, industriesFor, type FormFactor, type Industry } from './taxonomy'
 import { factsFor } from '../data/products'
+import { fitForm } from './form-fit'
 
 export interface RawProduct {
   name: string
@@ -49,7 +50,7 @@ export const categories: Category[] = (raw.categories as Category[]).slice()
 
 export const products: Product[] = (raw.products as RawProduct[]).map((p) => ({
   ...p,
-  form: FORM_FACTORS[classify(p.name, p.slug)],
+  form: fitForm(FORM_FACTORS[classify(p.name, p.slug)], p.slug),
   navForm: NAV_FORM[p.slug] ?? classify(p.name, p.slug),
   images: imageMap[p.slug] ?? [],
   industries: industriesFor(p.categorySlug),

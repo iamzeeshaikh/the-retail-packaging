@@ -14,6 +14,7 @@ import { INDUSTRIES, industriesFor } from './taxonomy'
 import { factsFor } from '../data/products'
 import { traitsOf } from './product-traits'
 import { benefitLabels } from './product-headings'
+import { primaryMaterial, materialInCopy } from './form-fit'
 
 /* Same line as SITE.priceLine, the online pack price from src/lib/order.mjs
    the Product Offer quotes. One constant, so page text and schema cannot
@@ -82,12 +83,18 @@ export function productIntro(p: Product): string[] {
 /** Short summary used on cards and meta descriptions. */
 export function productSummary(p: Product): string {
   const f = p.form
-  const material = f.materials[0]
+  /* This text is also the Merchant feed description and the start of the
+     Product JSON-LD description. A fitted form with no stated material falls
+     back to the material-free wording rather than naming one. */
+  const material = primaryMaterial(f)
+  const generic = `Custom ${lower(p.name)} produced to your size and substrate, with printing and finishing handled in one run.`
   return pick(
     [
-      `Made-to-order ${lower(p.name)} in ${material.toLowerCase()}, printed to your artwork and cut to your dimensions.`,
-      `Custom ${lower(p.name)} produced to your size and substrate, with printing and finishing handled in one run.`,
-      `${p.name} built to your specification — your dimensions, your board, your print.`,
+      material
+        ? `Made-to-order ${lower(p.name)} in ${materialInCopy(f, material)}, printed to your artwork and cut to your dimensions.`
+        : generic,
+      generic,
+      `${p.name} built to your specification: your dimensions, your board, your print.`,
       `Bespoke ${lower(p.name)} manufactured to order, with material and finish chosen around how the product ships.`,
     ],
     p.slug + 's'
@@ -486,11 +493,16 @@ export function productMeta(p: Product): { title: string; description: string } 
   ]
   const title = clampText(pick(titleOptions, p.slug + 't'), 60)
 
+  /* Fitted forms (src/lib/form-fit.ts) carry sentence-length printing and
+     finish rows and may have no stated material, so they use the variants that
+     do not splice those in, falling back to the neutral one. */
+  const neutral = `${p.name} manufactured to order. Choose your board, print and finish, then request a quote for your quantity.`
+  const mat = primaryMaterial(f)
   const descOptions = [
-    `Custom ${lower(p.name)} made to your dimensions in ${f.materials[0].toLowerCase()}. Printing, finishing and delivery from one supplier.`,
-    `Order ${lower(p.name)} built to your size and artwork. ${f.printing[0]} printing, ${f.finishes[0].toLowerCase()} finishing, US and export shipping.`,
-    `${p.name} manufactured to order. Choose your board, print and finish, then request a quote for your quantity.`,
-    `Made-to-order ${lower(p.name)} with your artwork. Custom dimensions, ${f.materials[0].toLowerCase()} and fast delivery.`,
+    mat ? `Custom ${lower(p.name)} made to your dimensions in ${materialInCopy(f, mat)}. Printing, finishing and delivery from one supplier.` : neutral,
+    f.fitted ? neutral : `Order ${lower(p.name)} built to your size and artwork. ${f.printing[0]} printing, ${f.finishes[0].toLowerCase()} finishing, US and export shipping.`,
+    neutral,
+    mat ? `Made-to-order ${lower(p.name)} with your artwork. Custom dimensions, ${materialInCopy(f, mat)} and fast delivery.` : neutral,
   ]
   const description = clampText(pick(descOptions, p.slug + 'd'), 132)
   return { title, description }

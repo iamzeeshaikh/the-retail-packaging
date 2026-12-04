@@ -25,6 +25,7 @@ import { PACK_QTY, PACK_PRICE, money } from '../lib/order.mjs'
 import { unitWord } from '../lib/unit'
 import * as S from '../lib/schema'
 import { SPEC_OVERRIDES } from '../data/products/spec-overrides'
+import { primaryMaterial } from '../lib/form-fit'
 
 export interface Props { product: Product }
 const { product: p } = Astro.props
@@ -96,7 +97,7 @@ const schema = S.graph([
     description: `${productSummary(p)} ${f.sizing}`,
     images: p.images.slice(0, 6).map((i) => `${i.base}-1400.webp`),
     category: cat.name,
-    material: f.materials[0],
+    material: primaryMaterial(f) ?? undefined,
     // No rating passed — verified review data does not exist yet.
   }),
   S.faqPage(path, faqs),
