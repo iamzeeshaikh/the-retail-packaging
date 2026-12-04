@@ -133,6 +133,13 @@ const schema = S.graph([
           <div><dt>Delivery</dt><dd>Free shipping</dd></div>
         </dl>
 
+        <!-- Below 1040px the order box and quote form stack under the gallery,
+             out of the first screen; these two links bring them into reach. -->
+        <div class="p-jump">
+          <a class="btn btn-primary" href="#quote" data-analytics="hero-quote-click">Get a quote</a>
+          <a class="btn btn-outline" href="#order" data-analytics="hero-order-click">Order online</a>
+        </div>
+
         <Gallery product={p} />
       </div>
 
@@ -317,6 +324,16 @@ const schema = S.graph([
     margin: 0; font-size: var(--fs-sm); font-weight: 500; color: var(--ink);
     font-variant-numeric: tabular-nums; text-wrap: nowrap;
   }
+
+  .p-jump { display: none; }
+  @media (max-width: 1040px) {
+    .p-jump {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--s-3); margin: calc(-1 * var(--s-4)) 0 var(--s-6);
+    }
+    .p-jump .btn { justify-content: center; text-align: center; }
+  }
+  #quote, #order { scroll-margin-top: calc(var(--header-h) + 1rem); }
 
   .p-panel { position: sticky; top: calc(var(--header-h) + 1.5rem); }
   @media (max-width: 1040px) { .p-panel { position: static; } }
