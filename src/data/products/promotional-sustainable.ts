@@ -16,13 +16,13 @@ export const promoSustainableFacts: ProductFactsMap = {
   /* ---------- Promotional Packaging ---------- */
 
   'event-tickets': {
-    holds: 'nothing — this is a printed security item, where the job is controlled numbering rather than containment',
+    holds: 'nothing: this is a printed security item, where the job is controlled numbering rather than containment',
     sizeNote: 'Commonly 8 × 3 in with a perforated stub around a third of the length, printed in books or on a continuous run.',
     failure: 'Two tickets carry the same number, so the door has no way to tell a duplicate from an original and the count stops meaning anything.',
     buyerNote: 'Numbering is treated as a print detail to confirm later, when it is the whole point of the item and has to be specified before the run.',
     context: 'venue doors and gate control, where staff have seconds to decide whether a ticket is genuine',
     detail: 'Sequential numbering has to be specified with its start value, its range and whether the stub repeats the number. A stub without the matching number is no use for reconciliation.',
-    spec: '300 gsm board or a security stock. Perforation strength matters — it must tear cleanly by hand but survive a pocket.',
+    spec: '300 gsm board or a security stock. Perforation strength matters: it must tear cleanly by hand but survive a pocket.',
     press: 'If forgery is a genuine concern, a foil block or a UV-visible mark is far harder to reproduce than any printed design.',
     pairs: ['promotional-boxes', 'presentation-boxes'],
     ask: {
@@ -33,7 +33,7 @@ export const promoSustainableFacts: ProductFactsMap = {
   'influencer-boxes': {
     holds: 'a seeded product plus tissue, a card and whatever else is meant to come out on camera in sequence',
     sizeNote: 'Generous rather than tight, commonly 10 × 8 × 4 in, because the reveal needs room and a tightly packed box films badly.',
-    failure: 'The recipient has to fight the tape open on camera, and the first ten seconds of the video — the part that gets watched — is someone struggling with a box.',
+    failure: 'The recipient has to fight the tape open on camera, and the first ten seconds of the video, the part that gets watched, is someone struggling with a box.',
     buyerNote: 'It is specified like a shipping carton, when the entire commercial purpose is how it looks and behaves while being opened on video.',
     context: 'seeding campaigns filmed by the recipient, where the unboxing is the deliverable and there is no second take',
     detail: 'A magnetic or ribbon-pull closure that opens in one movement, with no tape anywhere on the visible pack. Ship it inside a plain outer if it needs transit protection.',
@@ -46,7 +46,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     },
   },
   'pr-boxes': {
-    holds: 'a product together with printed press material — a release, a fact sheet, sometimes a USB or a print file',
+    holds: 'a product together with printed press material: a release, a fact sheet, sometimes a USB or a print file',
     sizeNote: 'Sized around the largest flat document rather than the product, so US Letter at 8.5 × 11 in usually sets the footprint.',
     failure: 'The press release is folded to fit, which is exactly the impression a press kit is meant to avoid.',
     buyerNote: 'The box is designed around the product and the documents are added afterwards, at which point the only way they fit is folded.',
@@ -57,12 +57,12 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['influencer-boxes', 'presentation-boxes', 'promotional-boxes'],
     ask: {
       q: 'How big does a press box need to be?',
-      a: 'Large enough to take a Letter sheet unfolded — 8.5 × 11 in — which usually means the paperwork sets the footprint rather than the product. A folded release in a premium box is the most common thing we are asked to fix in this category.',
+      a: 'Large enough to take a Letter sheet unfolded (8.5 × 11 in), which usually means the paperwork sets the footprint rather than the product. A folded release in a premium box is the most common thing we are asked to fix in this category.',
     },
   },
   'presentation-boxes': {
     holds: 'a sample set, an award, or a high-value single item that is handed over rather than shipped to a shelf',
-    sizeNote: 'Cut to the contents with deliberate clearance — a presentation piece needs visible space around it, unlike a retail carton where clearance reads as waste.',
+    sizeNote: 'Cut to the contents with deliberate clearance: a presentation piece needs visible space around it, unlike a retail carton where clearance reads as waste.',
     failure: 'The base bows under a heavy item because a rigid box looks strong and a wrapped chipboard base is not, on its own, structural.',
     buyerNote: 'Rigid construction is assumed to mean strong construction. Rigid is about finish; load still has to be carried by the fitment and the base board.',
     context: 'client handovers, awards and sales sample sets, where the box is opened in front of the person it was made for',
@@ -72,22 +72,22 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['pr-boxes', 'influencer-boxes', 'home-fragrance-boxes'],
     ask: {
       q: 'How heavy can a rigid presentation box go?',
-      a: 'Rigid handles real weight, but the fitment has to carry it into the walls rather than resting it on the base — that is what stops the bottom bowing. Tell us the weight at quoting and we will specify the base board and the fitment together.',
+      a: 'Rigid handles real weight, but the fitment has to carry it into the walls rather than resting it on the base. That is what stops the bottom bowing. Tell us the weight at quoting and we will specify the base board and the fitment together.',
     },
   },
   'promotional-boxes': {
     holds: 'a giveaway or campaign item, usually in a run far shorter than a retail order',
-    sizeNote: 'Whatever the item needs, but the run length is the live variable — these are commonly ordered in tens and hundreds rather than thousands.',
+    sizeNote: 'Whatever the item needs, but the run length is the live variable: these are commonly ordered in tens and hundreds rather than thousands.',
     failure: 'The unit price comes back far higher than expected, because a litho setup was quoted against a run too short to absorb it.',
     buyerNote: 'A retail specification is brought to a 200-unit campaign, and the tooling and plate costs land entirely on those 200 units.',
     context: 'events, campaigns and internal launches, where the deadline is fixed and the quantity is small',
-    detail: 'Below roughly 500 units, digital print changes the economics completely — no plates, no make-ready, and artwork can change between runs at no cost.',
+    detail: 'Below roughly 500 units, digital print changes the economics completely: no plates, no make-ready, and artwork can change between runs at no cost.',
     spec: 'Digitally printed folding carton for short runs. We will say when the quantity has grown enough for litho to be the cheaper route.',
     press: 'Short runs make variable data cheap. Names, regions or event dates per unit cost almost nothing on a digital press.',
     pairs: ['influencer-boxes', 'event-tickets', 'presentation-boxes'],
     ask: {
       q: 'What is the minimum quantity for a promotional run?',
-      a: 'Our MOQ is 100 units on every format. Below about 500 we would normally quote digital rather than litho — no plate cost, and the price per unit at those quantities is usually a fraction of the litho equivalent.',
+      a: 'Our MOQ is 100 units on every format. Below about 500 we would normally quote digital rather than litho: no plate cost, and the price per unit at those quantities is usually a fraction of the litho equivalent.',
     },
   },
 
@@ -95,7 +95,7 @@ export const promoSustainableFacts: ProductFactsMap = {
 
   'eco-friendly-cosmetic-packaging': {
     holds: 'a cosmetic container inside a carton that has to survive a recyclability claim as well as a shelf',
-    sizeNote: 'Same dimensional problem as any cosmetic carton — the difference is entirely in the material and finish decisions, not the size.',
+    sizeNote: 'Same dimensional problem as any cosmetic carton. The difference is entirely in the material and finish decisions, not the size.',
     failure: 'The carton is rejected at curbside because a plastic laminate was applied for the soft-touch finish, and a laminated carton is not accepted as paper in most US municipal streams.',
     buyerNote: 'Recycled content is specified carefully and then a plastic lamination is added for the finish, which undoes the claim entirely.',
     context: 'beauty brands making a public environmental commitment, where the claim is checked by customers more closely than in most categories',
@@ -105,7 +105,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['eco-friendly-soap-packaging-boxes', 'kraft-packaging', 'minimal-packaging'],
     ask: {
       q: 'Can I have a soft-touch finish and still call the carton recyclable?',
-      a: 'Not with a plastic laminate — that takes it out of the paper stream in most US municipalities. A soft-touch aqueous varnish gets you close on feel and keeps the carton curbside recyclable. We will send both so you can judge the difference by hand.',
+      a: 'Not with a plastic laminate. That takes it out of the paper stream in most US municipalities. A soft-touch aqueous varnish gets you close on feel and keeps the carton curbside recyclable. We will send both so you can judge the difference by hand.',
     },
   },
   'eco-friendly-paper-tube': {
@@ -120,7 +120,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['eco-friendly-tube-packaging', 'kraft-packaging', 'home-fragrance-boxes'],
     ask: {
       q: 'Are paper tubes actually recyclable?',
-      a: 'Only if the ends are paper too. A spiral-wound board tube with metal ends crimped on cannot be separated by a consumer and generally is not accepted. Specify paperboard ends explicitly — the metal version is the default in most catalogs.',
+      a: 'Only if the ends are paper too. A spiral-wound board tube with metal ends crimped on cannot be separated by a consumer and generally is not accepted. Specify paperboard ends explicitly: the metal version is the default in most catalogs.',
     },
   },
   'eco-friendly-soap-packaging-boxes': {
@@ -135,14 +135,14 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['eco-friendly-cosmetic-packaging', 'kraft-packaging', 'minimal-packaging'],
     ask: {
       q: 'Why is there an oily mark on my soap boxes?',
-      a: 'Essential oils migrating out of the bar into uncoated board — it usually appears two to six weeks after packing. An inner greaseproof wrap solves it and keeps the carton itself recyclable. A barrier coating on the outside would fix the stain and cost you the claim.',
+      a: 'Essential oils migrating out of the bar into uncoated board. It usually appears two to six weeks after packing. An inner greaseproof wrap solves it and keeps the carton itself recyclable. A barrier coating on the outside would fix the stain and cost you the claim.',
     },
   },
   'eco-friendly-tube-packaging': {
     holds: 'a squeeze tube or a stick product inside a secondary carton or sleeve',
     sizeNote: 'Set by the tube laid flat with its cap on, so typically 1.75 × 1.25 × 6 in, and the shoulder is wider than the body.',
     failure: 'The pack is presented as sustainable when the tube itself is a multi-layer plastic laminate, which is the component that actually cannot be recycled.',
-    buyerNote: 'Work goes into the carton while the tube — the part with the real environmental problem — is left exactly as it was.',
+    buyerNote: 'Work goes into the carton while the tube, the part with the real environmental problem, is left exactly as it was.',
     context: 'skincare and personal care brands under pressure to justify a sustainability position on the whole pack',
     detail: 'Be specific about which component the claim covers. "Recyclable carton" is defensible and true; "recyclable packaging" around a multi-layer tube is not.',
     spec: 'Recycled board carton, with a mono-material tube specified where the format allows one.',
@@ -150,16 +150,16 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['eco-friendly-paper-tube', 'eco-friendly-cosmetic-packaging', 'minimal-packaging'],
     ask: {
       q: 'Can I call the whole pack recyclable?',
-      a: 'Only if every component is. Most squeeze tubes are multi-layer laminates and are not widely recyclable, so a claim covering the whole pack would be wrong even with a perfect carton. Claim the carton specifically — it is accurate and it holds up.',
+      a: 'Only if every component is. Most squeeze tubes are multi-layer laminates and are not widely recyclable, so a claim covering the whole pack would be wrong even with a perfect carton. Claim the carton specifically: it is accurate and it holds up.',
     },
   },
   'kraft-packaging': {
     holds: 'anything where the unbleached board itself is the intended look rather than a cost decision',
-    sizeNote: 'No fixed range — kraft is a material choice applied across formats, so dimensions follow whichever format you are specifying.',
+    sizeNote: 'No fixed range: kraft is a material choice applied across formats, so dimensions follow whichever format you are specifying.',
     failure: 'Printed colors come out muddy and dark, because they are sitting on a brown substrate rather than on white, and nobody saw a sample first.',
     buyerNote: 'Artwork is approved on a white screen and a white proof, then printed on brown board where every color shifts.',
     context: 'brands using an unbleached look deliberately, across food, cosmetics, e-commerce and gifting',
-    detail: 'Kraft subtracts from every color laid on it. Either design for that — one or two colors, high contrast — or specify a white underprint, which costs an extra pass.',
+    detail: 'Kraft subtracts from every color laid on it. Either design for that (one or two colors, high contrast) or specify a white underprint, which costs an extra pass.',
     spec: 'Recycled kraft board, with a white-lined variant available where color fidelity matters more than the exposed brown look.',
     press: 'Fine detail and pale tints disappear on kraft. Solid marks and heavy line weights are what hold up.',
     pairs: ['eco-friendly-soap-packaging-boxes', 'minimal-packaging', 'eco-friendly-cosmetic-packaging'],
@@ -190,7 +190,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     holds: 'two or four filled cups, carried one-handed by someone who is also carrying something else',
     sizeNote: 'Standard two-cup and four-cup footprints, with the cup aperture cut to the rim diameter rather than to the base.',
     failure: 'The handle aperture tears through while the tray is being carried, because condensation and heat have softened the board around it.',
-    buyerNote: 'It is specified as dry board, when in service it is always damp — from condensation on cold cups or steam from hot ones.',
+    buyerNote: 'It is specified as dry board, when in service it is always damp, from condensation on cold cups or steam from hot ones.',
     context: 'coffee shops and drive-through service, where a tray is loaded quickly and carried immediately',
     detail: 'The handle area needs either a moisture-resistant board or a reinforced aperture. It is the single point where these fail and it fails under load.',
     spec: 'Molded pulp or E-flute corrugated with a moisture-resistant treatment on the handle area.',
@@ -198,22 +198,22 @@ export const promoSustainableFacts: ProductFactsMap = {
     pairs: ['cold-cup-boxes', 'french-fries-containers'],
     ask: {
       q: 'Why do cup carriers tear at the handle?',
-      a: 'Moisture. Condensation from cold drinks or steam from hot ones softens the board exactly where the load is concentrated. A moisture-resistant board or a reinforced handle aperture fixes it — heavier dry board on its own does not.',
+      a: 'Moisture. Condensation from cold drinks or steam from hot ones softens the board exactly where the load is concentrated. A moisture-resistant board or a reinforced handle aperture fixes it. Heavier dry board on its own does not.',
     },
   },
   'cold-cup-boxes': {
     holds: 'a stack of nested cold cups, either for retail sale or for delivery to a service counter',
-    sizeNote: 'Set by the nested stack height, which is far less than the cups added together — 50 nested 16 oz cups run around 20 in, not 50 cup heights.',
+    sizeNote: 'Set by the nested stack height, which is far less than the cups added together: 50 nested 16 oz cups run around 20 in, not 50 cup heights.',
     failure: 'The stack telescopes out of the carton end in transit and the rims deform, which means the cups no longer seat properly in a lid.',
     buyerNote: 'The carton is sized from a rough estimate of the stack rather than from a measured nested stack, so the count per carton is wrong.',
     context: 'foodservice supply and cash-and-carry, where cartons are stacked on racking and opened progressively',
     detail: 'Nest the actual cups and measure that stack. Nesting depth varies with the taper and it is not something that can be calculated from the cup height.',
     spec: 'C-flute corrugated with an end-opening dieline, so cups can be drawn from one end without collapsing the carton.',
-    press: 'Print the count, size and lid compatibility on the end panel — that is the face that shows on a shelf of stacked cartons.',
+    press: 'Print the count, size and lid compatibility on the end panel: that is the face that shows on a shelf of stacked cartons.',
     pairs: ['cardboard-cup-holder', 'french-fries-containers'],
     ask: {
       q: 'How do I work out how many cups fit in a carton?',
-      a: 'Nest a stack and measure it — the taper means nesting depth is only a fraction of the cup height, and it differs between cup designs. Send us a nested stack of the actual cups and we will size the carton and confirm the count per case.',
+      a: 'Nest a stack and measure it: the taper means nesting depth is only a fraction of the cup height, and it differs between cup designs. Send us a nested stack of the actual cups and we will size the carton and confirm the count per case.',
     },
   },
   'french-fries-containers': {
@@ -235,14 +235,14 @@ export const promoSustainableFacts: ProductFactsMap = {
   /* ---------- Custom Bands ---------- */
 
   'belly-band-packaging': {
-    holds: 'nothing on its own — it wraps an existing product or box to add branding without replacing the pack',
+    holds: 'nothing on its own: it wraps an existing product or box to add branding without replacing the pack',
     sizeNote: 'Specified as circumference plus overlap, not as a flat width and length. The overlap is 1 to 1.5 in for a glued band.',
     failure: 'The band is cut to the exact circumference with no overlap, so there is nothing to glue and the run is unusable.',
     buyerNote: 'Flat dimensions are supplied as though it were a label, when the measurement that matters is the path all the way around the product plus the joint.',
     context: 'retail and subscription brands adding seasonal or campaign branding over a standard base pack',
     detail: 'Measure the full path around the product, including corner radius, then add the overlap. On a square box the corners take more length than the flat faces suggest.',
     spec: '150 to 250 gsm. Too light and it tears at the corners; too heavy and it will not fold cleanly around them.',
-    press: 'A band is the cheapest way to run a seasonal variant — the base pack stays as it is and only the band changes.',
+    press: 'A band is the cheapest way to run a seasonal variant: the base pack stays as it is and only the band changes.',
     pairs: ['minimal-packaging', 'promotional-boxes', 'presentation-boxes'],
     ask: {
       q: 'What measurements do you need for a belly band?',
@@ -257,7 +257,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     context: 'fitness retail and online sales, where a set is bought on the strength range and used over months',
     detail: 'Each strength needs its own labeled position, or a printed card that maps color to resistance. Latex also degrades under UV and ozone, so an opaque carton outlasts a clear window.',
     spec: 'Folding carton or a printed box with a partition per band, in preference to a clear-fronted pack.',
-    press: 'Print the resistance range prominently — it is the specification customers compare across brands and it decides the sale.',
+    press: 'Print the resistance range prominently: it is the specification customers compare across brands and it decides the sale.',
     pairs: ['belly-band-packaging', 'promotional-boxes'],
     ask: {
       q: 'Should resistance bands be sold in a window pack?',

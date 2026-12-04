@@ -17,7 +17,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     holds: 'a kettle, blender, toaster or similar counter-top unit, heavy enough that the carton is structural rather than presentational',
     sizeNote: 'Driven by the appliance plus the cushioning around it, commonly 10 to 24 in on the longest side. The cushioning allowance is usually 1.5 to 2 in per side, not the half-inch buyers assume.',
     failure: 'The carton is stacked three or four high on a pallet and the bottom unit crushes at the corners, because the walls were rated for the appliance alone rather than for everything sitting on top of it.',
-    buyerNote: 'Board is chosen by feel — "something thick" — when the number that decides it is the edge crush rating against the stacking height in the warehouse.',
+    buyerNote: 'Board is chosen by feel ("something thick") when the number that decides it is the edge crush rating against the stacking height in the warehouse.',
     context: 'pallet racking, LTL freight and retail backrooms, where the carton is stacked and moved several times before a customer ever sees it',
     detail: 'Tell us the stacking height and whether it travels palletized or by parcel courier. Those two answers set the flute and the wall count; the appliance weight on its own does not.',
     spec: 'Double-wall BC flute for anything above roughly 15 lb or stacked more than two high. Single-wall C is enough for a light unit shipped singly.',
@@ -25,12 +25,12 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['electronics-boxes', 'speaker-boxes', 'car-battery-packaging'],
     ask: {
       q: 'How thick does the board need to be for a heavy appliance?',
-      a: 'Thickness is the wrong measure — edge crush rating and stacking height are what decide it. A 12 lb blender shipped singly is fine in single-wall C flute; the same blender stacked four high on a pallet needs double-wall BC. Tell us the stacking height and we will specify against it.',
+      a: 'Thickness is the wrong measure: edge crush rating and stacking height are what decide it. A 12 lb blender shipped singly is fine in single-wall C flute; the same blender stacked four high on a pallet needs double-wall BC. Tell us the stacking height and we will specify against it.',
     },
   },
   'car-battery-packaging': {
     holds: 'a lead-acid battery weighing 30 to 50 lb, with corrosive contents and terminals that must not short against anything',
-    sizeNote: 'Close-fitted to the battery case, typically 8 to 13 in long, with almost no void — a battery that can slide inside its carton is the problem, not the solution.',
+    sizeNote: 'Close-fitted to the battery case, typically 8 to 13 in long, with almost no void: a battery that can slide inside its carton is the problem, not the solution.',
     failure: 'The base gives way while the carton is being lifted, because the weight sits on a glued bottom flap that was never designed to carry it.',
     buyerNote: 'The specification is written around the walls and the base is treated as an afterthought, when on this product the base is the only panel that genuinely has to hold.',
     context: 'automotive parts distribution and trade counters, where units are lifted by hand repeatedly and stored on low racking',
@@ -51,7 +51,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     context: 'accessory pegs and till-point displays, where units sit alongside dozens of near-identical competitors',
     detail: 'Coil the cable the way it will actually be packed and measure that stack. A cable coiled at 2.5 in diameter needs a different carton from the same cable coiled at 1.75 in.',
     spec: '16pt to 18pt SBS. Light board makes a bulging carton worse, and this is a format where the tuck has to stay shut.',
-    press: 'Regulatory marks — FCC, UL, voltage and wattage — take real panel space on a carton this small. Lay them out before the brand, not after.',
+    press: 'Regulatory marks (FCC, UL, voltage and wattage) take real panel space on a carton this small. Lay them out before the brand, not after.',
     pairs: ['earbud-boxes', 'electronics-boxes', 'headphone-boxes'],
     ask: {
       q: 'Why do my charger cartons keep popping open?',
@@ -70,18 +70,18 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['headphone-boxes', 'smartwatch-boxes', 'charger-boxes'],
     ask: {
       q: 'Do I need a rigid box or will a folding carton do?',
-      a: 'A folding carton with a well-made insert covers most of it. Rigid earns its cost when the pack is part of the review — unboxing videos, gifting, above roughly the $150 price point. We will quote both so the difference is visible against your margin.',
+      a: 'A folding carton with a well-made insert covers most of it. Rigid earns its cost when the pack is part of the review: unboxing videos, gifting and premium models. We will quote both so the difference is visible against your margin.',
     },
   },
   'electronics-boxes': {
     holds: 'mixed powered goods where the shared risks are static, drop damage and a compliance panel that has to be right',
-    sizeNote: 'No single range — this is the format we quote when the product does not fit one of the named categories, so the dieline is cut from your dimensions rather than adapted from a stock size.',
+    sizeNote: 'No single range. This is the format we quote when the product does not fit one of the named categories, so the dieline is cut from your dimensions rather than adapted from a stock size.',
     failure: 'A drop onto a corner transmits straight through to the product, because the void fill was specified to stop movement rather than to absorb impact.',
     buyerNote: 'Stopping the product moving is treated as the same problem as protecting it. They are different: a tightly packed product with no cushioning still takes the full shock of a drop.',
     context: 'mixed electronics catalogs, where one buyer is specifying packs for a range of products with quite different weights',
     detail: 'Movement and impact are separate problems with separate answers. Fitted board stops movement; a corrugated pad, foam or a suspension insert absorbs impact. Most briefs need both.',
     spec: 'Single-wall E flute for small items where print quality matters, B or C flute once weight or drop height climbs.',
-    press: 'If any part of the range carries an anti-static requirement, say so at quoting — it changes the liner, and it cannot be added after the board is bought.',
+    press: 'If any part of the range carries an anti-static requirement, say so at quoting: it changes the liner, and it cannot be added after the board is bought.',
     pairs: ['charger-boxes', 'speaker-boxes', 'appliances-packaging'],
     ask: {
       q: 'Can one carton spec cover a whole product range?',
@@ -100,18 +100,18 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['earbud-boxes', 'speaker-boxes', 'smartwatch-boxes'],
     ask: {
       q: 'Why do headphone boxes bow at the lid?',
-      a: 'Headband tension. Even folded, the band is a spring pressing outward, and over weeks on a shelf that sets a curve into the lid. The fix is dimensional — allow for the band under compression — plus an insert that carries the load into the walls instead of the lid.',
+      a: 'Headband tension. Even folded, the band is a spring pressing outward, and over weeks on a shelf that sets a curve into the lid. The fix is dimensional: allow for the band under compression, plus an insert that carries the load into the walls instead of the lid.',
     },
   },
   'light-bulb-boxes': {
     holds: 'thin glass that is almost weightless and breaks from shock rather than from load',
     sizeNote: 'Small and closely fitted, from 2.5 in square for a standard lamp upward, with multipack cartons sized in twos, fours and sixes.',
     failure: 'The glass breaks in a pack that shows no external damage at all, because the bulb was held tight against a rigid wall with nothing to absorb the shock.',
-    buyerNote: 'A snug fit is assumed to be a safe fit. For glass it is the opposite — held rigid against board, the shock goes straight into the envelope.',
+    buyerNote: 'A snug fit is assumed to be a safe fit. For glass it is the opposite: held rigid against board, the shock goes straight into the envelope.',
     context: 'hardware and grocery shelves and parcel delivery, where a single carton is handled by several couriers',
     detail: 'The bulb needs to be suspended rather than clamped. A board partition that holds it at the base and the neck, with clearance at the glass, survives a drop that a tight-fitting box does not.',
     spec: 'E flute with a die-cut partition, or folding carton with an internal fitment for multipacks.',
-    press: 'US retail requires the FTC Lighting Facts panel — brightness in lumens, energy cost, life and light appearance. It is a fixed layout with a fixed minimum size, so block it into the dieline first.',
+    press: 'US retail requires the FTC Lighting Facts panel: brightness in lumens, energy cost, life and light appearance. It is a fixed layout with a fixed minimum size, so block it into the dieline first.',
     pairs: ['electronics-boxes', 'appliances-packaging'],
     ask: {
       q: 'What has to appear on a light bulb box for US retail?',
@@ -145,14 +145,14 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['headphone-boxes', 'electronics-boxes', 'appliances-packaging'],
     ask: {
       q: 'Are corner blocks really necessary?',
-      a: 'On a dense product, yes. Roughly four out of five transit failures we see on speakers are corner impacts, and corner cushioning addresses that directly where extra wall thickness mostly does not. It is also usually the cheaper of the two.',
+      a: 'On a dense product, yes. Corner impacts are the most common transit failure we see on speakers, and corner cushioning addresses that directly where extra wall thickness mostly does not. It is also usually the cheaper of the two.',
     },
   },
 
   /* ---------- Custom Jewelry Boxes ---------- */
 
   'bracelet-boxes': {
-    holds: 'a bracelet or bangle, which is either laid out straight or held as a rigid circle — two quite different internal shapes',
+    holds: 'a bracelet or bangle, which is either laid out straight or held as a rigid circle, two quite different internal shapes',
     sizeNote: 'A laid-flat chain bracelet needs roughly 8.5 × 2 in; a bangle needs a square nearer 3.5 × 3.5 in. The clasp type decides which.',
     failure: 'A flexible bracelet slides the length of the box and arrives coiled in one corner with the clasp caught in the links.',
     buyerNote: 'One box is ordered for a range that contains both chain bracelets and solid bangles, and the same interior cannot hold both.',
@@ -183,7 +183,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
   },
   'jewellery-boxes': {
     holds: 'mixed pieces across a retail range, where one outer format has to work for several quite different items',
-    sizeNote: 'Specified as a family rather than a single size — typically two or three footprints sharing one board, one wrap and one interior color.',
+    sizeNote: 'Specified as a family rather than a single size: typically two or three footprints sharing one board, one wrap and one interior color.',
     failure: 'The range looks assembled from three different suppliers, because each size was specified separately as it was needed.',
     buyerNote: 'Boxes are ordered one at a time as each product launches, and the shared material decisions that hold a range together are never made.',
     context: 'jewelry retail and e-commerce, where a customer buying twice should recognize the second box as the same brand',
@@ -200,7 +200,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     holds: 'a chain long enough to tangle with itself, plus whatever hangs from it',
     sizeNote: 'Long and shallow, commonly 8 × 2 × 1 in, sized to the chain laid out rather than to the pendant.',
     failure: 'The chain arrives knotted. It is the single most common complaint in this category and it happens in transit, not in the shop.',
-    buyerNote: 'The box is sized to hold the necklace, when the job is to stop it moving — a chain with room to move will tangle every time.',
+    buyerNote: 'The box is sized to hold the necklace, when the job is to stop it moving: a chain with room to move will tangle every time.',
     context: 'jewelry retail and mail order, where the box is turned over repeatedly between packing and opening',
     detail: 'Secure the chain at both ends and the pendant separately. Held at one end only, the free end swings and the chain works itself into a knot.',
     spec: 'Rigid board with a slotted pad, or a folding carton with a card fitment where the price point is tighter.',
@@ -208,12 +208,12 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['pendant-boxes', 'bracelet-boxes', 'jewellery-boxes'],
     ask: {
       q: 'Why do necklaces arrive tangled?',
-      a: 'Because the chain is held at one end, or not at all, and swings in transit. Two fixing points plus a separate seat for the pendant stops it. A tighter box on its own does not — the chain still has slack to move within its own length.',
+      a: 'Because the chain is held at one end, or not at all, and swings in transit. Two fixing points plus a separate seat for the pendant stops it. A tighter box on its own does not: the chain still has slack to move within its own length.',
     },
   },
   'pendant-boxes': {
     holds: 'a single hanging piece on a short chain, where the pendant itself is the valuable part',
-    sizeNote: 'Compact, around 3 × 3 × 1.25 in — closer to a ring box than to a necklace box, despite the chain.',
+    sizeNote: 'Compact, around 3 × 3 × 1.25 in, closer to a ring box than to a necklace box, despite the chain.',
     failure: 'The pendant swings against the board and picks up fine scratches, which show badly on polished silver and plated finishes.',
     buyerNote: 'It is treated as a small necklace box, so the pendant is left loose on a flat pad with the chain coiled around it.',
     context: 'gifting and jewelry retail, where the piece is examined closely at the moment it is opened',
@@ -223,7 +223,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['necklace-boxes', 'earring-boxes', 'ring-boxes'],
     ask: {
       q: 'Is a pendant box just a smaller necklace box?',
-      a: 'No — the interior is a different problem. A necklace box lays a chain out and holds it at both ends; a pendant box recesses the pendant so it cannot swing and scratch. Using a shortened necklace insert is what produces marked pendants.',
+      a: 'No, the interior is a different problem. A necklace box lays a chain out and holds it at both ends; a pendant box recesses the pendant so it cannot swing and scratch. Using a shortened necklace insert is what produces marked pendants.',
     },
   },
   'ring-boxes': {
@@ -238,22 +238,22 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     pairs: ['earring-boxes', 'pendant-boxes', 'jewellery-boxes'],
     ask: {
       q: 'Will one ring box fit my whole range?',
-      a: 'The outer box will; the pillow slot will not. Tell us the narrowest and widest band you sell and we will normally specify two slot widths behind one identical exterior — the customer sees one box, and both rings are held properly.',
+      a: 'The outer box will; the pillow slot will not. Tell us the narrowest and widest band you sell and we will normally specify two slot widths behind one identical exterior: the customer sees one box, and both rings are held properly.',
     },
   },
   'watch-boxes': {
     holds: 'a watch head and strap where the case depth varies far more than the diameter does',
-    sizeNote: 'Around 4.5 × 4.5 in on the footprint, but the depth is the live number — a dress watch and a dive watch differ by half an inch or more through the case.',
+    sizeNote: 'Around 4.5 × 4.5 in on the footprint, but the depth is the live number: a dress watch and a dive watch differ by half an inch or more through the case.',
     failure: 'The lid presses on the crown or the crystal because the box was specified from the face diameter and the case thickness was never measured.',
-    buyerNote: 'Watches are compared by face size in the trade, so the depth — which is what actually decides the box — is the measurement nobody sends.',
+    buyerNote: 'Watches are compared by face size in the trade, so the depth, which is what actually decides the box, is the measurement nobody sends.',
     context: 'watch retail and gifting, where the box is frequently kept and reused as storage',
     detail: 'A bolster the strap wraps around, with clearance above the crystal. Measure the case at its thickest point, including the crown and any pushers.',
-    spec: 'Rigid board with a wrapped sheet and a firm cushion — the cushion has to hold shape under a heavy watch rather than compress under it.',
+    spec: 'Rigid board with a wrapped sheet and a firm cushion: the cushion has to hold shape under a heavy watch rather than compress under it.',
     press: 'Interior finish and the feel of the hinge carry this category. A box that is going to be kept is judged on how it closes.',
     pairs: ['smartwatch-boxes', 'jewellery-boxes', 'bracelet-boxes'],
     ask: {
       q: 'What measurement do you actually need for a watch box?',
-      a: 'Case thickness at its thickest point, including the crown and pushers, plus the lug-to-lug length. Face diameter is the figure most buyers send and it is the one that matters least — depth is what determines whether the lid clears the crystal.',
+      a: 'Case thickness at its thickest point, including the crown and pushers, plus the lug-to-lug length. Face diameter is the figure most buyers send and it is the one that matters least: depth is what determines whether the lid clears the crystal.',
     },
   },
 }

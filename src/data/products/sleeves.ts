@@ -10,7 +10,7 @@ import type { ProductFactsMap } from './types'
 export const sleeveFacts: ProductFactsMap = {
   'cup-sleeves': {
     holds: 'a single-wall hot cup that is too hot to hold without it',
-    sizeNote: 'Sized by cup rim diameter and taper, not by volume — a 12oz and a 16oz cup often share a sleeve.',
+    sizeNote: 'Sized by cup rim diameter and taper, not by volume: a 12oz and a 16oz cup often share a sleeve.',
     failure: 'The sleeve slides down the cup as it is carried, ending up round the base where it insulates nothing.',
     buyerNote: 'Sleeves are ordered by cup volume rather than by rim diameter, and a loose sleeve migrates immediately.',
     context: 'coffee counters where the sleeve is applied in the second between pouring and handing over',
@@ -18,7 +18,7 @@ export const sleeveFacts: ProductFactsMap = {
     spec: 'E-flute corrugated for insulation, or a heavy smooth board where print quality matters more than heat protection.',
     press: 'The sleeve is the only branded surface on a plain white cup, and it is at eye level in a customer\'s hand.',
     pairs: ['coffee-cups', 'single-wall-coffee-cups', 'kraft-sleeves'],
-    ask: { q: 'Why do my cup sleeves slide down?', a: 'They are sized to the cup at its widest point rather than matched to the taper. A sleeve has to grip partway down the cone — send us the cup, or its rim and base diameters, rather than the volume.' },
+    ask: { q: 'Why do my cup sleeves slide down?', a: 'They are sized to the cup at its widest point rather than matched to the taper. A sleeve has to grip partway down the cone. Send us the cup, or its rim and base diameters, rather than the volume.' },
   },
   'burger-sleeves': {
     holds: 'a burger held directly in the hand, where the sleeve replaces a box entirely',
@@ -72,7 +72,7 @@ export const sleeveFacts: ProductFactsMap = {
     buyerNote: 'The bar is measured unwrapped, and the foil or flow-wrap underneath is forgotten.',
     context: 'confectionery retail where the sleeve carries the brand and the inner wrap protects the chocolate',
     detail: 'Measure the bar as it will be wrapped. The inner layer is thin but a sleeve has almost no tolerance.',
-    spec: 'A light coated board — the sleeve carries no load, so weight here is about feel and print rather than strength.',
+    spec: 'A light coated board: the sleeve carries no load, so weight here is about feel and print rather than strength.',
     press: 'Soft-touch and matte finishes suit the category. Chocolate packaging is judged in the hand as much as on a shelf.',
     pairs: ['chocolate-boxes', 'macaron-sleeves', 'customized-soap-wraps'],
     ask: { q: 'Should I measure the bar with or without its inner wrap?', a: 'With it. A sleeve has almost no tolerance, and a foil or flow-wrap layer that seems negligible is often exactly enough to stop the sleeve going on.' },
@@ -98,7 +98,7 @@ export const sleeveFacts: ProductFactsMap = {
     spec: 'A poly or wax-lined stock. Uncoated paper cannot survive melting ice cream for more than a few minutes.',
     press: 'Print must sit under or outside the barrier layer, or the melt lifts it while the customer is holding it.',
     pairs: ['custom-cake-cone-sleeves', 'customized-sugar-cone-sleeves', 'white-cone-sleeves'],
-    ask: { q: 'Why do cone sleeves go soggy so quickly?', a: 'Melting ice cream is the wettest thing we sleeve. Uncoated paper fails within minutes — it needs a poly or wax lining, which is inexpensive and the whole difference in use.' },
+    ask: { q: 'Why do cone sleeves go soggy so quickly?', a: 'Melting ice cream is the wettest thing we sleeve. Uncoated paper fails within minutes. It needs a poly or wax lining, which is inexpensive and the whole difference in use.' },
   },
   'custom-cake-cone-sleeves': {
     holds: 'a cake cone, which is flat-bottomed and sits differently from a rolled sugar cone',
@@ -155,7 +155,7 @@ export const sleeveFacts: ProductFactsMap = {
     spec: 'Poly-lined board. Nothing about the pattern changes the structural requirement.',
     press: 'A pattern hides melt marks and handling far better than a plain ground, which is a genuine practical benefit here.',
     pairs: ['white-cone-sleeves', 'ice-cream-cone-sleeves', 'customized-sugar-cone-sleeves'],
-    ask: { q: 'Why does my pattern look distorted on a cone sleeve?', a: 'Because it was designed on a rectangle and applied to a taper. A repeat compresses visibly toward the narrow end — the pattern has to be laid out on the actual dieline to look even.' },
+    ask: { q: 'Why does my pattern look distorted on a cone sleeve?', a: 'Because it was designed on a rectangle and applied to a taper. A repeat compresses visibly toward the narrow end. The pattern has to be laid out on the actual dieline to look even.' },
   },
   'kraft-sleeves': {
     holds: 'a plain pack where an unbleached natural appearance carries the positioning',
@@ -210,7 +210,7 @@ export const sleeveFacts: ProductFactsMap = {
     buyerNote: 'Dimensions are taken from the box specification rather than from a filled and closed example.',
     context: 'fulfillment operations that hold plain stock and brand it per client or per campaign',
     detail: 'Measure a filled, closed box. A packed carton bulges slightly and a sleeve has no tolerance for it.',
-    spec: 'A light board — the sleeve carries no load and the box beneath provides all the structure.',
+    spec: 'A light board: the sleeve carries no load and the box beneath provides all the structure.',
     press: 'This is the whole reason to use a mailer sleeve, so full-coverage print is usually justified here.',
     pairs: ['mailer-boxes', 'e-commerce-boxes', 't-shirt-packaging-sleeves'],
     ask: { q: 'Do I measure the box empty or full for a sleeve?', a: 'Full and closed. A packed carton bulges slightly compared with its flat specification, and a sleeve has almost no tolerance for that difference.' },
@@ -236,7 +236,7 @@ export const sleeveFacts: ProductFactsMap = {
     spec: 'A smooth inner face, or a separate soft liner, with the printed board outside.',
     press: 'The outer face is the entire visual identity for a sleeved release, unlike a jewel case with an insert.',
     pairs: ['black-cd-sleeves', 'personalized-cd-sleeves', 'card-sleeves-packaging'],
-    ask: { q: 'Will a card sleeve scratch a CD?', a: 'An uncoated rough inner face can, over repeated insertion. Specify a smooth inner surface or a soft liner — the outside print is what people see, but the inside is what protects the disc.' },
+    ask: { q: 'Will a card sleeve scratch a CD?', a: 'An uncoated rough inner face can, over repeated insertion. Specify a smooth inner surface or a soft liner. The outside print is what people see, but the inside is what protects the disc.' },
   },
   'black-cd-sleeves': {
     holds: 'a disc where a black sleeve suits the release aesthetic',
@@ -250,7 +250,7 @@ export const sleeveFacts: ProductFactsMap = {
     pairs: ['cd-sleeves', 'personalized-cd-sleeves', 'black-paper-bags'],
   },
   'personalized-cd-sleeves': {
-    holds: 'a disc in a short run where each sleeve may differ — names, dates, individual releases',
+    holds: 'a disc in a short run where each sleeve may differ: names, dates, individual releases',
     sizeNote: 'Standard 5 in square, in quantities small enough that setup cost dominates.',
     failure: 'Setup cost per design makes a personalized short run disproportionately expensive on offset.',
     buyerNote: 'A bulk unit price is used as the benchmark for a short personalized run, which is a different economic case.',
