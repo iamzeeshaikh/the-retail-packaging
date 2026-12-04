@@ -24,6 +24,7 @@ import { SITE } from '../lib/site'
 import { PACK_QTY, PACK_PRICE, money } from '../lib/order.mjs'
 import { unitWord } from '../lib/unit'
 import * as S from '../lib/schema'
+import { SPEC_OVERRIDES } from '../data/products/spec-overrides'
 
 export interface Props { product: Product }
 const { product: p } = Astro.props
@@ -63,15 +64,20 @@ const trail = [
 /* A Map, not an array: most forms also define Construction in specNotes, which
    printed the row twice — "Paper bag" and then "Side-gusseted, bottom-glued".
    The later, more specific value wins and keeps the row in its original place. */
+/* SPEC_OVERRIDES replaces the form-derived rows for products the name-based
+   classifier gets wrong (see src/data/products/spec-overrides.ts). */
+const formSpecRows: [string, string][] = SPEC_OVERRIDES[p.slug] ?? [
+  ['Construction', f.singular.charAt(0).toUpperCase() + f.singular.slice(1)],
+  ...Object.entries(f.specNotes),
+  ['Materials', f.materials.slice(0, 4).join(', ')],
+  ['Printing', f.printing.join(', ')],
+  ['Finishes', f.finishes.slice(0, 5).join(', ')],
+]
 const specs: [string, string][] = [
   ...new Map<string, string>([
     ['Product', p.name],
     ['Category', cat.name],
-    ['Construction', f.singular.charAt(0).toUpperCase() + f.singular.slice(1)],
-    ...Object.entries(f.specNotes),
-    ['Materials', f.materials.slice(0, 4).join(', ')],
-    ['Printing', f.printing.join(', ')],
-    ['Finishes', f.finishes.slice(0, 5).join(', ')],
+    ...formSpecRows,
     ['Minimum order', f.moq.replace(/^[^.]*?from /i, 'From ').split('.')[0] + '.'],
     ['Lead time', '3 to 5 business days after artwork approval'],
     ['Price', `Starting from ${money(PACK_PRICE / PACK_QTY)} per ${unitWord(p.name)} on the standard build`],
