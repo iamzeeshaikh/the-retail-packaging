@@ -1,7 +1,7 @@
 import raw from '../data/catalog.json'
 import imagesRaw from '../data/images.json'
 import catImagesRaw from '../data/category-images.json'
-import { classify, FORM_FACTORS, industriesFor, type FormFactor, type Industry } from './taxonomy'
+import { classify, FORM_FACTORS, NAV_FORM, industriesFor, type FormFactor, type Industry } from './taxonomy'
 import { factsFor } from '../data/products'
 
 export interface RawProduct {
@@ -28,6 +28,8 @@ export interface ProductImage {
 
 export interface Product extends RawProduct {
   form: FormFactor
+  /** Form used for navigation only (see NAV_FORM in taxonomy.ts). */
+  navForm: string
   images: ProductImage[]
   industries: Industry[]
 }
@@ -47,7 +49,8 @@ export const categories: Category[] = (raw.categories as Category[]).slice()
 
 export const products: Product[] = (raw.products as RawProduct[]).map((p) => ({
   ...p,
-  form: FORM_FACTORS[classify(p.name)],
+  form: FORM_FACTORS[classify(p.name, p.slug)],
+  navForm: NAV_FORM[p.slug] ?? classify(p.name, p.slug),
   images: imageMap[p.slug] ?? [],
   industries: industriesFor(p.categorySlug),
 }))
@@ -136,7 +139,7 @@ export function relatedProducts(p: Product, n = 6): Product[] {
   const mine = words(p.name)
   const score = (o: Product) => {
     const shared = [...words(o.name)].filter((w) => mine.has(w)).length
-    return shared * 10 + (o.categorySlug === p.categorySlug ? 5 : 0) + (o.form.id === p.form.id ? 3 : 0)
+    return shared * 10 + (o.categorySlug === p.categorySlug ? 5 : 0) + (o.navForm === p.navForm ? 3 : 0)
   }
   const rest = products
     .filter((o) => !seen.has(o.slug))

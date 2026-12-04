@@ -463,33 +463,127 @@ export const FORM_FACTORS: Record<FormFactorId, FormFactor> = {
   },
 }
 
-/** Ordered rules — first match wins, so specific patterns sit at the top. */
+/**
+ * Ordered rules — first match wins, so specific patterns sit at the top.
+ *
+ * Every pattern is anchored on word boundaries. The old unanchored patterns
+ * matched inside other words: "Cate-RING BOX-es" hit `ring box` and became a
+ * hand-wrapped rigid box, "Cold CUP Boxes" hit `cup` and became a paper cup,
+ * "Resistance BAND PACKAGING" became a belly band, and "Deodorant Tubes"
+ * missed `\btube\b` because of the plural.
+ */
 const RULES: [RegExp, FormFactorId][] = [
-  [/\btote bag/i, 'tote-bag'],
-  [/\bcanvas|cotton|jute|garment bag|velvet bag/i, 'tote-bag'],
-  [/bubble mailer/i, 'bubble-mailer'],
-  [/poly mailer|vinyl mailer|padded mailer/i, 'poly-mailer'],
-  [/mailer sleeve/i, 'sleeve'],
-  [/mailer|literature mailer|document mailer|book mailer|rigid mailer/i, 'mailer'],
-  [/insert/i, 'insert'],
-  [/display (box|stand)|display boxes|display stands/i, 'display'],
-  [/sticker/i, 'sticker'],
-  [/label/i, 'label'],
-  [/sleeve/i, 'sleeve'],
-  [/belly band|band packaging/i, 'band'],
-  [/wrap(s)?\b|wrapping paper/i, 'wrap'],
-  [/\btube\b/i, 'tube'],
-  [/mylar|pouch/i, 'pouch'],
-  [/\btray(s)?\b/i, 'tray'],
-  [/\bcup(s)?\b(?!\s*holder)|cup holder/i, 'paper-cup'],
-  [/container/i, 'tray'],
-  [/\bbag(s)?\b/i, 'paper-bag'],
-  [/shipping box|corrugated|e-commerce box/i, 'corrugated-box'],
-  [/rigid box|jewelry box|jewelry box|watch box|ring box|pendant box|earring box|necklace box|bracelet box/i, 'rigid-box'],
-  [/shoe box|hat box|presentation box/i, 'rigid-box'],
+  [/\btote bags?\b/i, 'tote-bag'],
+  [/\b(canvas|cotton|jute)\b|\bgarment bags?\b|\bvelvet bags?\b/i, 'tote-bag'],
+  [/\bbubble mailers?\b|\bpadded mailers?\b/i, 'bubble-mailer'],
+  // A 7 in vinyl mailer is a rigid board mailer for records, not a film envelope.
+  [/\b\d+ inch vinyl mailers?\b/i, 'mailer'],
+  [/\bpoly mailers?\b|\bvinyl mailers?\b|\bcompostable mailers?\b/i, 'poly-mailer'],
+  [/\bmailer sleeves?\b/i, 'sleeve'],
+  [/\bmailers?\b/i, 'mailer'],
+  [/\binserts?\b/i, 'insert'],
+  [/\bdisplay (box|boxes|stand|stands)\b/i, 'display'],
+  [/\bstickers?\b/i, 'sticker'],
+  [/\blabels?\b/i, 'label'],
+  [/\bsleeves?\b/i, 'sleeve'],
+  [/\bbelly bands?\b/i, 'band'],
+  [/\bwraps?\b|\bwrapping paper\b/i, 'wrap'],
+  [/\btubes?\b/i, 'tube'],
+  [/\bmylar\b|\bpouch(es)?\b/i, 'pouch'],
+  [/\btrays?\b/i, 'tray'],
+  // A cup holder is a carrier tray, and a cup box is the case the cups ship in.
+  [/\bcup (holders?|carriers?)\b/i, 'tray'],
+  [/\bcups? box(es)?\b/i, 'corrugated-box'],
+  [/\bcups?\b/i, 'paper-cup'],
+  [/\bcontainers?\b/i, 'tray'],
+  [/\bbags?\b/i, 'paper-bag'],
+  [/\bshipping box(es)?\b|\bcorrugated\b|\be[- ]?commerce box(es)?\b/i, 'corrugated-box'],
+  [/\b(rigid|jewelry|watch|smartwatch|ring|pendant|earring|necklace|bracelet) box(es)?\b/i, 'rigid-box'],
+  [/\b(hat|presentation) box(es)?\b/i, 'rigid-box'],
 ]
 
-export function classify(productName: string): FormFactorId {
+/**
+ * Products whose name does not say how they are built. Each entry follows the
+ * product's own `spec` in src/data/products (the substrate decision written for
+ * that product), so the materials, finishes, spec table, feed description and
+ * Product JSON-LD `material` all describe the same construction as its copy.
+ * Only products whose spec names a single construction are listed; a spec that
+ * reads "rigid box or heavy folding carton" keeps the name-based form.
+ */
+const FORM_BY_SLUG: Record<string, FormFactorId> = {
+  // spec: B-flute corrugated / C-flute / E or B flute / double-wall BC flute
+  'catering-boxes': 'corrugated-box',
+  'pizza-boxes': 'corrugated-box',
+  'beverage-boxes': 'corrugated-box',
+  'bottle-boxes': 'corrugated-box',
+  'electronics-boxes': 'corrugated-box',
+  'appliances-packaging': 'corrugated-box',
+  'car-battery-packaging': 'corrugated-box',
+  'speaker-boxes': 'corrugated-box',
+  // spec: rigid box / rigid board with a fitted insert
+  'beverage-gift-boxes': 'rigid-box',
+  'candle-gift-boxes': 'rigid-box',
+  'cbd-gift-boxes': 'rigid-box',
+  'corporate-gift-boxes': 'rigid-box',
+  'truffle-boxes': 'rigid-box',
+  'influencer-boxes': 'rigid-box',
+  'pr-boxes': 'rigid-box',
+  'headphone-boxes': 'rigid-box',
+  // spec: a mailer-grade outer built for repeated shipping
+  'subscription-boxes': 'mailer',
+  'candle-subscription-boxes': 'mailer',
+  // spec: barrier-laminated / barrier-lined stock, valve or resealable closure
+  'coffee-kraft-bags': 'pouch',
+  'custom-popsicle-bags': 'pouch',
+  'wax-melt-bags': 'pouch',
+  // spec: cotton or a cotton blend with a stitched channel
+  'drawstring-christmas-gift-bags': 'tote-bag',
+  // spec: 18pt board or E-flute, not hand-wrapped grayboard
+  'shoe-boxes': 'folding-carton',
+}
+
+/**
+ * The form each reclassified product had before the 2026-12-04 fix. Used only
+ * for navigation (related-product scoring and the home page format strip), so
+ * correcting a product's construction does not drop an internal link that a
+ * page already carries. Copy, specs, feed and schema use the corrected form.
+ */
+export const NAV_FORM: Record<string, FormFactorId> = {
+  'coffee-kraft-bags': 'paper-bag',
+  'custom-popsicle-bags': 'paper-bag',
+  'drawstring-christmas-gift-bags': 'paper-bag',
+  'wax-melt-bags': 'paper-bag',
+  'beverage-boxes': 'folding-carton',
+  'beverage-gift-boxes': 'folding-carton',
+  'bottle-boxes': 'folding-carton',
+  'candle-gift-boxes': 'folding-carton',
+  'candle-subscription-boxes': 'folding-carton',
+  'cbd-gift-boxes': 'folding-carton',
+  'cardboard-deodorant-tubes': 'folding-carton',
+  'cardboard-cup-holder': 'paper-cup',
+  'cold-cup-boxes': 'paper-cup',
+  '7-inch-vinyl-mailers': 'poly-mailer',
+  'compostable-mailers': 'mailer',
+  'e-commerce-boxes': 'folding-carton',
+  'padded-mailers': 'poly-mailer',
+  'catering-boxes': 'rigid-box',
+  'pizza-boxes': 'folding-carton',
+  'truffle-boxes': 'folding-carton',
+  'corporate-gift-boxes': 'folding-carton',
+  'subscription-boxes': 'folding-carton',
+  'influencer-boxes': 'folding-carton',
+  'pr-boxes': 'folding-carton',
+  'shoe-boxes': 'rigid-box',
+  'resistance-band-packaging': 'band',
+  'appliances-packaging': 'folding-carton',
+  'car-battery-packaging': 'folding-carton',
+  'electronics-boxes': 'folding-carton',
+  'headphone-boxes': 'folding-carton',
+  'speaker-boxes': 'folding-carton',
+}
+
+export function classify(productName: string, slug?: string): FormFactorId {
+  if (slug && FORM_BY_SLUG[slug]) return FORM_BY_SLUG[slug]
   for (const [re, id] of RULES) {
     if (re.test(productName)) return id
   }

@@ -20,25 +20,32 @@ export type Trait =
   | 'apparel' | 'electronics' | 'subscription' | 'branded' | 'gifting'
   | 'barrier' | 'stackable'
 
+/*
+ * Name patterns. A few carry lookarounds because the plain word matched the
+ * wrong product: "Ice Cream" read as a cosmetic cream, "Stand Up Pouches" as a
+ * display stand, "Medical Device Boxes" and jewelry "Watch Boxes" as
+ * electronics, "Rigid Mailers" (stiff board envelopes) as luxury, and "7 Inch
+ * Vinyl Mailers" (record mailers) as a poly film.
+ */
 const RULES: [Trait, RegExp][] = [
   ['window', /\bwindow|clear|see[- ]through|transparent|pvc\b/i],
   ['handle', /\bhandle|tote|carry|rope\b/i],
   ['seasonal', /christmas|halloween|valentine|easter|holiday|thanksgiving|birthday|wedding|anniversary/i],
-  ['luxury', /luxur|premium|rigid|magnetic|velvet|deluxe|elegant|bespoke/i],
+  ['luxury', /luxur|premium|rigid(?! mailer)|magnetic|velvet|deluxe|elegant|bespoke/i],
   ['eco', /\beco|kraft|recycl|compost|biodegrad|sustainab|green\b/i],
-  ['poly', /\bpoly|vinyl|plastic|mylar|film\b/i],
+  ['poly', /\bpoly|(?<!inch )vinyl|plastic|mylar|film\b/i],
   ['protective', /bubble|padded|insert|foam|corrugat|protect|cushion/i],
   ['foodContact', /food|bakery|burger|pizza|cake|candy|chocolate|coffee|sandwich|snack|takeout|take[- ]out|lunch|\bfry|fries|donut|cookie|pastry|meal|deli|sushi|noodle|popcorn|ice cream|juice|tea\b/i],
   ['cold', /frozen|\bcold\b|\bice\b|chilled|freezer/i],
-  ['display', /display|counter|\bpdq\b|shelf|stand\b/i],
+  ['display', /display|counter|\bpdq\b|shelf|stand\b(?! up)/i],
   ['shipping', /mailer|shipping|courier|postal|e[- ]?commerce/i],
-  ['cosmetic', /cosmetic|serum|lipstick|soap|candle|perfume|fragrance|lotion|cream|beauty|skincare|makeup|mascara|nail|hair/i],
+  ['cosmetic', /cosmetic|serum|lipstick|soap|candle|perfume|fragrance|lotion|(?<!ice )cream|beauty|skincare|makeup|mascara|nail|hair/i],
   ['regulated', /\bcbd\b|medicine|pharma|pill|vial|supplement|tablet|capsule|medical|dispensary|nutraceutical/i],
   ['small', /\bmini\b|\bsmall\b|sample|travel|sachet|pocket/i],
   ['large', /\blarge\b|jumbo|\bbig\b|bulk|oversize/i],
   ['tamper', /tamper|security|sealed|\bseal\b/i],
   ['apparel', /shirt|apparel|garment|sock|hoodie|clothing|\btee\b|jersey|underwear/i],
-  ['electronics', /phone|charger|earbud|headphone|speaker|watch|electronic|cable|device|bulb|smart/i],
+  ['electronics', /phone|charger|earbud|headphone|speaker|smartwatch|electronic|cable|(?<!medical )device|bulb|smart/i],
   ['subscription', /subscription|monthly|\bpr box|influencer|press\b/i],
   ['branded', /branded|printed|logo|custom printed|monogram/i],
   ['gifting', /gift|present|hamper|favor|favor/i],

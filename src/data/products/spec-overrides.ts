@@ -1,16 +1,13 @@
 /**
- * Spec-table rows for products whose form factor is misclassified.
+ * Spec-table rows written from the product's own facts record.
  *
- * `classify()` in src/lib/taxonomy.ts picks a form from the product name, and
- * two names trip it: "Catering Boxes" matches the `ring box` rule (rigid box)
- * and "Cold Cup Boxes" matches the `cup` rule (paper cup). The spec table then
- * printed hand-wrapped grayboard and PE-lined cup board, contradicting each
- * product's own facts record (`spec`, `press`, `sizeNote`) and depth guide.
- *
- * Fixing the form itself would also change the Merchant feed description and
- * the Product JSON-LD `material`, which need a separate OK. So these rows
- * replace only the form-derived rows of the spec table (Construction through
- * Finishes). Every value here comes from the product's facts or depth data.
+ * These two were added when `classify()` still read "Catering Boxes" as a ring
+ * box (rigid) and "Cold Cup Boxes" as a paper cup. The classifier now puts
+ * both on the corrugated form (2026-12-04), but the generic corrugated rows
+ * ("E, B or BC double-wall flute", stock e-commerce footprints) are less exact
+ * than what each product's facts and depth guide say, so these rows stay and
+ * replace the form-derived rows (Construction through Finishes) on the spec
+ * table. Every value here comes from the product's facts or depth data.
  */
 export const SPEC_OVERRIDES: Record<string, [string, string][]> = {
   'catering-boxes': [

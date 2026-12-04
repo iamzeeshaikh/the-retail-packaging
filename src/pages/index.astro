@@ -36,7 +36,7 @@ const railSlugs = ['mailer-boxes', 'cosmetic-boxes', 'candle-boxes-with-window',
 const rail = railSlugs.map(get).filter(Boolean) as NonNullable<ReturnType<typeof get>>[]
 
 const lowMin = products
-  .filter((p) => ['sticker', 'label', 'rigid-box', 'mailer', 'tote-bag'].includes(p.form.id))
+  .filter((p) => ['sticker', 'label', 'rigid-box', 'mailer', 'tote-bag'].includes(p.navForm))
   .filter((p) => p.images.length >= 4)
   .slice(0, 8)
 
