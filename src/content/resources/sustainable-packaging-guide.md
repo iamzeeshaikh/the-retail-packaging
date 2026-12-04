@@ -23,7 +23,7 @@ faqs:
   - q: Does a recycled stock change how the pack folds?
     a: It can. Shorter fiber cracks more readily at a crease, so a crease profile set for virgin board may need adjusting. It is a small change but it surfaces at assembly, usually mid-run, which is why it is worth raising before the first production order.
   - q: Will switching to recycled board change my printed colors?
-    a: Yes. Recycled stocks have a greyer base and absorb more ink, so a color approved on virgin coated board reads duller. Where a brand color is fixed, budget for a press proof on the new stock rather than assuming the file transfers.
+    a: Yes. Recycled stocks have a grayer base and absorb more ink, so a color approved on virgin coated board reads duller. Where a brand color is fixed, budget for a press proof on the new stock rather than assuming the file transfers.
   - q: What counts as evidence for a recycled content claim?
     a: Mill documentation stating the percentage and whether the fiber is post-consumer or pre-consumer. Post-consumer has been used and recovered; pre-consumer is manufacturing offcuts. Stating which one you mean is part of making the claim defensible.
   - q: Is a paper mailer better than a poly one?
@@ -56,7 +56,7 @@ Three distinct claims get treated as one, and that is where brands attract compl
 
 ## Where each option falls short
 
-Recycled board has a greyer base tone and slightly shorter fiber, so very high recycled grades are marginally less rigid at the same thickness.
+Recycled board has a grayer base tone and slightly shorter fiber, so very high recycled grades are marginally less rigid at the same thickness.
 
 Aqueous coatings do not match laminate for gloss or moisture barrier. For wet or long-contact applications they are not a drop-in replacement.
 

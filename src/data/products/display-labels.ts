@@ -244,7 +244,7 @@ export const displayLabelFacts: ProductFactsMap = {
     holds: 'a label applied directly to the bar rather than to a wrap around it',
     sizeNote: 'Small, often a band or a spot label on an otherwise unwrapped bar.',
     failure: 'The label is applied to the bar surface, which is slightly oily and continues to change as it cures.',
-    buyerNote: 'Direct-to-bar labeling is chosen for a minimal look without recognising soap is a poor adhesive surface.',
+    buyerNote: 'Direct-to-bar labeling is chosen for a minimal look without recognizing soap is a poor adhesive surface.',
     context: 'minimal-packaging artisan soap where the bar is sold largely unwrapped',
     detail: 'Soap is oily and dimensionally unstable while curing. A band around the bar holds far better than a label on it.',
     spec: 'A paper band rather than an adhesive label where possible, or a high-tack adhesive if direct application is required.',

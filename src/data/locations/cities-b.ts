@@ -12,14 +12,14 @@ export const citiesB: Place[] = [
     keyword: 'custom packaging Philadelphia',
     h1: 'Packaging for Philadelphia’s independent food and drink scene',
     eyebrow: 'Philadelphia · Pennsylvania',
-    lede: 'Pennsylvania’s packaging reputation is built on regulated manufacturing. Philadelphia itself sends us something quite different: small producers, market stalls and neighbourhood brands buying a few hundred at a time.',
+    lede: 'Pennsylvania’s packaging reputation is built on regulated manufacturing. Philadelphia itself sends us something quite different: small producers, market stalls and neighborhood brands buying a few hundred at a time.',
     metaTitle: 'Custom Packaging Philadelphia | Independent Food & Drink',
     metaDescription: 'Custom packaging for Philadelphia independent food producers, bakeries, roasters and market traders. Short runs from 100 units with flexible artwork.',
-    sectors: ['Independent food producers', 'Coffee roasting', 'Bakery and confectionery', 'Neighbourhood retail'],
+    sectors: ['Independent food producers', 'Coffee roasting', 'Bakery and confectionery', 'Neighborhood retail'],
     overview: {
       h: 'Growing out of a market stall',
       body: [
-        'A recognizable Philadelphia pattern: a producer starts at a market with hand-labelled jars, gets into two or three shops, and suddenly needs packaging that looks like a product rather than a hobby. The quantities are still small and the budget is real.',
+        'A recognizable Philadelphia pattern: a producer starts at a market with hand-labeled jars, gets into two or three shops, and suddenly needs packaging that looks like a product rather than a hobby. The quantities are still small and the budget is real.',
         'The right first step is usually not a fully printed carton. A well-chosen base pack with a strong printed label achieves most of the visual jump for a fraction of the cost, and it leaves room to upgrade once the volume justifies it.',
       ],
     },
@@ -32,7 +32,7 @@ export const citiesB: Place[] = [
         { name: 'Independent food producers', detail: 'Preserves, sauces and specialty goods moving from market stalls into retail, where the label carries the brand.' },
         { name: 'Coffee roasting', detail: 'A dense roasting scene needing barrier bags and valves, with frequent single-origin changeovers.' },
         { name: 'Bakery and confectionery', detail: 'Presentation boxes and sleeves in short runs, often with seasonal designs.' },
-        { name: 'Neighbourhood retail', detail: 'Shops buying bags and tissue as a coherent set rather than as separate items.' },
+        { name: 'Neighborhood retail', detail: 'Shops buying bags and tissue as a coherent set rather than as separate items.' },
       ],
     },
     checklist: {
@@ -67,7 +67,7 @@ export const citiesB: Place[] = [
         { slug: 'custom-labels', why: 'The cheapest route to a professional-looking range on a stock base.' },
         { slug: 'custom-pouches', why: 'Barrier bags for roasters and dry goods.' },
         { slug: 'custom-food-packaging', why: 'Bakery and confectionery presentation formats.' },
-        { slug: 'custom-bags', why: 'Retail carry bags for neighbourhood shops.' },
+        { slug: 'custom-bags', why: 'Retail carry bags for neighborhood shops.' },
       ],
     },
     resources: [

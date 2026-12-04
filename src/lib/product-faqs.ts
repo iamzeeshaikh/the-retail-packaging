@@ -2,7 +2,7 @@ import type { Product } from './catalog'
 import { hash } from './catalog'
 import type { Trait } from './product-traits'
 import { minQty, fmtQty } from './commerce'
-import { factsFor } from '../data/products'
+import { factsFor, hasDepth } from '../data/products'
 
 /**
  * Product FAQs, composed from what the product actually is.
@@ -282,6 +282,16 @@ export function productFaqsFor(p: Product, traits: Set<Trait>): Faq[] {
   // The product's own question leads, where one has been written for it.
   if (own?.ask) push(own.ask, false)
   for (const a of own?.asks ?? []) push(a, false)
+
+  // Products with a full written set (10+ own questions) skip the trait, form
+  // and rotated universal pool, which repeated near-verbatim on 250+ pages.
+  // They keep only the three answers that are company facts: minimum order,
+  // production time and price.
+  if (hasDepth(p.slug)) {
+    const core = universal(p, traits).slice(0, 3)
+    for (const f of core) push(f, false)
+    return out.slice(0, 15)
+  }
 
   // Then trait questions, ordered deterministically per product
   // so two products sharing traits still present them in a different sequence.

@@ -1,6 +1,6 @@
 ---
 import { withOverride, h1For } from '../lib/meta-overrides'
-import { factsFor } from '../data/products'
+import { factsFor, hasDepth } from '../data/products'
 import Base from '../layouts/Base.astro'
 import Breadcrumbs from '../components/Breadcrumbs.astro'
 import Gallery from '../components/Gallery.astro'
@@ -36,7 +36,11 @@ const note = CATEGORY_NOTES[p.categorySlug]
    page carries, the order they run in and what each one says. */
 const traits = traitsOf(p)
 const layout = layoutFor(p, traits)
-const sectionKeys = sectionsFor(p, traits, layout)
+/* Pages with their own written guide drop the two composed sections whose text
+   is identical on every product (price levers, artwork prep); the facts in them
+   still appear in the spec table and the FAQs. */
+const depth = hasDepth(p.slug)
+const sectionKeys = sectionsFor(p, traits, layout).filter((k) => !(depth && (k === 'cost' || k === 'artwork')))
 const blocks = sectionKeys
   .map((k) => ({ key: k, block: buildSection(k, p, traits) }))
   .filter((x) => x.block) as { key: string; block: NonNullable<ReturnType<typeof buildSection>> }[]
@@ -179,6 +183,9 @@ const schema = S.graph([
           <h2>{g.h}</h2>
           {g.body.map((t) => <p>{t}</p>)}
           {g.link && <p>{g.link.before}<a href={g.link.href}>{g.link.text}</a>{g.link.after}</p>}
+          {g.list && (g.list.ordered
+            ? <ol class="pb-list pb-ol">{g.list.items.map((it) => <li>{it}</li>)}</ol>
+            : <ul class="pb-list">{g.list.items.map((it) => <li>{it}</li>)}</ul>)}
           {g.table && (
             <div class="table-scroll">
               <table class="data">
@@ -320,6 +327,7 @@ const schema = S.graph([
   .pb-prose p + p, .pb-wide p + p { margin-top: var(--s-4); }
   .pb-list { margin-top: var(--s-5); padding-left: 1.1rem; display: grid; gap: var(--s-2); }
   .pb-list li { color: var(--text-muted); font-size: var(--fs-md); }
+  .pb-ol { list-style: decimal; padding-left: 1.4rem; }
   .pb-wide .table-scroll { margin-top: var(--s-6); }
   .p-prose > h2:first-child { margin-top: 0; }
 

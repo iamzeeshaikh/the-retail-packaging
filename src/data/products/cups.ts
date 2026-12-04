@@ -195,7 +195,7 @@ export const cupFacts: ProductFactsMap = {
     holds: 'water or a cold drink at a dispenser, used once and discarded within a minute',
     sizeNote: 'Small cone volumes, typically 4oz to 7oz, which cannot be put down.',
     failure: 'Used for anything the customer needs to set down, which a cone cup cannot do.',
-    buyerNote: 'Cone cups are ordered on cost without recognising they only work where the drink is consumed immediately.',
+    buyerNote: 'Cone cups are ordered on cost without recognizing they only work where the drink is consumed immediately.',
     context: 'water coolers, dispensers and events where the drink is taken and finished at once',
     detail: 'A cone cup cannot stand. That is the entire constraint and it rules out most seated service.',
     spec: 'A light cone-formed stock. Nothing heavier is needed for a cup used for under a minute.',

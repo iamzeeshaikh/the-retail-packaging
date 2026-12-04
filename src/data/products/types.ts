@@ -23,7 +23,7 @@ export interface ProductFacts {
   context: string
   /** The structural or material detail that decides the job. */
   detail: string
-  /** Slugs genuinely ordered alongside it, not just same-category neighbours. */
+  /** Slugs genuinely ordered alongside it, not just same-category neighbors. */
   pairs?: string[]
   /** The substrate decision specific to this product, and why. */
   spec?: string
@@ -41,6 +41,8 @@ export interface ProductFacts {
     body: string[]
     link?: { before: string; text: string; href: string; after: string }
     table?: { head: string[]; rows: string[][] }
+    /** A bullet list (or a numbered list when ordered) rendered under the body. */
+    list?: { ordered?: boolean; items: string[] }
   }[]
 }
 

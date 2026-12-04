@@ -180,7 +180,7 @@ export const infoPages: InfoPage[] = [
           rows: [
             ['SBS paperboard', '12pt – 18pt', 'Cartons needing clean print and fine detail', 'Virgin fiber, higher cost than recycled grades'],
             ['Kraft board', '12pt – 18pt', 'Natural finish, craft positioning', 'Color shifts, absorbs moisture'],
-            ['Recycled CCNB', '14pt – 20pt', 'Cost-effective cartons with recycled content', 'Greyer base tone, slightly less rigid'],
+            ['Recycled CCNB', '14pt – 20pt', 'Cost-effective cartons with recycled content', 'Grayer base tone, slightly less rigid'],
             ['E-flute corrugated', '~1.5 mm', 'Mailers and retail-facing shippers', 'Coarser print than flat board'],
             ['B-flute corrugated', '~3 mm', 'Shipping boxes taking real abuse', 'Bulkier, lower print fidelity'],
             ['BC double-wall', '~6 mm', 'Heavy contents, high stacking loads', 'Highest freight volume of the board options'],

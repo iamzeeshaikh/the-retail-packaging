@@ -50,7 +50,7 @@ This is the least complicated option and usually the cheapest to adopt.
 
 Recycled paperboard grades are widely available and behave much like virgin board structurally. Corrugated is already made with high recycled content as standard, often above 70%, which many brands do not realize they can already claim.
 
-The trade-offs are cosmetic. Recycled board has a warmer, greyer base tone than bleached virgin board, and print colors sit slightly differently on it. Fiber length is shorter after recycling, so very high recycled grades can be marginally less rigid at the same thickness.
+The trade-offs are cosmetic. Recycled board has a warmer, grayer base tone than bleached virgin board, and print colors sit slightly differently on it. Fiber length is shorter after recycling, so very high recycled grades can be marginally less rigid at the same thickness.
 
 For most retail packaging, none of that matters. If your brand requires a pure white base or precise color reproduction, it might.
 

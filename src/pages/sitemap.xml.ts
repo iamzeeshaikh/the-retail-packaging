@@ -5,6 +5,7 @@ import { categories, products, categoryHero } from '../lib/catalog'
 import { infoPages } from '../data/pages'
 import { legalPages } from '../data/legal'
 import { allPlaces } from '../data/locations'
+import lastmodMap from '../data/lastmod.json'
 
 /**
  * The XML sitemap, at /sitemap.xml.
@@ -27,10 +28,14 @@ const esc = (s: string) =>
 
 interface Entry {
   path: string
+  /** Date the page's content last really changed (YYYY-MM-DD). */
+  lastmod?: string
   /** Homepage carries the most weight, then hubs, then leaf pages. */
   priority?: number
   images?: { url: string; title: string }[]
 }
+
+const day = (d: Date) => d.toISOString().slice(0, 10)
 
 export const GET: APIRoute = async () => {
   const posts = await getCollection('blog')
@@ -61,10 +66,10 @@ export const GET: APIRoute = async () => {
     ...allPlaces.map((p) => ({ path: `/locations/${p.slug}`, priority: 0.6 })),
 
     { path: '/blog', priority: 0.8 },
-    ...posts.map((p) => ({ path: `/blog/${p.id}`, priority: 0.6 })),
+    ...posts.map((p) => ({ path: `/blog/${p.id}`, priority: 0.6, lastmod: day(p.data.updatedDate ?? p.data.publishDate) })),
 
     { path: '/resources', priority: 0.8 },
-    ...guides.map((g) => ({ path: `/resources/${g.id}`, priority: 0.6 })),
+    ...guides.map((g) => ({ path: `/resources/${g.id}`, priority: 0.6, lastmod: day(g.data.updatedDate ?? g.data.publishDate) })),
 
     { path: '/contact-us', priority: 0.8 },
     { path: '/request-a-quote', priority: 0.8 },
@@ -72,7 +77,20 @@ export const GET: APIRoute = async () => {
     { path: '/sitemap', priority: 0.3 },
   ]
 
-  const lastmod = new Date().toISOString()
+  /*
+   * Real per-page dates, not the build time. Every URL used to carry the time of
+   * the latest deploy, so all 487 pages claimed to change on every push and the
+   * date told Google nothing. Now: an explicit date from src/data/lastmod.json
+   * when a page's content changed, else the article's own updated/publish date,
+   * else the last catalog-wide content change. Bump lastmod.json whenever page
+   * content changes.
+   */
+  const map = lastmodMap as { default: string; pages: Record<string, string> }
+  const lastmodFor = (e: Entry) => {
+    const key = e.path.endsWith('/') ? e.path : `${e.path}/`
+    const dates = [map.pages[key], e.lastmod, map.default].filter(Boolean) as string[]
+    return dates.sort().at(-1)!
+  }
 
   const body = [
     '<?xml version="1.0" encoding="UTF-8"?>',
@@ -82,7 +100,7 @@ export const GET: APIRoute = async () => {
       [
         '  <url>',
         `    <loc>${esc(canonical(e.path))}</loc>`,
-        `    <lastmod>${lastmod}</lastmod>`,
+        `    <lastmod>${lastmodFor(e)}</lastmod>`,
         '    <changefreq>weekly</changefreq>',
         `    <priority>${(e.priority ?? 0.6).toFixed(1)}</priority>`,
         ...(e.images ?? []).flatMap((i) => [

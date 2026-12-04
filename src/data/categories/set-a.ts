@@ -345,7 +345,7 @@ export const categoriesA: CategoryMap = {
     variant: 'guidance-led',
     sections: ['guidance', 'intro', 'chooseTable', 'range', 'mistakes', 'gallery', 'resources', 'related'],
     keyword: 'custom cosmetic packaging',
-    h1: 'Cosmetic packaging, where the panel runs out before the design does',
+    h1: 'Custom cosmetic packaging, where the panel runs out before the design does',
     eyebrow: '25 made-to-order formats',
     lede: 'Ingredient lists and warnings are not optional and they take more room than brands allow for. On a small carton, panel space is the binding constraint — not the structure.',
     metaTitle: 'Custom Cosmetic Packaging | Cartons, Sleeves & Sets',

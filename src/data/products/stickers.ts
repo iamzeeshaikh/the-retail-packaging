@@ -227,7 +227,7 @@ export const stickerFacts: ProductFactsMap = {
     spec: 'Kiss-cut on a shared backing so the set stays intact until used.',
     press: 'The sheet itself is a design object here, not just a carrier. Layout and background matter to how the set sells.',
     pairs: ['kiss-cut-stickers', 'inspirational-stickers', 'stickers-and-labels'],
-    ask: { q: 'How many stickers should go on one sheet?', a: 'Fewer than fit. Leave enough gap between kiss-cut pieces for a fingernail to get under one without catching its neighbour — a densely packed sheet is frustrating to actually use.' },
+    ask: { q: 'How many stickers should go on one sheet?', a: 'Fewer than fit. Leave enough gap between kiss-cut pieces for a fingernail to get under one without catching its neighbor — a densely packed sheet is frustrating to actually use.' },
   },
   'hydro-flask-stickers': {
     holds: 'decoration on an insulated bottle that gets washed, knocked and carried daily',

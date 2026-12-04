@@ -53,7 +53,7 @@ export const apparelCandleFacts: ProductFactsMap = {
     spec: '14pt board, with a plain protective outer where the pack ships direct.',
     press: 'Presentation inside, discretion outside. That split suits this category better than most.',
     pairs: ['sock-boxes', 'lingerie-boxes', 'apparel-packaging'],
-    ask: { q: 'Should the outside indicate what is inside?', a: 'For direct despatch, usually not. Parcels get received by neighbours and family, and discretion is a real concern in this category. Put the presentation inside a plain outer.' },
+    ask: { q: 'Should the outside indicate what is inside?', a: 'For direct despatch, usually not. Parcels get received by neighbors and family, and discretion is a real concern in this category. Put the presentation inside a plain outer.' },
   },
   'lingerie-boxes': {
     holds: 'delicate garments where the presentation is a substantial part of the purchase',

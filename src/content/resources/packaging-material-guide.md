@@ -45,7 +45,7 @@ Paperboard thickness is quoted in points, where one point is one thousandth of a
 | 16pt SBS | 0.016 in | Up to ~3 lb | Repeated handling, larger panels |
 | 18pt SBS | 0.018 in | Up to ~4 lb | Weight or large format; past this, use corrugated |
 | 18pt kraft | 0.018 in | Up to ~4 lb | Natural finish, absorbs moisture |
-| Recycled CCNB | 14pt – 20pt | Similar to SBS | Greyer base, marginally less rigid |
+| Recycled CCNB | 14pt – 20pt | Similar to SBS | Grayer base, marginally less rigid |
 
 SBS is bleached and coated, so it holds fine detail and reproduces color accurately. Kraft is unbleached — colors print warmer and duller, and white ink needs an opaque underbase.
 

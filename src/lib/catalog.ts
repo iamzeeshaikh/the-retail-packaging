@@ -118,7 +118,7 @@ export function pick<T>(list: T[], seed: string): T {
  * pages carried an identical set of outbound links: every product in a category
  * scored its siblings the same way, so all of them surfaced the same four
  * alphabetical leaders. Seeding the tiebreak on both slugs keeps the choice
- * stable across builds while giving neighbours in a category different rows.
+ * stable across builds while giving neighbors in a category different rows.
  */
 export function relatedProducts(p: Product, n = 6): Product[] {
   const out: Product[] = []

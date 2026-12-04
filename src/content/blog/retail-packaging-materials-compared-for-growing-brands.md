@@ -11,7 +11,7 @@ faqs:
   - q: How do I pick a board grade without over-specifying?
     a: Weigh the product, establish how far and how roughly it travels, then take the lightest material that survives that journey with margin. Spend what is left on print and finish rather than on board the product does not need.
   - q: Is recycled board a false economy?
-    a: No. It is usually within a few percent of virgin on price and performs close to it. The trade is a greyer base tone, marginally less rigidity at the same caliper and slightly more crease cracking — all manageable by stepping up one caliper.
+    a: No. It is usually within a few percent of virgin on price and performs close to it. The trade is a grayer base tone, marginally less rigidity at the same caliper and slightly more crease cracking — all manageable by stepping up one caliper.
   - q: When should I move from folding carton board to corrugated?
     a: Around 4 lb of contents, or when the panels get large enough to flex. Board past 18pt starts to be an expensive way to buy rigidity that E-flute provides more cheaply.
   - q: Does material choice affect print quality much?
