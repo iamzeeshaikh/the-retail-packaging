@@ -540,6 +540,8 @@ const FORM_BY_SLUG: Record<string, FormFactorId> = {
   'drawstring-christmas-gift-bags': 'tote-bag',
   // spec: 18pt board or E-flute, not hand-wrapped grayboard
   'shoe-boxes': 'folding-carton',
+  // spec: recycled board carton around a squeeze tube, not a paper tube
+  'eco-friendly-tube-packaging': 'folding-carton',
 }
 
 /**
@@ -549,6 +551,7 @@ const FORM_BY_SLUG: Record<string, FormFactorId> = {
  * page already carries. Copy, specs, feed and schema use the corrected form.
  */
 export const NAV_FORM: Record<string, FormFactorId> = {
+  'eco-friendly-tube-packaging': 'tube',
   'coffee-kraft-bags': 'paper-bag',
   'custom-popsicle-bags': 'paper-bag',
   'drawstring-christmas-gift-bags': 'paper-bag',

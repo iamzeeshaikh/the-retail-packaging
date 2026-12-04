@@ -245,7 +245,7 @@ export const insertFacts: ProductFactsMap = {
     sizeNote: 'A 2 × 3 cell layout, noticeably heavier when filled than a four-cell.',
     failure: 'The handle tears out, because six filled bottles concentrate a substantial weight on one small attachment.',
     buyerNote: 'A six-cell is specified as simply a larger four-cell, when the weight increase changes the structural requirement.',
-    context: 'beverage retail and takeaway where six is the standard multipack',
+    context: 'beverage retail and takeout where six is the standard multipack',
     detail: 'Six filled bottles is a real load. The handle and base need specifying for weight, not for cell count.',
     spec: 'Corrugated with a doubled base and a reinforced handle, or a handle-free design where the load is high.',
     press: 'A larger printable area than a four-cell, and multipacks are frequently the shelf-facing unit.',

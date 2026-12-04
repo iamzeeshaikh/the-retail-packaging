@@ -169,7 +169,7 @@ export const bagFacts: ProductFactsMap = {
     spec: '190–210gsm laminated board with a reinforced top edge and rope handles knotted rather than glued.',
     press: 'Soft-touch lamination changes how the bag feels in the hand more than any printed effect does.',
     pairs: ['black-paper-bags', 'velvet-bags', 'christmas-gift-bags'],
-    ask: { q: 'What makes a gift bag feel expensive?', a: 'Weight of board, a soft-touch or matt lamination, and rope handles knotted through a reinforced eyelet rather than glued. The handle fixing is what separates a premium bag from a printed one.' },
+    ask: { q: 'What makes a gift bag feel expensive?', a: 'Weight of board, a soft-touch or matte lamination, and rope handles knotted through a reinforced eyelet rather than glued. The handle fixing is what separates a premium bag from a printed one.' },
   },
   'small-gift-bags': {
     holds: 'a single small item — jewelry, a candle, a cosmetic — where the bag is barely larger than the product',

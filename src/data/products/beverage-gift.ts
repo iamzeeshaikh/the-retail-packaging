@@ -37,7 +37,7 @@ export const beverageGiftFacts: ProductFactsMap = {
     sizeNote: 'Sized to the pack count and container, with base strength scaling with the filled total.',
     failure: 'The pack fails at the base seam under the combined weight of a full multipack.',
     buyerNote: 'Weight is calculated per container rather than for the full pack, which is where the load actually is.',
-    context: 'retail multipack sales and takeaway service where several containers travel together',
+    context: 'retail multipack sales and takeout service where several containers travel together',
     detail: 'Multiply the filled weight by the count before specifying. Six of anything is a very different load from one.',
     spec: 'Corrugated with a doubled base for glass; a lighter board is adequate for cans.',
     press: 'The multipack is the shelf-facing unit, so it carries the brand rather than the individual containers.',

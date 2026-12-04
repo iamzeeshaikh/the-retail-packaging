@@ -68,7 +68,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     context: 'client handovers, awards and sales sample sets, where the box is opened in front of the person it was made for',
     detail: 'For anything heavy, the fitment has to transfer load into the walls rather than let it sit on the base. That is a structural decision, not a cosmetic one.',
     spec: 'Rigid board with a wrapped litho sheet and a foam or board fitment sized to the contents.',
-    press: 'Blind emboss or foil on a matt wrap. Under the lighting these are usually opened in, texture reads and gloss glares.',
+    press: 'Blind emboss or foil on a matte wrap. Under the lighting these are usually opened in, texture reads and gloss glares.',
     pairs: ['pr-boxes', 'influencer-boxes', 'home-fragrance-boxes'],
     ask: {
       q: 'How heavy can a rigid presentation box go?',
@@ -221,7 +221,7 @@ export const promoSustainableFacts: ProductFactsMap = {
     sizeNote: 'Standard scoop and carton sizes from small through large, sized by fill volume rather than by footprint.',
     failure: 'Grease strikes through within minutes and the customer is holding a translucent, floppy container.',
     buyerNote: 'A grease-resistant coating is assumed to be standard on food board. It has to be specified, and since PFAS restrictions came in the available chemistry has changed.',
-    context: 'quick service and takeaway, where the container is filled hot and eaten from directly within minutes',
+    context: 'quick service and takeout, where the container is filled hot and eaten from directly within minutes',
     detail: 'Grease resistance and moisture resistance are different treatments. Fried food needs both, and several US states now restrict PFAS in food packaging, so the compliant grades differ from what was standard a few years ago.',
     spec: 'PFAS-free grease-resistant board. Confirm the states you sell into, since the restrictions are state-level and not uniform.',
     press: 'Direct food contact restricts the inks and coatings that can be used. Confirm food-contact compliance before artwork rather than after.',

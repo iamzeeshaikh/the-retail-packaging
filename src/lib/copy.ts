@@ -290,7 +290,7 @@ export const CATEGORY_NOTES: Record<
   },
   'electronics-packaging': {
     angle: 'Packaging for goods where the cavity fit and accessory layout matter as much as the outer box.',
-    decides: 'Component count. Every cable, adapter and manual needs a home or the pack looks disorganised on opening.',
+    decides: 'Component count. Every cable, adapter and manual needs a home or the pack looks disorganized on opening.',
     watchOut: 'Sensitive components may need anti-static materials. Tell us if that applies before we specify the insert.',
     keyword: 'electronics packaging',
   },

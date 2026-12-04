@@ -259,7 +259,7 @@ export const cosmeticFacts: ProductFactsMap = {
     context: 'men\'s fragrance retail, where bottles are typically wider and heavier',
     detail: 'Squarer bottles need squarer cartons. Forcing a tall narrow proportion onto a squat bottle wastes internal space and looks wrong.',
     spec: 'A rigid box or heavy carton with a fitted cradle, matched to the actual bottle proportion.',
-    press: 'Matt and metallic finishes dominate this category. A high-gloss finish reads differently here than in women\'s fragrance.',
+    press: 'Matte and metallic finishes dominate this category. A high-gloss finish reads differently here than in women\'s fragrance.',
     pairs: ['perfume-boxes', 'beard-oil-boxes', 'makeup-boxes'],
   },
   'beard-oil-boxes': {

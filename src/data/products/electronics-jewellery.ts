@@ -96,7 +96,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     context: 'consumer audio retail and gifting, where the box sits on shelf for months before it sells',
     detail: 'Measure the folded set under light compression, the way the closed lid will hold it. A quarter-inch of unaccounted spring is what bows the lid.',
     spec: 'Rigid board with a fitted insert, or E-flute litho-laminated where the pack has to survive parcel shipping on its own.',
-    press: 'Large flat panels show every handling scuff. Matt lamination hides far more than gloss on a box this size.',
+    press: 'Large flat panels show every handling scuff. Matte lamination hides far more than gloss on a box this size.',
     pairs: ['earbud-boxes', 'speaker-boxes', 'smartwatch-boxes'],
     ask: {
       q: 'Why do headphone boxes bow at the lid?',
@@ -141,7 +141,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     context: 'consumer audio retail and parcel delivery, where corner impacts during handling are the normal case rather than the exception',
     detail: 'Corner cushioning does more than wall thickness on this product. Molded pulp or foam corner blocks take the impact into the cushion rather than into the cabinet.',
     spec: 'Double-wall BC flute above about 15 lb, single-wall C below it, with corner blocks in either case.',
-    press: 'Larger cartons ship flat and get handled a lot before they are packed. A matt laminate or an aqueous coating stops scuffing showing on the way to being filled.',
+    press: 'Larger cartons ship flat and get handled a lot before they are packed. A matte laminate or an aqueous coating stops scuffing showing on the way to being filled.',
     pairs: ['headphone-boxes', 'electronics-boxes', 'appliances-packaging'],
     ask: {
       q: 'Are corner blocks really necessary?',
@@ -204,7 +204,7 @@ export const electronicsJewelleryFacts: ProductFactsMap = {
     context: 'jewelry retail and mail order, where the box is turned over repeatedly between packing and opening',
     detail: 'Secure the chain at both ends and the pendant separately. Held at one end only, the free end swings and the chain works itself into a knot.',
     spec: 'Rigid board with a slotted pad, or a folding carton with a card fitment where the price point is tighter.',
-    press: 'A deep matt interior makes a bright chain read clearly against it. Light interiors lose the piece.',
+    press: 'A deep matte interior makes a bright chain read clearly against it. Light interiors lose the piece.',
     pairs: ['pendant-boxes', 'bracelet-boxes', 'jewellery-boxes'],
     ask: {
       q: 'Why do necklaces arrive tangled?',

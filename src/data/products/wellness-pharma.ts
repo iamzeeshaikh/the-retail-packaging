@@ -166,7 +166,7 @@ export const wellnessPharmaFacts: ProductFactsMap = {
     context: 'home and gift retail, where a customer buys across the range and the collection has to read as one thing on a shelf',
     detail: 'Fix the board, the print method and the finish once across the range, then let only the dimensions change. That is what makes a collection look deliberate.',
     spec: 'One board grade held across every format, even where a lighter one would do on the smaller items.',
-    press: 'Choose one finish for the whole collection. A matt candle box next to a gloss diffuser box reads as an error rather than as variety.',
+    press: 'Choose one finish for the whole collection. A matte candle box next to a gloss diffuser box reads as an error rather than as variety.',
     pairs: ['reed-diffuser-boxes', 'essential-oil-boxes', 'presentation-boxes'],
     ask: {
       q: 'How do I keep a fragrance range looking consistent?',

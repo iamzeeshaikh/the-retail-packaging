@@ -367,21 +367,29 @@ function shipping(c: Ctx): Block {
 
 function storage(c: Ctx): Block {
   const { p, k } = c
+  /* Film, label and fabric formats do not take on moisture the way board does,
+     so the paperboard sentence was wrong on every pouch, poly mailer, label,
+     sticker and tote page. */
+  const notBoard = ['pouch', 'poly-mailer', 'label', 'sticker', 'tote-bag'].includes(p.form.id)
+  const keepNote = 'Keep cartons sealed, off the floor and out of direct sun until the stock is used. Heat softens adhesives and film long before anything else in a stockroom goes wrong.'
   if (k) {
     return {
       h: `Holding ${p.name.toLowerCase()} before service`,
       body: [
         k.failure,
-        'Paperboard also absorbs moisture from the air until it equalises with its surroundings. If stock sits more than about six weeks in unconditioned space, a moisture-resistant coating is worth its small premium.',
+        notBoard
+          ? keepNote
+          : 'Paperboard also absorbs moisture from the air until it equalizes with its surroundings. If stock sits more than about six weeks in unconditioned space, a moisture-resistant coating is worth its small premium.',
       ],
     }
   }
+  if (notBoard) return { h: 'Storing stock before you use it', body: [keepNote] }
   return {
     h: 'Storing stock before you use it',
     body: [
       has(c, 'cold')
         ? 'Cold storage brings two effects: standard carton adhesive becomes brittle, and condensation forms whenever packs move between temperatures. Both are cheap to design around if we know about them at quoting.'
-        : 'Paperboard absorbs moisture from the air until it equalises with its surroundings, losing stiffness as it does. In a conditioned stockroom that is irrelevant; in an unconditioned warehouse over several months it is not.',
+        : 'Paperboard absorbs moisture from the air until it equalizes with its surroundings, losing stiffness as it does. In a conditioned stockroom that is irrelevant; in an unconditioned warehouse over several months it is not.',
       'If stock will sit for more than about six weeks in unconditioned space, a moisture-resistant coating is usually worth its small premium.',
     ],
   }
