@@ -1,0 +1,568 @@
+import type { DepthMap } from './index'
+
+export const depthR: DepthMap = {
+  'bakery-labels': {
+    asks: [
+      { q: "Can bakery labels go onto a bag while the bread inside is still warm?", a: "They can if the adhesive was chosen for it. A warm loaf puts heat and a little moisture into the bag wall, and an ordinary paper label adhesive softens and creeps. If your counter staff bag and label straight off the cooling rack, tell us that at quoting. If the product cools first, a standard grade is usually fine and you have more face stock choices." },
+      { q: "Will bakery labels stick to glassine or waxed bags?", a: "Glassine and waxed papers have a slick, closed surface, and that is where most bakery label complaints start. An adhesive with aggressive initial grab handles it far better than a general permanent grade. Send a few of your actual bags with the order so the labels can be checked against the real surface, not a description of it." },
+      { q: "Do grease spots show through paper bakery labels?", a: "They can. Butter and oil migrate from a croissant bag into an uncoated paper face and leave a translucent patch, usually right across your logo. A film face or a coated paper with a varnish holds up much better. If you want the craft look of uncoated paper, put the label where the bag does not touch the pastry." },
+      { q: "Can staff write a bake date by hand on bakery labels?", a: "Yes, but the face stock decides whether the pen works. Uncoated paper takes a ballpoint or marker cleanly. Gloss film and laminated faces smear unless you use a permanent marker and let it dry. If hand dating is part of your routine, leave a plain panel on the design and choose a paper face." },
+      { q: "How small can allergen text be on bakery labels and still read clearly?", a: "We would not go below a clean sans serif at a size a customer can read at arm's length under counter lighting. Check the rules that apply where you sell, since some markets set a minimum height. In practice the allergen line should be the one thing on the label nobody has to squint at, so give it space before the logo." },
+      { q: "Are bakery labels a good way to seal a pastry box shut?", a: "A label across the lid edge works as a seal and shows the box has not been opened. Choose a length that reaches well onto both surfaces, and use a paper face that tears when lifted if tamper evidence matters to you. On a coated cake box, test first, because the coating changes how the adhesive keys." },
+      { q: "Can one set of bakery labels cover several products with different ingredients?", a: "Only if the ingredient panel is printed separately. A shared brand label plus a small ingredient label per product is common at bakeries with a rotating range. Printing one label with every allergen for every product is a mistake: it is confusing for customers and it hides the information that actually applies." },
+      { q: "Will bakery labels survive the freezer for frozen dough or par-baked goods?", a: "Not on a standard adhesive. Frozen lines need a freezer-grade adhesive, applied to a dry bag at room temperature before it goes into the cold. Labels applied to a frosted bag straight out of the freezer will not bond. If you sell both fresh and frozen, it is often simpler to run two label specs." },
+      { q: "Should bakery labels be on rolls or sheets for a counter?", a: "Rolls suit a busy counter, especially with a handheld dispenser, because staff can peel one label with one hand. Sheets suit a small bakery labeling a few dozen items at a time, or anyone running labels through a desktop printer for daily dates. Tell us how labels are applied and we will supply the format that fits." },
+      { q: "Do bakery labels work on clear plastic clamshells for cookies and slices?", a: "They do, and a clamshell is an easier surface than a paper bag. The catch is condensation: a warm bake closed into a clamshell fogs the inside, and if the lid is cold the outside can sweat too. Label the clamshell dry, or after the contents have cooled, and the bond will hold." },
+    ],
+    guide: [
+      { h: "Matching the label to the bag your bakery actually uses", body: [
+        "Most bakeries use three or four different packs across a day: a kraft bag for loaves, a glassine bag for pastries, a white box for cakes and a clamshell for cookies. Each one is a different surface, and a label that is perfect on the box can fail on the glassine bag. Before you settle on one label for everything, check it on the hardest surface in your range.",
+        "The table below is how we would think about the common packs. It is a starting point, not a test result, so a sample run on your own bags is still worth doing."],
+        table: { head: ["Pack", "What makes it tricky", "Label approach"], rows: [
+          ["Kraft paper loaf bag", "Fibrous surface and warm bread inside", "Paper face, adhesive with strong initial grab"],
+          ["Glassine or waxed pastry bag", "Slick surface and butter close to the wall", "Film or coated face, aggressive adhesive"],
+          ["Coated cake or pastry box", "Smooth coating and cold display cases", "Standard permanent grade, test on the coating"],
+          ["Clear clamshell", "Condensation from warm bakes", "Apply dry, film face resists moisture"],
+          ["Bread bag with twist tie", "Thin film that flexes when handled", "Thin conformable face so the label moves with the bag"],
+        ] },
+        link: { before: "If your labels have to work alongside branded stickers on the same packs, compare the ", text: "bakery stickers made for bags and boxes", href: "/bakery-stickers/", after: " before deciding which job each one does." } },
+      { h: "What a bakery label usually has to carry", body: [
+        "A bakery label is mostly information. The logo matters, but customers turn the bag over to find out what is in it and when it was made. Plan the copy first, then see how much room is left for brand. Confirm the required wording with the food rules for each place you sell, because requirements vary between states and countries."],
+        list: { items: [
+          "Product name, as it appears on the counter ticket",
+          "Ingredients list in descending order",
+          "Allergen statement, set where it stands out",
+          "Bake date or best before, printed or written in a blank panel",
+          "Net weight where the product is sold by weight",
+          "Business name and address",
+          "Storage note for anything that needs refrigeration",
+        ] } },
+      { h: "Ordering bakery labels without wasting a roll", body: [
+        "The usual waste in bakery labeling is not print quality. It is a roll of labels for a product that left the menu a month later. Keep your brand label general and put product details on a smaller second label you can reorder quickly.",
+        "These steps keep the first order tight."],
+        list: { ordered: true, items: [
+          "List every pack you will label and gather a few of each bag and box.",
+          "Decide which details are fixed and which change by product or by day.",
+          "Size the label to the flat face of the smallest pack it has to fit.",
+          "Tell us the surface, whether the product is warm at labeling, and whether anything is frozen.",
+          "Approve the proof with the allergen copy read aloud by a second person.",
+          "Test the first labels on real filled bags for a full day before the counter switches over.",
+        ] } },
+    ],
+  },
+  'candle-labels': {
+    asks: [
+      { q: "Should candle labels go on before or after the wax is poured?", a: "After, in most workshops. Pouring splashes fragrance oil and wax on the outside of the jar, and a label that is already on picks up stains you cannot wipe off. Pour, let the candle cure, clean the glass with a lint-free cloth and a little alcohol, then label. The exception is a vessel too hot to handle safely after pouring, which you label cold beforehand and protect." },
+      { q: "Will fragrance oil damage candle labels?", a: "Fragrance oil is a solvent for some inks and adhesives. A drip running down the jar can soften the label edge or leave a dark stain in uncoated paper. A film face with a laminate or varnish shrugs it off much better. If you top up jars after the first pour, keep a rag handy and wipe drips before they reach the label." },
+      { q: "How do I size candle labels for a tapered jar?", a: "A tapered jar is a cone, and a straight rectangle wrapped around a cone rises at one end and wrinkles at the other. Small tapers tolerate a narrow rectangle on the front only. A full wrap on a noticeable taper needs a curved, fan shaped label cut to the cone. Send us the top and bottom diameters and the height of the label area." },
+      { q: "Do candle labels work on metal tins?", a: "Yes, and tins are usually easier than glass because they are straight sided. Wipe off any oil from manufacturing, since tins often arrive with a light protective film. Tin lids are a popular spot for a round label, and the base takes the safety information. A tin also gets hot, so the heat-tolerant adhesive still applies." },
+      { q: "Clear or white candle labels on glass jars?", a: "Clear labels give the printed-on look and let the wax color show through, but white ink needs a white underprint and fine text can get lost against the wax. White labels read more easily from a shelf and keep colors true. A clear label on a dark wax or a tinted jar is usually a mistake, since the text disappears." },
+      { q: "Can candle labels stay put on frosted or textured glass?", a: "Frosted glass has a fine texture that reduces the contact area, so the adhesive has less to hold. A thicker, softer adhesive flows into the texture better than a thin one, and pressing the label firmly with a squeegee helps a lot. Heavily patterned glass is a poor surface for any label, and a hang tag or sleeve may suit it better." },
+      { q: "What should go on the front of candle labels and what goes elsewhere?", a: "The front sells: brand, scent name and perhaps a short line on the notes. Burn time, net weight, wick care and the safety copy usually fit better on a back label or the base. Trying to fit everything on a single front label shrinks the scent name, which is the thing buyers look for first." },
+      { q: "Do candle labels need to tolerate a candle burning for many hours?", a: "Yes. A container candle warms the glass most around the melt pool, and that hot zone moves down the jar over the life of the candle. A label on the lower half of the jar sees heat late in the burn. A heat-tolerant adhesive and a synthetic face keep the edge flat from the first light to the last." },
+      { q: "How do I keep a scent range consistent across many candle labels?", a: "Use one base design with a color or band that changes per scent, and keep the type sizes and positions identical. Digital printing lets you run several scents in one order without extra setup for each. Print a strip of all the scents together on the proof, side by side, so you can judge the range as a set." },
+      { q: "Can I put candle labels on the lid instead of the jar?", a: "Many brands do, especially on tins and on jars with a wooden or metal lid. A lid label stays cool and away from fragrance drips, which helps. The drawback is that lids get separated from jars, so the scent name and brand should still be somewhere on the vessel itself." },
+    ],
+    guide: [
+      { h: "Where on the vessel the label should sit", body: [
+        "Placement is the decision most candle makers skip. A label in the wrong band of the jar fights both the curve and the heat. The middle of a straight tumbler is the easy spot. Anything near the rim sits close to the flame in the first hours of a burn, and anything near a rounded base sits where the glass curves in two directions.",
+        "Use the vessel type to decide where the label goes, then size it to the flat area at that height."],
+        table: { head: ["Vessel", "Best label position", "Watch out for"], rows: [
+          ["Straight glass tumbler", "Center band, full wrap or front panel", "Seam position facing the back"],
+          ["Tapered or cone jar", "Front panel, or a curved wrap cut to the cone", "Rectangles that rise at one end"],
+          ["Round tin with lid", "Lid top and base", "Oil film from tin manufacturing"],
+          ["Ceramic or matte vessel", "Front panel on the smoothest area", "Porous glaze that holds dust"],
+          ["Apothecary jar with shoulders", "Below the shoulder, above the base curve", "Very short flat zone"],
+        ] },
+        link: { before: "If the jar ships in its own carton, match the label to the ", text: "boxes built for glass candle jars", href: "/candle-jar-boxes/", after: " so the two read as one product on the shelf." } },
+      { h: "A candle label spec we would sign off on", body: [
+        "Write the spec down before you ask for artwork. Candle labels look simple, and that is why the details get missed until the first batch shows lifting edges or oil stains."],
+        list: { items: [
+          "Synthetic face, white or clear, chosen against the wax and glass color",
+          "Heat-tolerant permanent adhesive",
+          "Laminate or varnish to shed fragrance oil drips",
+          "Label height set by the flat band of the vessel, measured on the jar",
+          "Scent name as the largest text after the brand",
+          "Separate back or base label for burn guidance and safety copy",
+        ] },
+        link: { before: "The safety panel is easier to manage as its own small label, and our ", text: "candle warning labels for vessel bases", href: "/candle-warning-labels/", after: " are sized for exactly that job." } },
+      { h: "Labeling a batch by hand without crooked labels", body: [
+        "Most small candle brands label by hand, and crooked labels are the most common complaint from buyers. A simple jig fixes it. A strip of card taped to a block at the right height gives every label the same starting line."],
+        list: { ordered: true, items: [
+          "Let the candles cure fully and wipe each jar clean of oil and dust.",
+          "Set a jig or a pencil mark on a guide block at the label's bottom edge height.",
+          "Peel the label, line its bottom edge to the guide and tack the center first.",
+          "Smooth outward to both sides with a soft squeegee or a folded cloth.",
+          "Press the seam or edges firmly and leave the jars a day before packing.",
+        ] } },
+    ],
+  },
+  'candle-warning-labels': {
+    asks: [
+      { q: "What wording should candle warning labels carry?", a: "That depends on where the candles are sold, and we print what you supply rather than writing it for you. Typical content covers never leaving a burning candle unattended, keeping it away from children, pets and anything flammable, and trimming the wick. Check the current guidance for each market, including any trade association or retailer requirements, and confirm the wording before you approve the proof." },
+      { q: "Can candle warning labels include pictograms instead of text?", a: "Many brands use small symbols alongside the text, and some retailers and markets expect them. Pictograms help on a small base because they read quickly, but they only work when printed large and sharp enough to recognize. Confirm whether your market requires the text, the symbols or both before you plan the layout." },
+      { q: "How do I measure a recessed jar base for candle warning labels?", a: "Turn the jar over and measure the flat area inside the foot ring, edge to edge, with calipers or a ruler laid across it. Ignore the overall base diameter. Then take a little off for placement tolerance, since nobody applies a base label perfectly centered by hand. Molded glass often has a seam or a maker's mark in the base, so check where that sits too." },
+      { q: "Can candle warning labels go on the side of the jar instead of the base?", a: "They can. Some brands put the safety copy on a back label instead, especially on tins or jars with an uneven base. A side position is easier to read on the shelf and gives more space. The base is popular because it keeps the front clean, but on a footed jar with a tiny flat circle it can push the text too small." },
+      { q: "What size text works on candle warning labels?", a: "Text has to be readable by someone holding the candle, without glasses, under normal room light. On a small base that often means trimming the wording to what is required rather than shrinking it to fit. If you cannot set the copy at a comfortably legible size, the label is too small and needs a different position." },
+      { q: "Do candle warning labels need a heat-tolerant adhesive on the base?", a: "Yes. The base warms as the candle burns, more so on a small container where the melt pool gets close to the bottom near the end. A general adhesive can soften and let the label slide or curl. The same heat-tolerant adhesive used on the front label is the sensible choice." },
+      { q: "Should candle warning labels be clear or white?", a: "White is easier: black text on white reads on any glass and any wax color. Clear looks neater on a clear jar, but the text then sits over wax, glass seams and the bottom of the wick tab, which makes small type harder to read. If you choose clear, use a bold weight and test on a filled jar." },
+      { q: "Can I combine candle warning labels with batch and weight information?", a: "Often that is the best use of the base. A batch or pour date field and the net weight sit naturally next to the safety copy, and a write-on or overprint panel lets you add batch details as you go. Keep the safety text in its own block so it is not lost among numbers." },
+      { q: "Do candle warning labels differ for wax melts or reed diffusers?", a: "Yes. A wax melt or a diffuser has different hazards from a container candle, and the wording changes accordingly. A label written for candles should not be reused on melts or diffusers. If you sell several product types, order separate base labels for each, even if they share a design." },
+      { q: "Will candle warning labels peel off a tin base when stacked?", a: "Stacking tins rubs the base label against the lid below, and over time an uncoated paper edge scuffs and lifts. A film face with a varnish copes with the rubbing much better. Rounding the corners, or using a circle, also removes the corner that catches first." },
+    ],
+    guide: [
+      { h: "Why this label is about legibility, not looks", body: [
+        "A warning label does one job. Someone picks up the candle, turns it over and should be able to read the safety guidance in a few seconds. Fonts, decoration and brand color come a distant second. If your design team wants to use the brand font, check that it stays clear at the small size the base allows.",
+        "We print the wording you supply. We do not write or check safety copy for compliance, so confirm the required wording for each market before you send artwork."],
+        list: { items: [
+          "Plain sans serif in a weight that holds up at small sizes",
+          "Dark text on a white or light ground",
+          "Pictograms large enough to recognize, if your market uses them",
+          "Wording trimmed to what is required, not padded",
+          "Separate blocks for safety copy and batch or weight details",
+        ] },
+        link: { before: "A short ", text: "packaging design checklist for regulated panels", href: "/resources/packaging-design-checklist/", after: " is worth a read before you lay out the copy, since the same hierarchy rules apply here." } },
+      { h: "Choosing a shape for the base", body: [
+        "Most base labels are circles because most bases are round. That is not always the best answer. A footed jar, a square tin or a vessel with a molded mark in the base each need a different shape."],
+        table: { head: ["Base type", "Shape that fits", "Practical note"], rows: [
+          ["Flat round tumbler base", "Circle just inside the base edge", "Allow a margin for hand placement"],
+          ["Footed or recessed base", "Small circle inside the foot ring", "Measure the flat area only"],
+          ["Square or rectangular tin", "Rounded square", "Round corners resist scuffing"],
+          ["Base with molded maker's mark", "Ring or offset shape", "Keep the label off the raised mark"],
+          ["Uneven or domed base", "Move the copy to a back label", "A base label will not sit flat here"],
+        ] } },
+      { h: "Getting the warning label right on the first run", body: [
+        "Warning labels are reordered constantly and changed rarely, so the first run sets the pattern for years. Take the time to get it right once."],
+        list: { ordered: true, items: [
+          "Confirm the required wording and symbols for every market you sell into.",
+          "Measure the flat area of each vessel base you use and note the smallest.",
+          "Decide whether one label can serve all vessels or whether you need two sizes.",
+          "Lay out the copy at a legible size and only then fix the label size.",
+          "Proof it at actual size, print it out and read it on the underside of a real jar.",
+          "Check the label after a full burn on a test candle before stocking up.",
+        ] } },
+    ],
+  },
+  'custom-lip-balm-labels': {
+    asks: [
+      { q: "How do I design custom lip balm labels so the seam does not cut through my logo?", a: "Treat the label as a strip with a dead zone at the trailing end. Whatever sits in the last few millimeters disappears under the overlap. Put the logo and flavor name in the middle third, keep the ingredients on one side and leave a plain band of background color at the end. The template we send marks that overlap so you can see it." },
+      { q: "Can custom lip balm labels show different flavors in one order?", a: "Yes. Digital printing handles several flavor versions in a single run without a separate setup for each, which suits a small brand launching three or four flavors at once. Keep the layout identical and change only color and flavor name. Tell us how many of each you want, since the split does not have to be even." },
+      { q: "What finish suits custom lip balm labels that get carried in a pocket?", a: "A gloss or matte laminate. A lip balm tube lives in pockets, bags and car cup holders, and an unprotected print rubs off at the high points within weeks. Matte looks more natural for a botanical brand; gloss makes saturated colors pop. Foil works on lip balm too, but keep it to small elements because the tube curve is tight." },
+      { q: "How do I fit an ingredient list onto custom lip balm labels?", a: "Write the list first and set it at the smallest size you can read comfortably, then see how much of the strip is left. Most brands put ingredients on the back half of the wrap, running vertically or in a narrow column. Abbreviating ingredient names to save space is not a good idea; confirm what your market requires." },
+      { q: "Do custom lip balm labels need a barcode?", a: "Only if you sell through retailers who scan. A barcode on a small tube is awkward, because the curve distorts the bars when they run around the tube. Run the bars vertically, parallel to the tube's length, so the scanner reads a flat line. If space is too tight, put the barcode on the outer box instead." },
+      { q: "Will metallic or clear custom lip balm labels look good on a colored tube?", a: "A clear label on a white tube gives a printed look, but on a colored tube every ink without a white underbase takes on the tube color. Metallic film catches light well on a small cylinder. Decide on the tube color before the artwork, and ask for a proof on that tube rather than on paper." },
+      { q: "Can custom lip balm labels be used for promotional or event giveaways?", a: "Yes, and that is a common short run use: a company logo or event name on a balm handed out at a conference, wedding or trade show. Keep the design bold, because people glance at it once. If the balm comes from a contract filler, check they can apply your labels or ask whether they label for you." },
+      { q: "What artwork mistakes come up most on custom lip balm labels?", a: "Text set too close to the top and bottom edges, which the tube shoulders and cap tend to hide. Fine script fonts that blur at small sizes. Designs drawn at the full strip length with no allowance for overlap. And light colored text on a light background that looked fine on a monitor but vanishes on the tube." },
+      { q: "Can custom lip balm labels match the outer box design?", a: "They can, and matching the two helps a small range look established. Use the same color references and type styles on both. Labels and boxes are often printed on different materials, so expect a slight shift between them and judge the match on a physical proof of each, side by side." },
+      { q: "How many designs should a new brand start with on custom lip balm labels?", a: "Start with the flavors you are confident will sell, and keep a shared base design so adding a flavor later is a small change. A launch range of three to five is manageable. Ordering a large stock of an untested flavor label is where small brands waste money, so test small quantities first." },
+    ],
+    guide: [
+      { h: "Laying out a strip that wraps a small tube", body: [
+        "A lip balm label is a long, thin strip that becomes a cylinder. Your eye sees a flat rectangle on screen, but a customer sees maybe a third of it at once. That changes how you lay it out. Think of it as three panels: front, back and the overlap.",
+        "The front panel is what faces out on a shelf or in a counter display. The back carries ingredients and details. The overlap is lost space, so put a solid background there and nothing else."],
+        table: { head: ["Zone of the strip", "What goes there", "What to avoid"], rows: [
+          ["Front panel", "Logo, flavor name, one visual", "Small text and fine lines"],
+          ["Back panel", "Ingredients, net weight, brand details", "Copy that runs into the overlap"],
+          ["Overlap at the trailing end", "Plain background color", "Any text or logo element"],
+          ["Top and bottom margins", "Background only", "Text that the cap or base hides"],
+        ] },
+        link: { before: "Our ", text: "dieline and artwork guide for print files", href: "/resources/dieline-and-artwork-guide/", after: " shows how to work with bleed, safe area and cut lines, which matter more on a strip this small." } },
+      { h: "Branding choices that work at tube scale", body: [
+        "A tube label is about the size of a stick of gum. Some brand moves that work on a box are lost here, and some work better than expected."],
+        list: { items: [
+          "Strong color per flavor, so the range reads at a glance in a basket",
+          "One bold type style for the flavor name",
+          "A simple mark rather than a detailed illustration",
+          "Laminate over the print to resist pocket wear",
+          "Small foil or metallic accents rather than full coverage",
+          "Plenty of contrast between text and background",
+        ] },
+        link: { before: "Many brands then sell the tube in its own carton, and our ", text: "lip balm boxes for retail shelves", href: "/lip-balm-boxes/", after: " can carry the copy that does not fit on the label." } },
+      { h: "From first sketch to labeled tubes", body: [
+        "Most custom lip balm label orders come from small brands doing their first or second run. These steps keep the first order clean."],
+        list: { ordered: true, items: [
+          "Choose your tube model and color first and send us a few tubes.",
+          "Ask for the label template, which marks the overlap and safe area.",
+          "Lay out ingredients and required copy, then design the brand panel around them.",
+          "Approve a proof for each flavor, checked against the tube color.",
+          "Label a test batch and carry a few in a pocket for a week before restocking.",
+        ] } },
+    ],
+  },
+  'lip-balm-labels': {
+    asks: [
+      { q: "How do I measure a tube for lip balm labels?", a: "Wrap a strip of paper around the tube, mark where it meets, unroll it and measure the length. That is the circumference. Then measure the height of the straight part of the tube between the cap edge and the base shoulder. Measure several tubes, because molded tubes vary slightly, and use the largest circumference you find." },
+      { q: "Do lip balm labels work on oval or flat tubes?", a: "Yes, and oval tubes are easier in one way: the flat sides give the front and back a broader surface. The tight curves at the ends of the oval are where edges lift, so the overlap should sit on a flat side rather than on a bend. Send a sample tube so the label can be sized to the real profile." },
+      { q: "Can lip balm labels be applied by hand quickly?", a: "With practice, yes. Most small makers roll the tube along the label on a flat surface rather than wrapping the label around the tube. Start with the leading edge square to the tube, roll with light pressure and finish on the overlap. A simple wooden guide with a stop at one end helps keep labels straight." },
+      { q: "Will lip balm labels stay on when the balm is filled hot?", a: "Label after the tubes have cooled. Hot fill warms the tube wall, and a label applied then can slide or shrink back from the overlap as the tube cools. Fill, cap, let the tubes reach room temperature, wipe off any balm on the outside, then label. A clean tube matters as much as a cool one." },
+      { q: "Why do my lip balm labels lift at the overlap?", a: "Usually because the overlap is too short, the face stock is too stiff for the tube's small diameter, or the tube had balm or oil on its surface. A thin, conformable film fixes the stiffness problem. Make sure the overlap bonds to the label's own face, and press it firmly for a few seconds." },
+      { q: "Can lip balm labels go on lip balm tins and pots instead of tubes?", a: "They can, but it is a different label: a round lid label or a band around the side, not a long wrap. Tins are flat and easy to label. If your range includes both tubes and tins, order the two shapes together so colors match, but do not expect one label size to serve both." },
+      { q: "Is paper or film better for lip balm labels?", a: "Film, in most cases. A tube this narrow bends a label hard, and paper resists the curve and lifts at the edges. Film also stands up to balm residue, handwashing and pocket wear. Paper suits makers who want a natural, uncoated look and accept that the labels will wear sooner." },
+      { q: "Do lip balm labels come on rolls I can use with a labeling machine?", a: "Yes. If you use a tube labeling machine, tell us its core size, roll diameter limit and which way the labels should come off the roll. These are called unwind directions, and getting the wrong one means labels go on upside down. For hand application, small rolls or sheets are easier." },
+      { q: "How tall should lip balm labels be compared with the tube?", a: "Slightly shorter than the straight section of the tube. If the label runs into the shoulder near the base or under the cap edge, it wrinkles or gets pushed up when the cap goes on. Leaving a small gap above and below makes the label look intentional and protects the edges." },
+      { q: "Should lip balm labels cover the whole tube or leave some showing?", a: "Either works. Full coverage hides the tube color and gives the most print area. A shorter strip that leaves tube showing at the top and bottom can look neat and saves on labeling errors. A clear or colored tube is often chosen precisely so some of it shows." },
+    ],
+    guide: [
+      { h: "Tube formats and how the label fits each", body: [
+        "Lip balm comes in more shapes than most people notice. The standard round twist tube is the most common, but oval tubes, slim tubes and push up sticks all change the label. Before you order, identify which one you use and get the measurements from the actual tube.",
+        "The size the tube supplier lists is a start, but check it. Molded tubes are not perfectly identical, and the label has to fit the biggest one."],
+        table: { head: ["Tube type", "Label shape", "Fit note"], rows: [
+          ["Standard round twist tube", "Long rectangular wrap", "Overlap a few millimeters"],
+          ["Oval tube", "Wrap with seam on the flat side", "Tight ends lift easily"],
+          ["Slim or mini tube", "Narrower, shorter wrap", "Very little height for copy"],
+          ["Push up paper tube", "Wrap or printed sleeve", "Paper tube takes adhesive differently"],
+          ["Tin or pot", "Round lid label or side band", "Not the same label as a tube"],
+        ] },
+        link: { before: "If you want a branded design rather than a plain wrap, see our ", text: "custom lip balm labels for small brands", href: "/custom-lip-balm-labels/", after: " where the focus is the artwork rather than the fit." } },
+      { h: "Measurements to send with your order", body: [
+        "Getting the measurements right saves more trouble than any choice of material. Send these and we can size the wrap to your tube."],
+        list: { items: [
+          "Tube circumference, measured with a paper strip",
+          "Height of the straight section between cap edge and base",
+          "Tube material and color",
+          "Whether the tube is round, oval or slim",
+          "How you will apply labels: by hand or by machine",
+          "Roll core size and unwind direction, if machine applied",
+        ] },
+        link: { before: "Our ", text: "custom packaging size guide for measuring", href: "/resources/custom-packaging-size-guide/", after: " explains how to measure small containers without the usual errors." } },
+      { h: "Applying wrap labels by hand", body: [
+        "A good hand labeling routine is faster than you might think, and it gives you straight seams without a machine."],
+        list: { ordered: true, items: [
+          "Fill, cap and cool the tubes, then wipe the outside clean.",
+          "Lay the label face down on a clean, flat surface with the backing removed.",
+          "Set the tube on the leading edge, square to the label.",
+          "Roll the tube along the label with light, even pressure.",
+          "Press the overlap for a few seconds and check for lifted edges.",
+          "Store labeled tubes upright for a day before packing.",
+        ] } },
+    ],
+  },
+  'custom-peptide-vial-labels': {
+    asks: [
+      { q: "Will custom peptide vial labels stay readable after alcohol wipes?", a: "Only if the print is protected. Gloved hands and alcohol wipes are routine around vials, and unprotected ink smears or rubs away. A film face with a laminate or a solvent resistant print holds up far better than paper. If your handling uses a specific cleaning agent, tell us and ask for a sample you can test with it." },
+      { q: "How do custom peptide vial labels fit a vial with a crimp cap?", a: "The label goes on the straight wall below the neck and stops short of the shoulder. A crimp cap or flip top sits above that and should not be covered, since it needs to be removed or pierced. Measure the straight wall height and the vial diameter, and send a vial if you can." },
+      { q: "Can custom peptide vial labels leave a window to see the contents?", a: "Yes. A clear film label, or a white label with a cut away or unprinted strip, lets you check fill level and clarity without removing anything. A clear strip is also useful for checking for particles or cloudiness. Plan the window into the layout before adding text, since the space on a small vial is tight." },
+      { q: "Can custom peptide vial labels carry lot numbers and dates that change each run?", a: "Yes, in two ways. Variable data printing puts different lot numbers or dates on each label in the same run. Or you leave a blank panel and overprint or write on it in-house. Both work. Writable panels need an uncoated or write-on surface, so tell us which approach you plan to use." },
+      { q: "What text size works on custom peptide vial labels?", a: "The smallest size that a person in gloves can read at arm's length. On a vial a few centimeters tall, that leaves room for very little, so prioritize: product identifier, lot, date and concentration as you specify it. Decorative elements are the first thing to drop. We print what you supply and do not advise on regulated wording." },
+      { q: "Are flag labels an option for very small vials?", a: "Yes. A flag label wraps around the vial and the two ends stick together to form a tab that sticks out. The flag gives a flat area for a barcode or text that would be unreadable around a tight curve. The trade off is that flags take more space in a rack, so check your storage first." },
+      { q: "Do custom peptide vial labels survive condensation when taken out of the cold?", a: "A vial coming out of cold storage collects condensation within seconds. A freezer-grade adhesive applied before cold storage holds through this, and a film face does not soak up water the way paper does. Labels applied to a vial that already has condensation on it will not bond, which is why the order of steps matters." },
+      { q: "Can custom peptide vial labels include a barcode or QR code?", a: "They can. On a tight radius, a barcode running around the vial distorts, so turn it to run along the vial's length, or use a 2D code, which tolerates curve better. Print a test and scan it on a real vial with the scanner you will use before committing to a full run." },
+      { q: "Should custom peptide vial labels be white or clear?", a: "White gives the best contrast for small text and barcodes. Clear keeps the vial contents visible but makes small text harder to read against liquid or powder. Many buyers use a white label with an unprinted clear strip, which gives readable text and a view of the contents." },
+      { q: "Can custom peptide vial labels be color coded for different batches or products?", a: "Yes, and color coding is quick to read in a rack. Use a colored band or block, combined with text, since color alone is not reliable for everyone and can look different under cold room lighting. Keep the same layout across all colors so staff know where each detail sits." },
+    ],
+    guide: [
+      { h: "What makes a vial label harder than it looks", body: [
+        "A vial label combines three hard conditions: a very small surface, a tight curve and cold storage. Any one of these is manageable. All three together need a deliberate spec. A label that is fine on a room temperature jar will lift on a vial in a freezer within days.",
+        "These labels are printed to your specification. We supply labels only and make no claims about what goes in the vial or how it is used."],
+        table: { head: ["Condition", "What goes wrong", "How to specify around it"], rows: [
+          ["Freezer storage", "Adhesive loses tack and the label lifts", "Freezer-grade adhesive, applied before cooling"],
+          ["Tight vial radius", "Stiff labels spring back at the edges", "Thin conformable film face"],
+          ["Gloved handling and wipes", "Print smears or rubs off", "Laminate or resistant print"],
+          ["Condensation after removal", "Paper absorbs water and wrinkles", "Synthetic face that sheds moisture"],
+          ["Tiny print area", "Text too small to read", "Trim copy, use a flag or a 2D code"],
+        ] },
+        link: { before: "If the vials ship in printed cartons, our ", text: "pharmaceutical packaging with version control", href: "/pharmaceutical-packaging/", after: " covers how outer cartons are managed across revisions." } },
+      { h: "A vial label checklist before you approve", body: [
+        "Run through this list with a real vial in hand. It is easy to approve a label on screen that is not readable in the cold room."],
+        list: { items: [
+          "Label height fits the straight wall below the neck",
+          "Wrap length allows a small overlap without covering the window",
+          "Freezer-grade adhesive confirmed",
+          "Face stock is film, with a laminate if wipes are used",
+          "Variable fields reserved for lot and date",
+          "Barcode or 2D code tested on a real vial",
+        ] },
+        link: { before: "For more on face stocks and how they behave, our ", text: "packaging material guide covers label films", href: "/resources/packaging-material-guide/", after: " alongside the board and paper options." } },
+      { h: "Labeling vials in the right order", body: [
+        "The order of steps makes the difference between labels that last and labels that fall off in the freezer."],
+        list: { ordered: true, items: [
+          "Bring vials and labels to room temperature in a dry area.",
+          "Make sure the vial wall is clean and free of residue.",
+          "Apply the label and press it firmly all around, including the overlap.",
+          "Let the adhesive settle for the time your adhesive spec suggests before cooling.",
+          "Move the labeled vials into cold storage.",
+        ] } },
+    ],
+  },
+  'custom-reflective-labels': {
+    asks: [
+      { q: "Where are custom reflective labels most commonly used?", a: "Anywhere something needs to be seen in headlights or a flashlight beam after dark: helmets, bike frames, trailers, mailboxes, equipment cases, delivery bags, workwear and pet gear. They are also used on property for identification, for example a house number on a post. The common factor is that a light source points at them from near the viewer's position." },
+      { q: "Do custom reflective labels glow in the dark?", a: "No, and this is a common confusion. Reflective material sends light back toward its source, so it shines when a headlight or flashlight hits it. Glow in the dark material stores light and emits it on its own. If nothing will shine on your label at night, reflective material will not help." },
+      { q: "How much of custom reflective labels should be left unprinted?", a: "As much as your design allows. Ink blocks the reflection, so every printed area goes dark at night. A design with bold shapes on an unprinted reflective ground, or reflective letters on a printed background, both work. A photographic image printed all over the label does not." },
+      { q: "Do custom reflective labels meet vehicle conspicuity rules?", a: "That depends on the specific material and the rules where the vehicle runs, and we do not claim compliance for any particular regulation. If you need reflective marking for a vehicle or trailer to meet a legal requirement, check what the rule specifies and ask for the material data before ordering." },
+      { q: "Will custom reflective labels survive outdoors on a mailbox or trailer?", a: "Reflective face stocks are often made for outdoor use, but the adhesive and print need to match. Ask for an outdoor rated adhesive and a print that resists UV, and apply to a clean, dry surface in mild weather. Labels applied in the cold or to a dirty surface fail much sooner." },
+      { q: "Can custom reflective labels go on a curved helmet?", a: "Yes, with a material thin and flexible enough to follow the curve. Rigid reflective sheeting resists compound curves and lifts at the edges. Small shapes conform more easily than one large label. Before applying anything to safety equipment, check the equipment maker's guidance on stickers and labels." },
+      { q: "What colors are available for custom reflective labels?", a: "White and silver reflect most brightly. Yellow, red and other colors are available as colored reflective material or by printing translucent ink over a white reflective base. Translucent color reduces the reflection somewhat, and opaque ink stops it entirely. Choose white or silver if night visibility is the main goal." },
+      { q: "How big should text be on custom reflective labels to read at a distance?", a: "Bigger than you think. A label read from a car or across a parking lot needs large, bold, widely spaced letters. Fine text and script fonts blur into a bright patch at night. Test by printing a mock up at size and looking at it from the distance it will be read." },
+      { q: "Do custom reflective labels look different in daylight?", a: "Yes. In daylight, white reflective material looks like a slightly grayish or silvery white, and colors look a little flat compared with normal printed labels. The bright reflection only shows up when light hits it at night. Judge the design in both conditions, using a flashlight held near your eye." },
+      { q: "Can custom reflective labels be used on pet collars or leashes?", a: "On hard tags or plastic surfaces, yes. Fabric collars and leashes flex constantly, and an adhesive label on fabric usually peels off. For fabric, sewn reflective tape is a better choice. A reflective label on a hard ID tag or a pet carrier is a sensible use." },
+    ],
+    guide: [
+      { h: "Designing for darkness first", body: [
+        "Most label designs are judged in daylight on a screen. A reflective label is judged at night, at a distance, in a beam of light. Start the design by deciding what has to be visible at night, then add the daytime branding around it.",
+        "A good test before the proof: print a mock up on plain paper, cut out the areas you plan to leave as reflective, and hold it over a sheet of foil. The parts that would shine are obvious."],
+        list: { items: [
+          "Keep large areas of reflective material uncovered",
+          "Use bold, simple shapes and thick strokes",
+          "Set text in heavy weights with generous spacing",
+          "Choose white or silver reflective for maximum brightness",
+          "Use translucent color only where color matters",
+          "Avoid photographs and fine detail",
+        ] },
+        link: { before: "Our ", text: "printing methods guide for label runs", href: "/resources/printing-methods-guide/", after: " explains which process suits bold spot colors and which suits fine detail." } },
+      { h: "Matching the label to where it is going", body: [
+        "The surface and the exposure decide the material and adhesive more than the design does. A label on a mailbox faces rain and sun for years. A label on a helmet faces flexing and handling."],
+        table: { head: ["Application", "Main concern", "What to ask for"], rows: [
+          ["Mailbox or house post", "Years of sun and rain", "Outdoor adhesive, UV resistant print"],
+          ["Bike frame or helmet", "Curves and handling", "Thin, flexible reflective face"],
+          ["Trailer or equipment case", "Road dirt and washing", "Durable face, check any legal marking rules"],
+          ["Delivery bags and boxes", "Rubbing and folding", "Small labels, flexible material"],
+          ["Pet carriers and hard tags", "Scratches and chewing", "Small shapes, durable face"],
+        ] } },
+      { h: "Applying reflective labels outdoors", body: [
+        "Reflective labels often go onto surfaces that are already outdoors and weathered. Preparing the surface makes a bigger difference than the label itself."],
+        list: { ordered: true, items: [
+          "Clean the surface with soapy water, rinse and let it dry completely.",
+          "Wipe with alcohol to remove wax, oil or residue.",
+          "Apply in mild, dry weather, not in cold or damp conditions.",
+          "Press firmly from the center outward with a squeegee.",
+          "Give the adhesive a day to build its bond before exposure to rain.",
+        ] } },
+    ],
+  },
+  'homemade-soap-labels': {
+    asks: [
+      { q: "When should homemade soap labels go on cold process bars?", a: "After the cure. Cold process soap keeps releasing moisture for weeks, and a label applied to a fresh bar can wrinkle or come off as the bar shrinks. Most makers cure the bars unwrapped, then wrap and label at the end. If you label a wrap rather than the bar, the timing is less critical, but the bar still needs to be cured." },
+      { q: "Will homemade soap labels stick to the bar directly?", a: "Soap is a difficult surface. It is slightly oily, often textured, and it can sweat glycerin in humid weather. A label on the bar itself needs a strong adhesive and a smooth, flat face. Many makers avoid the problem by putting the label on a paper wrap, a belly band or a box." },
+      { q: "How do I handle many scents with homemade soap labels?", a: "Use one base label for the brand and a small scent label or a write-in panel. Your scents change often, and printing a full design for each one leaves boxes of labels for retired scents. A base label plus a scent sticker lets you add a scent without reprinting everything." },
+      { q: "Can homemade soap labels show batch numbers for market stalls?", a: "Yes. A blank batch panel that you stamp or write on keeps track of which batch went where. Uncoated paper takes ink stamps and pens well. Batch tracking matters if a customer comes back with a reaction or a question, and it helps you rotate older stock." },
+      { q: "What should homemade soap labels say about ingredients?", a: "List the ingredients as your market requires and as accurately as you can. The rules for soap differ depending on whether it is sold as plain soap or with cosmetic claims, and from place to place. Confirm what applies to your products. We print the text you supply." },
+      { q: "Do homemade soap labels survive a humid bathroom?", a: "Paper labels absorb moisture and wrinkle in a steamy bathroom. If the label stays on the bar while in use, a film face or a laminate helps. Most customers remove the wrap before using a bar, so a paper label on a wrap only needs to survive the shop shelf and the trip home." },
+      { q: "Kraft or white for homemade soap labels?", a: "Kraft fits the handmade, natural look that many soap makers want, but colors print darker and less vivid on brown paper. White is brighter and makes scent colors pop. Some makers use white labels on kraft wraps, or kraft labels on white boxes, to get both effects." },
+      { q: "Can homemade soap labels handle a soap that is sold in slices from a loaf?", a: "Yes, but plan for it. Bars cut by hand from a loaf vary in height and width, sometimes noticeably. A label sized for the smallest slice, or a belly band that tolerates a little variation, saves you from labels that overhang some bars and look lost on others. Measure a handful of cut bars, not the loaf mold." },
+      { q: "Can homemade soap labels be used for gift sets and favors?", a: "Yes. Small makers often sell gift sets, wedding favors and party bags with a custom message. A dedicated label run with a name or date works for one event, and a general gift label works for a range. Order the event labels early so the soap has time to cure before the date." },
+      { q: "Should homemade soap labels include the bar weight?", a: "If you sell by weight or your market requires it, yes. Handmade bars lose weight as they cure, so weigh the bars after curing, not straight out of the mold. A weight field you can fill in suits makers whose bars vary from batch to batch." },
+    ],
+    guide: [
+      { h: "Where the label goes on handmade soap", body: [
+        "Handmade soap can be labeled in several ways, and each changes the label you need. Choose the packaging first, then the label.",
+        "If you are not sure, try a few with a small batch at your next market and see which customers pick up."],
+        table: { head: ["Packaging style", "Label role", "Material that suits"], rows: [
+          ["Bare bar with label on top", "Label carries everything", "Film face, strong adhesive"],
+          ["Paper wrap or belly band", "Label closes the wrap and names the scent", "Uncoated or kraft paper"],
+          ["Cardboard box", "Label adds scent and batch to a stock box", "Paper face, permanent adhesive"],
+          ["Shrink wrapped bar", "Label on the film over the bar", "Film face, clear or white"],
+          ["Muslin or fabric bag", "Label on a tag instead", "Card tag, not an adhesive label"],
+        ] },
+        link: { before: "If you want the label on the bar itself, see our ", text: "soap bar labels applied directly", href: "/soap-bar-labels/", after: " which cover that specific surface." } },
+      { h: "A label system that keeps up with your range", body: [
+        "Small soap makers change their range constantly. A label system has to make that easy, or the label stock becomes the thing holding the range back."],
+        list: { items: [
+          "One base design with the brand and contact details",
+          "A small scent label or write-in panel",
+          "A batch and date panel you can stamp",
+          "A consistent color code per scent family",
+          "Short runs reordered as needed rather than one large order",
+        ] },
+        link: { before: "Short, frequent runs work because of digital printing, and our comparison of ", text: "digital versus offset printing for packaging", href: "/blog/digital-printing-vs-offset-printing-for-packaging/", after: " explains where each one makes sense." } },
+      { h: "Planning a label order around your production", body: [
+        "Coordinate the labels with your soap batches, not the other way around."],
+        list: { ordered: true, items: [
+          "List the scents you will sell for the next few months.",
+          "Decide which details are fixed and which change per batch.",
+          "Design the base label and the scent or batch element separately.",
+          "Order enough base labels for several months and scent labels for a shorter period.",
+          "Label the bars after the cure and record each batch on its label.",
+        ] } },
+    ],
+  },
+  'personalized-candle-labels': {
+    asks: [
+      { q: "How do I send the names for personalized candle labels?", a: "As a spreadsheet, one row per label, with a column for each field that changes: name, date, message. Check spelling before sending, because we print exactly what is in the file. Avoid merged cells and extra spaces. If some labels share text, still give each its own row so the count is clear." },
+      { q: "How long can a name or message be on personalized candle labels?", a: "Set a character limit before you collect names, and design the field to fit the longest one comfortably. A short name and a long double-barreled name in the same field look very different. Long entries can be set smaller, but a big change in size from label to label looks odd in a row of candles." },
+      { q: "Are personalized candle labels practical for wedding favors?", a: "Yes, and that is one of their most common uses. Guest names, a couple's names and the date, or a short thank you line all work. Order early: candles need time to cure, and labels need time to print and ship, with production taking 3 to 5 business days after artwork approval and transit another 5 to 7 business days." },
+      { q: "Can each of personalized candle labels have a different design, not just a different name?", a: "Variable data printing changes text and sometimes images per label. Changing the whole layout per label is closer to printing many separate designs. Small changes such as a color per guest table or a different icon are usually fine. Tell us what varies so we can set up the file correctly." },
+      { q: "How do I proof hundreds of different personalized candle labels?", a: "You approve the design and a sample of the variable entries, usually the shortest, longest and a few typical ones. Then check the data file itself carefully, since errors in the file go straight to print. Reading names aloud with a second person catches spelling mistakes that a quick scan misses." },
+      { q: "Where should the name sit on personalized candle labels?", a: "Near the center of the label, where the jar curves least. Names near the edge of a wrap disappear around the curve, so someone looking at the candle sees half a name. Keep the variable text where a person looking straight at the jar will see it all at once." },
+      { q: "Can personalized candle labels be used for corporate gifts?", a: "Yes. Client names, company logos or event details work well on candles given at the end of a project or year. Keep the design simple and let the name stand out. For a large client list, check that the data includes the right name spellings and titles before printing." },
+      { q: "What fonts read well on personalized candle labels?", a: "Script fonts are popular for names, but some become unreadable at small sizes or with unusual letter combinations. Test the font with the longest and the most unusual names in your list. A clean serif or a simple script with clear letterforms is a safer choice than an elaborate calligraphy font." },
+      { q: "Can personalized candle labels carry photos?", a: "Yes, with variable data printing that changes the image per label. Photos need to be good quality and roughly the same shape, since a mix of portrait and landscape images is hard to place consistently. Send the images named to match the rows of your spreadsheet." },
+      { q: "Should personalized candle labels match the candle box or gift tag?", a: "If you also have boxes or tags, design them together and use the same colors and fonts. The name usually goes on the label, while the box carries the brand. Make sure the name on the label and on any tag come from the same data file, so they match." },
+    ],
+    guide: [
+      { h: "Setting up the variable data file", body: [
+        "Personalized labels are only as good as the data behind them. Most problems are in the spreadsheet, not on the press. A typo, an extra space, or a missing row becomes a misprinted label.",
+        "Set up the file carefully before sending it."],
+        list: { items: [
+          "One row per label, with a header row naming each field",
+          "Separate columns for each variable element",
+          "No merged cells, formulas or hidden rows",
+          "Names checked against the original guest or client list",
+          "Image filenames matching the rows, if photos are used",
+          "A note of the total count to check against",
+        ] },
+        link: { before: "Our ", text: "packaging file requirements for print jobs", href: "/resources/packaging-file-requirements/", after: " covers the artwork side, including fonts and image resolution." } },
+      { h: "Common personalized label projects", body: [
+        "Each kind of project brings its own details. Think through which one yours is before designing."],
+        table: { head: ["Project", "What varies", "Planning note"], rows: [
+          ["Wedding favors", "Guest name or couple's names and date", "Cure time plus print and transit"],
+          ["Corporate gifts", "Client name and company", "Check spellings and titles"],
+          ["Birthday or anniversary", "Name and date", "Small runs, often one design"],
+          ["Retail personalized orders", "Customer chosen name or message", "Character limit on the order form"],
+          ["Memorial candles", "Name and dates", "Simple, quiet design"],
+        ] } },
+      { h: "Ordering personalized candle labels step by step", body: [
+        "Personalized orders take a bit more planning than standard labels. Work through these steps in order."],
+        list: { ordered: true, items: [
+          "Choose the jar and measure the flat area where the name will sit.",
+          "Decide what varies and set a character limit for each field.",
+          "Design the label with a reserved space for the variable text.",
+          "Prepare and check the data file, then send it with the artwork.",
+          "Approve the proof with sample entries, including the longest name.",
+          "Label candles after curing and check a few against the list.",
+        ] } },
+    ],
+  },
+  'pet-labels': {
+    asks: [
+      { q: "Will pet labels stay on a flexible food bag?", a: "Only with a conformable face stock. A filled bag of kibble flexes every time it is moved, and a stiff paper label wrinkles and lifts at the corners. A thin synthetic film moves with the bag. Apply labels to filled bags if possible, so the label goes on the bag's actual shape." },
+      { q: "Can pet labels go on resealable stand-up pouches?", a: "Yes. Treats are often sold in stand-up pouches, and a label on a plain pouch is a common way to brand a small range. Keep the label clear of the zip and the tear notch, and away from the gusset at the bottom, which folds when the pouch stands." },
+      { q: "What information do pet food labels usually need?", a: "Typically a product name, ingredients, guaranteed nutrient levels, feeding guidelines, net weight and the maker's details, but requirements vary by country and by state. Confirm the rules that apply to your product before writing copy. We print what you provide and do not advise on regulatory content." },
+      { q: "Do pet labels need to resist grease from food?", a: "Pet food and treats are often oily, and grease can come through thin bags or be transferred from hands. A film face with a laminate resists grease stains far better than paper. If the label goes inside the bag or touches food directly, tell us, since that changes the material choice." },
+      { q: "Can pet labels be used on shampoo bottles and grooming products?", a: "Yes. A grooming product bottle is closer to a cosmetic label: it needs to resist water and the product itself. A film face with a waterproof print is the usual choice. Keep in mind that grooming products are often used with wet hands, so the label has to survive that." },
+      { q: "Can pet labels be applied to a large bag by hand?", a: "Yes, and for small makers it is common. Large labels are harder to apply straight by hand, so a simple guide line on the bag or a jig helps. Press from the center out to avoid trapped air. For a large label on a flexible bag, a split backing makes it easier to position." },
+      { q: "Are pet labels suitable for treat jars at a store counter?", a: "Yes. Rigid jars are the easiest pet product to label, and a paper face works well. Counter jars are handled constantly, so consider a laminate to keep the label clean. A shelf talker or front label on a counter jar often carries a price ticket area or a flavor name." },
+      { q: "Can pet labels carry a feeding table?", a: "They can, but feeding tables take a lot of space and need small, legible text. Lay out the table before the brand design, and consider moving it to a back label. A feeding table squeezed into a corner of the front label is hard to read and frustrating for customers." },
+      { q: "Do pet labels for freeze-dried or frozen pet food need special adhesive?", a: "Frozen and refrigerated pet food needs a freezer-grade adhesive applied before the product goes cold. Freeze-dried products are stored at room temperature but often in moisture-proof bags with slick surfaces. Tell us how the product is stored and what the bag is made of." },
+      { q: "Can pet labels show a photo of the customer's pet?", a: "Yes, with variable data printing, which is how personalized treat jars and gifts are made. Photos must be good quality and cropped consistently. Send each photo with a name that matches the order list so labels match the right customers." },
+    ],
+    guide: [
+      { h: "Pet product formats and the label each needs", body: [
+        "Pet products range from large bags of food to small bottles of shampoo. The label that works on one will not work on another, so match the label to the pack.",
+        "When a range uses several formats, it is usually better to order separate labels for each than to force one label to fit everything.",
+        "One more point on big bags: the face you see on the shelf is not flat. A filled kibble bag bulges in the middle and folds at the sides, so a wide label ends up wrapping over a curve it was never sized for. Keep the label inside the center of the front panel, and measure that panel on a filled bag rather than an empty one. An empty bag laid flat on a desk always looks bigger than the space you really have."],
+        table: { head: ["Pack", "Challenge", "Suitable label"], rows: [
+          ["Large kibble bag", "Flexes and creases", "Conformable film, large label"],
+          ["Treat pouch", "Zip, tear notch and gusset", "Film, sized clear of the zip"],
+          ["Treat jar", "Constant handling", "Paper or film, with laminate"],
+          ["Grooming bottle", "Water and wet hands", "Waterproof film face"],
+          ["Frozen food tub", "Cold and condensation", "Freezer-grade adhesive"],
+        ] } },
+      { h: "Copy to plan before you design", body: [
+        "Pet food labels carry a lot of required text. Plan it first and see how much space is left for design."],
+        list: { items: [
+          "Product name and the type of animal it is for",
+          "Ingredients list",
+          "Guaranteed nutrient levels such as protein and fat",
+          "Feeding guidelines by weight of the animal",
+          "Net weight",
+          "Maker or distributor details",
+          "Storage instructions after opening",
+        ] },
+        link: { before: "A full ", text: "retail packaging checklist before sign-off", href: "/resources/retail-packaging-checklist/", after: " helps catch the content and logistics points that get missed when the label is the last thing done." } },
+      { h: "Ordering pet labels for a mixed range", body: [
+        "A small pet brand often has food, treats and accessories with different packs. Plan the labels together."],
+        list: { ordered: true, items: [
+          "List each product and the pack it comes in.",
+          "Group products that can share a label size.",
+          "Write the required copy for each product.",
+          "Design a common brand style and adapt it to each label size.",
+          "Order samples and test each label on a filled pack.",
+        ] } },
+    ],
+  },
+  'pressure-sensitive-labels': {
+    asks: [
+      { q: "What are pressure sensitive labels made of?", a: "Three layers: a face stock that carries the print, an adhesive that bonds when pressed, and a liner that holds the label until use. Each layer is chosen separately. The face can be paper or film, the adhesive permanent, removable or freezer grade, and the liner is chosen for how the labels are applied." },
+      { q: "Are pressure sensitive labels the same as stickers?", a: "Technically, yes: both are self adhesive. In practice, labels are usually product information on containers and supplied on rolls for application, while stickers are more often decorative, given away or stuck by customers. The materials overlap, but labels are specified around the container and the application method." },
+      { q: "When should I choose removable pressure sensitive labels?", a: "When the label needs to come off cleanly, for example on reusable containers, price labels on gifts, or temporary promotions. Removable adhesives hold well enough for normal use but peel without leaving residue. Over time, some removable adhesives become more permanent, especially with heat, so test them for the time the label will stay on." },
+      { q: "Can pressure sensitive labels be applied by machine?", a: "Yes, and that is one of their main advantages. Machine applicators need labels on rolls, with the right core size, outer diameter, gap between labels and unwind direction. Send your applicator's specification with the order so the rolls fit." },
+      { q: "What is a liner and why does it matter for pressure sensitive labels?", a: "The liner is the backing the labels sit on. Paper liners are common for hand application and many machines. Film liners are thinner and stronger, and suit fast machines. The liner also affects how cleanly labels release, so tell us how labels are applied." },
+      { q: "How long should pressure sensitive labels sit before they are handled?", a: "Adhesive bond builds over time, often over a day. Labels that feel stuck immediately can still lift if handled roughly before the bond develops. Leave labeled products to rest before packing or shipping when possible, especially on difficult surfaces such as plastic or textured glass." },
+      { q: "Do pressure sensitive labels work on squeezable bottles?", a: "Yes, with a flexible film face that bends with the bottle. A paper label on a squeeze bottle creases with use. Some squeeze bottles are made of plastic that labels struggle to bond to, so testing on the actual bottle is worth doing." },
+      { q: "Can I print pressure sensitive labels in-house after receiving them?", a: "Yes, if they are made for your printer. Thermal transfer, direct thermal, laser and inkjet printers each need different face stocks. Tell us which printer you use so the face stock can be checked against it. Another route is a preprinted label with a blank area where you add dates or batch numbers yourself." },
+      { q: "Will pressure sensitive labels stick to cold containers?", a: "Only if the adhesive is rated for it. Applying labels to a cold or wet container is a common cause of failure. Freezer grade adhesives help on cold surfaces, but the container still needs to be dry. Label at room temperature whenever possible." },
+      { q: "Is a pressure sensitive label better than printing directly on the container?", a: "For small and medium runs, usually yes. A label lets you use the same stock container for many products and change designs easily. Printing directly on a container costs more to set up and makes sense mainly at very large volumes with a stable design." },
+    ],
+    guide: [
+      { h: "Choosing face stock and adhesive together", body: [
+        "The face and adhesive are a pair. A strong adhesive on a stiff face can still lift on a tight curve, and a flexible face cannot help an adhesive that does not bond to the surface. Decide both based on the container, the contents and the conditions.",
+        "The table gives typical pairings. Your container may change the answer, so test where you can."],
+        table: { head: ["Situation", "Face stock", "Adhesive"], rows: [
+          ["Dry goods in a rigid jar", "Paper", "Standard permanent"],
+          ["Squeeze bottle or flexible pack", "Conformable film", "Permanent"],
+          ["Refrigerated or frozen product", "Film", "Freezer grade"],
+          ["Reusable container", "Paper or film", "Removable"],
+          ["Bath or wet use", "Waterproof film", "Permanent, water resistant"],
+          ["Kraft or textured container", "Textured uncoated paper", "High tack permanent"],
+        ] },
+        link: { before: "Our article on ", text: "how pressure sensitive labels work", href: "/blog/how-pressure-sensitive-labels-work/", after: " goes layer by layer through face stock, adhesive and liner." } },
+      { h: "Roll specifications for machine application", body: [
+        "If you use a labeling machine, the roll matters as much as the label. Wrong rolls will not fit the machine or will apply labels upside down.",
+        "Hand application has its own needs. Labels on a small roll with a dispenser, or on sheets laid out on a bench, suit a team that labels a few hundred containers a week. Sheets are easier to count and store, and you can see at a glance how many are left. Rolls are faster once someone has the rhythm. Tell us which you prefer, since the same label can be supplied either way."],
+        list: { items: [
+          "Core diameter of the roll",
+          "Maximum outer diameter the machine takes",
+          "Gap between labels on the roll",
+          "Unwind direction, with a diagram if possible",
+          "Labels per roll",
+          "Liner type, paper or film",
+        ] } },
+      { h: "Testing a new label before a full run", body: [
+        "A label test is quick and catches most problems before a full run. The usual mistake is testing on an empty container straight from the supplier, which is cleaner, drier and stiffer than the filled product will ever be. Test on what the customer receives."],
+        list: { ordered: true, items: [
+          "Get sample labels on the actual face stock and adhesive.",
+          "Apply them to real, filled containers under normal conditions.",
+          "Store the containers as the product will be stored, including cold if relevant.",
+          "Handle and ship a few to see how the labels hold.",
+          "Check the labels again after a week before approving the run.",
+        ] } },
+    ],
+  },
+  'serum-labels': {
+    asks: [
+      { q: "How much space do serum labels really have on a dropper bottle?", a: "Less than it looks. A dropper bottle has shoulders and a narrow neck, and the label has to sit on the straight wall between them. The bottle's curve also limits how wide the label can be before it lifts. Measure the straight wall, not the full bottle height, and send a sample bottle." },
+      { q: "Do serum labels need to resist the product itself?", a: "Yes. Serums and oils drip down the bottle when the dropper is used, and some ingredients soften inks and adhesives. A film face with a laminate or varnish resists drips. Paper labels can stain or wrinkle quickly on an oil based serum." },
+      { q: "Should serum labels be clear or white on amber glass?", a: "Clear labels show the glass and look integrated, but any color printed on clear film without a white base takes on the amber or cobalt tone. White labels keep colors accurate. A common approach is a clear label with a white base printed only under the text and logo." },
+      { q: "Can serum labels use foil on a small bottle?", a: "Yes, and foil is popular on skincare. Keep foil elements simple and not too fine, because tiny foil details can fill in or break up. On dark glass, foil stands out well. Gold foil on amber can look warm and rich, but test it, since contrast can be lower than expected." },
+      { q: "How do I fit ingredients onto serum labels?", a: "Lay out the ingredients first, at a size that is still legible, then design the brand panel in what is left. Many brands put the full ingredient list on the outer box and keep the essentials on the bottle. Confirm what your market requires on the bottle itself versus the carton." },
+      { q: "Do serum labels look different on cobalt versus amber glass?", a: "Yes. Cobalt and amber shift colors differently, and a design approved on one may not suit the other. If your range uses both, proof the label on each glass color. White ink or an opaque base keeps colors stable across different glass." },
+      { q: "Can serum labels be applied by hand on a small bottle?", a: "Yes. Most small skincare brands apply serum labels by hand. Wipe the bottle clean of oil and fingerprints, line up the label using a guide, and press from the center outward. Hand application is easier when the label is slightly narrower than the flat area." },
+      { q: "Do serum labels need to survive a bathroom shelf?", a: "A bathroom is warm and humid, and the bottle is often handled with damp hands. A film face and a water resistant print last much longer than paper. If the label is likely to get wet, avoid uncoated paper even if it fits the brand look." },
+      { q: "Should serum labels match the serum box?", a: "Usually, yes. Use the same colors and type, but expect the label on glass and the box on board to look slightly different. Compare proofs side by side, and on the actual glass color, before approving either." },
+      { q: "Can serum labels show batch numbers and expiry dates?", a: "Yes. A blank area for batch and date details can be overprinted in-house or printed with variable data. Skincare products often need batch tracking, so plan the space for it from the start rather than squeezing it in later." },
+    ],
+    guide: [
+      { h: "Designing for colored glass", body: [
+        "Serum bottles are often amber, cobalt or other dark glass to protect the contents from light. That glass changes how a label looks. A design that looks good on a white screen can look muddy on a dark bottle.",
+        "Decide on the glass first, then design the label for it."],
+        table: { head: ["Glass color", "Effect on the label", "What to specify"], rows: [
+          ["Clear glass", "Product color shows through clear labels", "Clear or white label"],
+          ["Amber glass", "Unbacked colors turn warm and darker", "White base under color"],
+          ["Cobalt glass", "Colors shift toward blue", "White base, proof on cobalt"],
+          ["Frosted glass", "Clear labels look cloudy", "White label or printed white base"],
+          ["Black or opaque glass", "Only light inks and foil show", "White or metallic elements"],
+        ] },
+        link: { before: "For finish options such as foil and soft touch, see our ", text: "packaging finishes guide for foil and laminates", href: "/resources/packaging-finishes-guide/", after: ", which explains how each one behaves and what it adds." } },
+      { h: "A spec for serum labels that hold up", body: [
+        "Serum labels have a hard life: oily drips, damp hands, warm bathrooms. A spec that plans for this prevents labels that look tired after a week. The dropper is the main source of trouble, since every use leaves a small trace of product on the neck that runs down onto the top edge of the label."],
+        list: { items: [
+          "Film face with laminate or varnish",
+          "Opaque white base or white face on colored glass",
+          "Label sized to the straight wall between neck and base",
+          "Ingredient copy laid out first",
+          "Space reserved for batch and date details",
+        ] },
+        link: { before: "Many skincare brands also put serums in cartons, and our ", text: "serum boxes for dropper bottles", href: "/serum-boxes/", after: " carry the copy that does not fit on the bottle." } },
+      { h: "Labeling a first batch of serums", body: [
+        "A careful first batch sets the standard for every run that follows. Small brands often fill and label in the same session, and that is where oily fingers and drips spoil the first labels. Fill and cap everything first, clean the bottles in one pass, then switch to labeling with clean, dry hands. It is slower on paper and faster in practice, because nothing needs relabeling."],
+        list: { ordered: true, items: [
+          "Choose the bottle and send a sample with the order.",
+          "Approve a proof viewed on the actual glass color.",
+          "Fill and cap the bottles and wipe off any product on the outside.",
+          "Apply the labels on clean, dry bottles using a guide.",
+          "Check a few labeled bottles after a week of normal handling.",
+        ] } },
+    ],
+  },
+}
