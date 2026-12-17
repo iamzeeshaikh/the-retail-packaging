@@ -20,8 +20,8 @@ export const SITE = {
      one to reach. Both ring the same team. */
   phone: '+1 503-461-4788',
   phoneHref: 'tel:+15034614788',
-  phoneUk: '+44 7458 651107',
-  phoneUkHref: 'tel:+447458651107',
+  phoneUk: '+44 7578 382054',
+  phoneUkHref: 'tel:+447578382054',
   // Same number as the phone line above. It sat on the old company number for
   // a few hours on 2026-09-02, because +1 503-461-4788 had no WhatsApp
   // registered against it and the button told every customer so. It was
